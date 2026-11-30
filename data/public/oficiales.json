@@ -1,8 +1,180 @@
 {
- "generated_at": "2026-11-29T04:01:52.075Z",
- "run_date": "2026-11-28",
- "total": 306,
+ "generated_at": "2026-11-30T04:01:43.785Z",
+ "run_date": "2026-11-29",
+ "total": 309,
  "items": [
+  {
+   "url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance",
+   "publication_url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance",
+   "title": "Terremoto en Colombia: UNGRD reporta 312 muertos, 4.611 heridos y ...",
+   "snapshot_id": "2026-11-29:https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance",
+   "search_date": "2026-11-29",
+   "search_query": "UNGRD SGC terremoto Colombia 29-11-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+   "publisher": {
+    "name": "Agenciapi.co",
+    "domain": "agenciapi.co",
+    "channel": "web",
+    "url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    },
+    {
+     "id": "alcaldia",
+     "name": "Alcaldía citada en el texto",
+     "type": "oficial_municipal_por_verificar",
+     "url": null
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - búsqueda diaria por fecha",
+   "source_level": "busqueda_web_temporal",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "busqueda_web_temporal",
+   "content_sha256": "e4313d843ff99cacca110d71d207698b75d7453b9834ee9aa4b0ac8b3819fe14",
+   "captured_at": "2026-11-30T04:01:41.361Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a22a9c-9322-7238-a6d8-c66d342df4f7",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:UNGRD SGC balance oficial por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# Terremoto en Colombia: UNGRD reporta 312 muertos, 4.611 heridos y 290 desaparecidos en su más reciente balance\n\n## Más de 10 departamentos y 470 municipios afectados, más de 294.000 personas damnificadas y cientos de edificaciones colapsadas.\n\n![Terremoto nueva](https://www.agenciapi.co/sites/default/files/styles/imagen_principal_contenidos_2021/public/2026-08/Terre_0.jpg.webp?h=a955cd85&itok=0fbU6N3v)\n\nPor Agencia Periodismo Investigativo |  Mié, 19/08/2026 - 06:23  Créditos:  Red social X @Alcaldiapereira / Edificio colapsado en Pereira luego del terremoto del pasado 10 de agosto\n\nLa Unidad Nacional para la Gestión del Riesgo de Desastres (UNGRD) entregó un nuevo balance sobre las consecuencias del terremoto de magnitud 7,4 que sacudió a Colombia el pasado 10 de agosto, con epicentro en el municipio de San José del Palmar, Chocó.\n\nSegún el reporte más reciente de la entidad, la tragedia ha dejado 312 personas fallecidas, 4.611 heridas, 290 desaparecidas y 358 rescatadas de entre los escombros, cifras que continúan siendo objeto de verificación y depuración por parte de los organismos de socorro que operan en las zonas afectadas.\n\nDe acuerdo con el balance nacional, la emergencia afecta a 15 departamentos y 470 municipios del país, donde se contabilizan 143.470 familias y 294.278 personas damnificadas. Estas cifras confirman que el sismo, uno de los más destructivos registrados en Colombia en las últimas décadas, tuvo un impacto que trascendió el occidente y el centro del territorio nacional, golpeando con fuerza a regiones como el Eje Cafetero, el Valle del Cauca y el propio Chocó.\n\nEn materia de vivienda, el reporte de la UNGRD detalla que 134.124 viviendas resultaron averiadas y 29.548 fueron destruidas por completo, mientras que 277 edificios colapsaron durante el movimiento telúrico o en las horas posteriores debido a réplicas y daños estructurales. Estas cifras reflejan la magnitud de la crisis habitacional que enfrentan miles de familias, muchas de las cuales permanecen en albergues temporales mientras las autoridades evalúan la viabilidad de sus viviendas y avanzan los procesos de reconstrucción.\n\nEl golpe también se sintió con fuerza en la infraestructura social y de servicios del país. Según la entidad, 335 centros de salud, 3.421 centros educativos y 4.028 centros comunitarios presentaron afectaciones de distinta magnitud, lo que ha complicado la atención médica y la continuidad escolar en las zonas más golpeadas.\n\nA esto se suman los daños en la infraestructura vial y de conectividad: 432 vías, 97 acueductos, 52 puentes vehiculares, 13 puentes peatonales y 5 aeropuertos resultaron afectados, una situación que ha dificultado el ingreso de ayuda humanitaria y equipos de rescate a algunas localidades apartadas.\n\nEl balance de la UNGRD también incluyó un capítulo dedicado a la fauna afectada por el sismo. La entidad reportó el rescate de 485 animales, mientras que otros 1.308 continúan siendo atendidos o monitoreados por las autoridades ambientales y organizaciones de protección animal que se sumaron a la respuesta de emergencia.",
+   "publicado_en": null,
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": null,
+   "departamentos": [
+    "Chocó",
+    "Risaralda",
+    "Valle del Cauca"
+   ],
+   "municipios": [
+    "Pereira",
+    "San José del Palmar"
+   ],
+   "estado": "oficial_posible_edan_rud",
+   "cifras": {
+    "departamentos_afectados": null,
+    "municipios_afectados": 470,
+    "personas_afectadas": 294000,
+    "familias_afectadas": 143470,
+    "viviendas_averiadas": null,
+    "viviendas_destruidas": null,
+    "heridos": 4611,
+    "fallecidos": 312,
+    "desaparecidos": 290,
+    "rescatados": 358
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# Terremoto en Colombia: UNGRD reporta 312 muertos, 4.611 heridos y 290 desaparecidos en su más reciente balance\n\n## Más de 10 departamentos y 470 municipios afectados, más de 294.000 personas damnificadas y cientos de edificaciones colapsadas.",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
+  {
+   "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/",
+   "publication_url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/",
+   "title": "Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto",
+   "snapshot_id": "2026-11-29:https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/",
+   "search_date": "2026-11-29",
+   "search_query": "Gobernación Alcaldía terremoto Colombia 29-11-2026 personas familias viviendas municipios departamentos afectados",
+   "publisher": {
+    "name": "Gobernación del valle",
+    "domain": "valledelcauca.gov.co",
+    "channel": "web",
+    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
+   },
+   "reported_data_source": [
+    {
+     "id": "gobernacion",
+     "name": "Gobernación citada en el texto",
+     "type": "oficial_departamental_por_verificar",
+     "url": null
+    },
+    {
+     "id": "alcaldia",
+     "name": "Alcaldía citada en el texto",
+     "type": "oficial_municipal_por_verificar",
+     "url": null
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - fuente institucional oficial encontrada",
+   "source_level": "oficial_institucional",
+   "official": true,
+   "temporal_source_policy": "institucion_oficial_no_edan",
+   "original_source_level": "oficial_institucional",
+   "content_sha256": "53c9f42318e55840a6d8d1ef405e69c8b14a3fa8b4d6072714c08619170805a9",
+   "captured_at": "2026-11-30T04:01:41.361Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a22a9c-a5b9-705f-b3ff-f32c28f3190e",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:Gobernacion Alcaldia afectacion por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto\n\n![Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto](https://www.valledelcauca.gov.co/info/gobvalle/media/pubInt/thumbs/thpubInt_700X400_90168.webp)\n\n**Santiago de Cali, agosto 10 de 2026.** El presidente de la República, Abelardo De La Espriella; [la gobernadora del Valle del Cauca](http://www.valledelcauca.gov.co/), Dilian Francisca Toro; y el alcalde de Cali, Alejandro Eder, se reunieron en el Puesto de Mando Unificado, con el propósito de buscar soluciones a las necesidades más urgentes en los municipios impactados por el sismo de esta mañana.\n\n“Todo nos preocupa, pero en este punto en particular, las 188 personas desaparecidas. Hemos estado en contacto desde el inicio con la señora [Gobernadora](http://www.valledelcauca.gov.co/) y el señor Alcalde, y ellos nos solicitaron rescatistas. Ya tenemos en Cali 228 rescatistas y caninos que nos van a ayudar en esa búsqueda de los desaparecidos. Tenemos también, por solicitud de la señora [Gobernadora](http://www.valledelcauca.gov.co/) y el señor Alcalde, 105 ingenieros militares. **Ha habido saqueos y problemas de orden público. Por eso, al amanecer de mañana tendremos más de 1.000 hombres en la ciudad para protegerla y evitar situaciones que afecten el orden público**”, señaló De La Espriella.\n\nAgregó que a los damnificados “vamos a darles un subsidio para que puedan mudarse a otro lado y luego viene la recuperación de esas viviendas. **Por supuesto, se necesita agua, plantas eléctricas y carpas, estamos en la construcción de todo ello y debo decir que el sector privado, los empresarios, se han portado muy bien**”.\n\nPor su parte, la gobernadora del Valle del Cauca, Dilian Francisca Toro, explicó que “El Cairo, que es un municipio cercano a San José del Palmar, el 80% está completamente colapsado y destruido. En El Águila, el hospital se cayó completamente al igual que el hospital de Argelia. **Necesitamos hospitales de campaña. El Hospital Universitario colapsó el ala de pediatría. Ya logramos evacuar a las personas. Desafortunadamente, entre los fallecidos hay cuatro niñas y dos que estaban en estado crítico. Estaban en el colegio; les cayó una pared y eso les causó el fallecimiento**”.\n\nLa mandataria agregó que en Buenaventura, “mañana también se dirigirán 7 vuelos, apoyados por los empresarios del Valle del Cauca, para llevar medicamentos, carpas e insumos, tras todas las comunas afectadas y el colapso de las viviendas y un edificio. **Todas estas personas que fueron afectadas en sus viviendas ahora están en los coliseos y necesitamos enviarles kits de alimentación, aseo**”. Por primera vez el Gobierno Nacional, nos apoya inmediatamente y de verdad que estamos muy agradecidos”, puntualizó.\n\nEl alcalde Alejandro Eder, informó que “ordené la militarización de Cali esta noche y, con el apoyo del Gobierno Nacional, lo vamos a lograr. **Ya se están desplegando 600 tropas iniciales; de aquí a la madrugada llegarán las 400 o 500 que quedan faltando. Tenemos los equipos rescatistas de Cali trabajando. Ya están en proceso de llegar los 232 que le solicitamos al Gobierno Nacional**”, puntualizó.\n\nDe acuerdo con la actualización de daños y afectaciones, se registran cerca de 5.000 viviendas averiadas y colapsadas, 55 personas fallecidas y aproximadamente 700 heridas. Además, tres hospitales se encuentran colapsados y 18 presentan afectaciones, mientras que 39 centros educativos han resultado afectados. **El Aeropuerto Internacional ‘Alfonso Bonilla Aragón’ presenta averías y mantiene una operación restringida.**\n\n**_Lorena Ramírez_**\n\n**Gobernación del Valle del Cauca**",
+   "publicado_en": "2026-08-11T10:35:00-05:00",
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": null,
+   "departamentos": [
+    "Chocó",
+    "Valle del Cauca"
+   ],
+   "municipios": [
+    "Buenaventura",
+    "Cali",
+    "San José del Palmar"
+   ],
+   "estado": "oficial_posible_edan_rud",
+   "cifras": {
+    "departamentos_afectados": null,
+    "municipios_afectados": null,
+    "personas_afectadas": null,
+    "familias_afectadas": null,
+    "viviendas_averiadas": 5000,
+    "viviendas_destruidas": null,
+    "heridos": 700,
+    "fallecidos": 55,
+    "desaparecidos": 188,
+    "rescatados": null
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto\n\n![Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto](https://www.valledelcauca.gov.co/info/gobvalle",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
   {
    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-287-fallecidos-3-975-heridos-y-378-desaparecidos-3578445",
    "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-287-fallecidos-3-975-heridos-y-378-desaparecidos-3578445",
@@ -18829,6 +19001,107 @@
    "atribucion_lugares": "limite_palabra_sin_enlaces"
   },
   {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
+   "publication_url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
+   "title": "Decreto 1261 de 2026 Nivel Nacional",
+   "snapshot_id": "2026-11-29:https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
+   "search_date": "2026-11-29",
+   "search_query": "Gobernación Alcaldía terremoto Colombia 29-11-2026 personas familias viviendas municipios departamentos afectados",
+   "publisher": {
+    "name": "Decreto  1261 de 2026 Nivel Nacional",
+    "domain": "alcaldiabogota.gov.co",
+    "channel": "web",
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    },
+    {
+     "id": "SGC",
+     "name": "Servicio Geológico Colombiano",
+     "type": "oficial_nacional",
+     "url": "https://www.sgc.gov.co/"
+    },
+    {
+     "id": "alcaldia",
+     "name": "Alcaldía citada en el texto",
+     "type": "oficial_municipal_por_verificar",
+     "url": null
+    }
+   ],
+   "is_liveblog": true,
+   "historical_reliability": "baja",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - fuente institucional oficial encontrada",
+   "source_level": "oficial_institucional",
+   "official": true,
+   "temporal_source_policy": "institucion_oficial_no_edan",
+   "original_source_level": "oficial_institucional",
+   "content_sha256": "7425a436fefbed4fee0ac526791b02d47807b69dfb158436cad2eba56d55976c",
+   "captured_at": "2026-11-30T04:01:41.361Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a22a9c-a5b9-705f-b3ff-f32c28f3190e",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:Gobernacion Alcaldia afectacion por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "|     |     |\n| --- | --- |\n| ![](https://www.alcaldiabogota.gov.co/sisjur/resources/images/loading.gif) | Cargando el Contenido del Documento |\n| Por favor espere... |\n\n## Decreto 1261 de 2026 Nivel Nacional\n\nFecha de Expedición:\n\n\n\n19/08/2026\n\n\nFecha de Entrada en Vigencia:\n\n\nMedio de Publicación:\n\n\n[Temas](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S#) [Anexos](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S#)\n\nLa Secretaría Jurídica Distrital aclara que la información aquí contenida tiene exclusivamente carácter informativo,\nsu vigencia está sujeta al análisis y competencias que determine la Ley o los reglamentos. Los contenidos están en\npermanente actualización.\n\n\n|     |     |     |     |\n| --- | --- | --- | --- |\n|  | **DECRETO**\n**1261 DE 2026**\n\n**(Agosto**\n**19)**\n\n**_Por_**\n**_el cual se declara el Estado de Emergencia Económica, Social y Ecológica por_**\n**_grave calamidad pública en parte del territorio nacional_**\n\n**EL**\n**PRESIDENTE DE LA REPÚBLICA DE COLOMBIA**\n\n**En**\n**ejercicio de las facultades constitucionales y legales, en especial las**\n**conferidas en el artículo 215 de la Constitución Política y en la Ley 137 de**\n**1994 y,**\n\n[Ver](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194243)[Decreto 1379 de 2026](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194245). [Decreto 1380 de 2026](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194263).,[Decreto Legislativo 1381 de 2026](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194243)., [Decreto Nacional 1382 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194252), [Decreto Legislativo 1383 de 2026](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194249)., [Decreto Legislativo 1384 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194242), [Decreto Legislativo 1385 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194244),  [Decreto Legislativo 1386 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194250),[Decreto Nacional 1387 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194248), [Decreto\\\\\nLegislativo 1388 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194247),[Decreto Legislativo 1389 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194256), [Decreto Nacional 1413 de 2026](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194283).,[Decreto Nacional 1414 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194284),[Decreto\\\\\nNacional 1415 de 2026](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194281)., [Decreto Nacional 1416 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194290), [Decreto Nacional 1417 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194297), [Decreto Nacional 1418 de 2026.,](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194298)[Decreto Legislativo 1419 de 2026](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194304).,[Decreto Legislativo 1420 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194296), [Decreto Nacional 1421 de 2026.,](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194308) [Decreto Nacional 1422 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194301),[Decreto Nacional 1423 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194293), [Decreto Nacional 1424 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194309), [Decreto Nacional 1425 de 2026.](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=194335), [Decreto Nacional 1426 de 2026.,](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=",
+   "publicado_en": null,
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": "2026-08-19",
+   "fecha_corte": "2026-08-19",
+   "departamentos": [
+    "Caldas",
+    "Chocó",
+    "Quindío",
+    "Risaralda",
+    "Valle del Cauca"
+   ],
+   "municipios": [
+    "Armenia",
+    "Buenaventura",
+    "Cali",
+    "Cartago",
+    "Manizales",
+    "Montenegro",
+    "Pereira",
+    "Quibdó",
+    "San José del Palmar"
+   ],
+   "estado": "oficial_posible_edan_rud",
+   "cifras": {
+    "departamentos_afectados": 30,
+    "municipios_afectados": 199,
+    "personas_afectadas": 262154,
+    "familias_afectadas": 147464,
+    "viviendas_averiadas": 130000,
+    "viviendas_destruidas": 30664,
+    "heridos": 4437,
+    "fallecidos": 314,
+    "desaparecidos": 262,
+    "rescatados": null
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "|     |     |     |     |\n| --- | --- | --- | --- |\n|  | **DECRETO**\n**1261 DE 2026**\n\n**(Agosto**\n**19)**\n\n**_Por_**\n**_el cual se declara el Estado de Emergencia Económica, Social y Ecológica por_**\n**_grave calamidad pública en parte del territorio nacional_**\n\n**EL**\n**PRESID",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
+  {
    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-273-fallecidos-3-824-heridos-y-377-desaparecidos-3578196",
    "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-273-fallecidos-3-824-heridos-y-377-desaparecidos-3578196",
    "title": "Balance oficial de la UNGRD tras terremoto de magnitud 7 ...",
@@ -26461,8 +26734,8 @@
        "label": "UNGRD SGC balance oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a22576-7adc-77af-9031-c3b522400e30",
-       "query": "UNGRD SGC terremoto Colombia 28-11-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+       "id": "01a22a9c-9322-7238-a6d8-c66d342df4f7",
+       "query": "UNGRD SGC terremoto Colombia 29-11-2026 fallecidos heridos desaparecidos rescatados balance oficial",
        "results": 10,
        "warning": null
       },
@@ -26470,8 +26743,8 @@
        "label": "Gobernacion Alcaldia afectacion por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a22576-8496-7539-8c0a-74d03fdaeb32",
-       "query": "Gobernación Alcaldía terremoto Colombia 28-11-2026 personas familias viviendas municipios departamentos afectados",
+       "id": "01a22a9c-a5b9-705f-b3ff-f32c28f3190e",
+       "query": "Gobernación Alcaldía terremoto Colombia 29-11-2026 personas familias viviendas municipios departamentos afectados",
        "results": 10,
        "warning": null
       },
@@ -26479,8 +26752,8 @@
        "label": "Presidencia reporte oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a22576-8efc-70aa-abb2-05c6b4f512f1",
-       "query": "Presidencia Colombia UNGRD SGC terremoto 28-11-2026 reporte oficial afectados",
+       "id": "01a22a9c-b7e9-75c4-9dc9-53d72c983094",
+       "query": "Presidencia Colombia UNGRD SGC terremoto 29-11-2026 reporte oficial afectados",
        "results": 10,
        "warning": null
       }
@@ -26499,7 +26772,6 @@
      "type": "html",
      "url": "https://portal.gestiondelriesgo.gov.co/Paginas/Noticias/",
      "note": "Listado SharePoint de noticias; los datos útiles están en /Paginas/Noticias/2026/*.aspx.",
-     "http_status": 200,
      "ok": false,
      "result": "error",
      "error": "The operation was aborted due to timeout"
@@ -26654,6 +26926,6 @@
  },
  "archivado_de": {
   "fuente": "worker de extracción de balances (cuenta ajena)",
-  "snapshot": "data/snapshots/2026-11-29/oficiales_feed.json"
+  "snapshot": "data/snapshots/2026-11-30/oficiales_feed.json"
  }
 }

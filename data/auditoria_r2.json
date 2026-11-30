@@ -1,8 +1,8 @@
 {
- "fecha": "2026-11-29",
+ "fecha": "2026-11-30",
  "auditado": true,
- "objetos_en_bucket": 101,
- "objetos_en_manifiesto": 101,
+ "objetos_en_bucket": 102,
+ "objetos_en_manifiesto": 102,
  "faltan_en_r2": [],
  "difieren_en_tamano": [],
  "sobran_en_r2": [],
