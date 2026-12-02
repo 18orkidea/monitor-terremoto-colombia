@@ -1,18 +1,12 @@
 {
- "generado": "2026-11-30",
- "fecha": "2026-11-30",
+ "generado": "2026-12-02",
+ "fecha": "2026-12-02",
  "alertas": [
-  {
-   "tipo": "reportes_ciudadanos",
-   "nivel": "info",
-   "texto": "12 reporte(s) ciudadano(s) nuevos en ChatMap en las últimas 24 h",
-   "n": 12
-  },
   {
    "tipo": "titulares_nuevos",
    "nivel": "info",
-   "texto": "122 titular(es) nuevos sobre el terremoto en los feeds de prensa",
-   "n": 122
+   "texto": "85 titular(es) nuevos sobre el terremoto en los feeds de prensa",
+   "n": 85
   },
   {
    "tipo": "hueco_de_captura_documentado",
@@ -77,15 +71,15 @@
   {
    "tipo": "ops_serie_silenciosa",
    "nivel": "media",
-   "texto": "La OPS lleva 95 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
-   "dias": 95
+   "texto": "La OPS lleva 97 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
+   "dias": 97
   }
  ],
  "balance_consolidado": {
-  "fecha": "2026-11-29",
+  "fecha": "2026-12-01",
   "regla": "serie_consolidada_ui_js",
   "cifras": {
-   "departamentos_afectados": 30,
+   "departamentos_afectados": 16,
    "municipios_afectados": 496,
    "personas_afectadas": 490000,
    "familias_afectadas": 305791,
@@ -93,14 +87,14 @@
    "viviendas_destruidas": 36478,
    "heridos": 4611,
    "fallecidos": 335,
-   "desaparecidos": 188,
+   "desaparecidos": 234,
    "rescatados": 496
   },
   "origen": {
    "departamentos_afectados": {
-    "fecha": "2026-08-19",
-    "medio": "Decreto  1261 de 2026 Nivel Nacional",
-    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S"
+    "fecha": "2026-08-24",
+    "medio": "El Tiempo",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/terremoto-en-colombia-ultimas-noticias-de-hoy-24-de-agosto-balance-y-seguimiento-tras-el-fuerte-movimiento-3580500"
    },
    "municipios_afectados": {
     "fecha": "2026-08-27",
@@ -138,9 +132,9 @@
     "url": "https://www.vanguardia.com/colombia/2026/10/10/terremoto-en-colombia-estas-son-las-cifras-de-muertos-heridos-y-viviendas-afectadas-tras-dos-meses/"
    },
    "desaparecidos": {
-    "fecha": "2026-11-29",
-    "medio": "Gobernación del valle",
-    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
+    "fecha": "2026-12-01",
+    "medio": "NTN24",
+    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
    },
    "rescatados": {
     "fecha": "2026-08-16",
@@ -148,76 +142,48 @@
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742"
    }
   },
-  "ultimo_balance": "2026-11-29",
+  "ultimo_balance": "2026-12-01",
   "ignoradas_del_balance": [
    {
     "cifra": "municipios_afectados",
-    "valor": 470,
+    "valor": 494,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "Agenciapi.co",
-    "url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance"
-   },
-   {
-    "cifra": "personas_afectadas",
-    "valor": 294000,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Agenciapi.co",
-    "url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance"
+    "medio": "NTN24",
+    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
    },
    {
     "cifra": "familias_afectadas",
-    "valor": 143470,
+    "valor": 159924,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "Agenciapi.co",
-    "url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance"
+    "medio": "NTN24",
+    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
    },
    {
     "cifra": "viviendas_averiadas",
-    "valor": 5000,
+    "valor": 178236,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "Gobernación del valle",
-    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
+    "medio": "NTN24",
+    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
    },
    {
     "cifra": "heridos",
-    "valor": 700,
+    "valor": 4592,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "Gobernación del valle",
-    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
+    "medio": "NTN24",
+    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
    },
    {
     "cifra": "fallecidos",
-    "valor": 55,
+    "valor": 329,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "Gobernación del valle",
-    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
-   },
-   {
-    "cifra": "fallecidos",
-    "valor": 312,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Agenciapi.co",
-    "url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance"
-   },
-   {
-    "cifra": "desaparecidos",
-    "valor": 290,
-    "motivo": "mismo corte que el vigente (29-nov-2026) con otra cifra",
-    "medio": "Agenciapi.co",
-    "url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance"
-   },
-   {
-    "cifra": "rescatados",
-    "valor": 358,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Agenciapi.co",
-    "url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance"
+    "medio": "NTN24",
+    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
    }
   ],
   "derivado_de": {
    "url": "https://monitor-terremoto-colombia-oficiales-ai.inforesidencias.workers.dev/oficiales.json",
-   "snapshot": "data/snapshots/2026-11-30/oficiales_feed.json",
-   "items": 309,
+   "snapshot": "data/snapshots/2026-12-02/oficiales_feed.json",
+   "items": 312,
    "regla_sha256": "b839e452fab2655d4d87ca25d417b846f15724df0bef931d7f299050b085dc1b"
   }
  }
