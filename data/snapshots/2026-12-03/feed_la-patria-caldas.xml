@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="https://www.lapatria.com/">
+  <channel>
+    <title>La Patria</title>
+    <link>https://www.lapatria.com/</link>
+    <description><![CDATA[]]></description>
+    <language>es</language>
+        <pubDate>Thu, 03 Dec 26 00:00:00 -0500</pubDate>
+<item>
+  <title>VENTA LOTES</title>
+  <link>https://www.lapatria.com/clasificados/venta-lotes-2</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA LOTES&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-04-22T08:27:38-05:00" title="Miércoles, Abril 22, 2026 - 08:27" class="datetime"&gt;Mié, 22/04/2026 - 08:27&lt;/time&gt;
+&lt;/span&gt;
+
+  &lt;div class="field field--name-field-lp-price field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Precio&lt;/div&gt;
+              &lt;div class="field__item"&gt;4.500.000.000&lt;/div&gt;
+          &lt;/div&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=81819&amp;amp;2=bookmark&amp;amp;3=rss" token="Tub1nbbQ8uBXraJbv5OadmdavOhMp2LKhGj_OTW6GX0"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-lp-subtitle field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Subtítulo&lt;/div&gt;
+              &lt;div class="field__item"&gt;A 5 KM DE ZONA FRANCA LA VIRGINIA &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;3122612255&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 22 Apr 2026 13:27:38 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">81819 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Cuerdas y Voces: la Orquesta de Cámara de Caldas rindió tributo a Il Divo en Manizales</title>
+  <link>https://www.lapatria.com/galerias/cuerdas-y-voces-la-orquesta-de-camara-de-caldas-rindio-tributo-il-divo-en-manizales</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Cuerdas y Voces: la Orquesta de Cámara de Caldas rindió tributo a Il Divo en Manizales&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-03T00:00:00-05:00" title="Jueves, Diciembre 3, 2026 - 00:00" class="datetime"&gt;Jue, 03/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;En el auditorio Santo Domingo Guzmán de la Universidad Católica de Manizales se realizó el concierto Cuerdas y Voces: tributo a Il Divo, junto a la Orquesta de Cámara de Caldas.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/cuerdas-y-voces-la-orquesta-de-camara-de-caldas-rindio-tributo-il-divo-en-manizales" data-a2a-title="Cuerdas y Voces: la Orquesta de Cámara de Caldas rindió tributo a Il Divo en Manizales"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fcuerdas-y-voces-la-orquesta-de-camara-de-caldas-rindio-tributo-il-divo-en-manizales&amp;amp;title=Cuerdas%20y%20Voces%3A%20la%20Orquesta%20de%20C%C3%A1mara%20de%20Caldas%20rindi%C3%B3%20tributo%20a%20Il%20Divo%20en%20Manizales"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">99012 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 3 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-3-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 3 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/65" typeof="schema:Person" property="schema:name" datatype&gt;Luis David Patiño&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-02T22:59:15-05:00" title="Miércoles, Diciembre 2, 2026 - 22:59" class="datetime"&gt;Mié, 02/12/2026 - 22:59&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=99021&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="-1AhlsNA711CEHJU8N58mQdvCMvNnL8ngRky-rNnNjQ"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/LP-01A-03-12-26%20%281%29.jpg" width="794" height="1035" alt="Portada 3 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 3 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 03 Dec 2026 03:59:15 +0000</pubDate>
+          <dc:creator>Luis David Patiño</dc:creator>
+          <guid isPermaLink="false">99021 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>PAPEL SALMON NOVIEMBRE 28 - 2026</title>
+  <link>https://www.lapatria.com/publicacion/papel-salmon-noviembre-28-2026-2</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;PAPEL SALMON NOVIEMBRE 28 - 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/38" typeof="schema:Person" property="schema:name" datatype&gt;GLORIA LUZ ANGEL&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-02T16:10:00-05:00" title="Miércoles, Diciembre 2, 2026 - 16:10" class="datetime"&gt;Mié, 02/12/2026 - 16:10&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=98966&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="eJvkFByafVqjeM8FVs351BbByBVScCSlUDCSGe681NY"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/Portada%20PAPEL%20SALMON%20NOVIEMBRE%2028%20-%202026_0.jpg" width="613" height="400" alt="PAPEL SALMON NOVIEMBRE 28 - 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;De espíritu inquieto, Francisco José convierte la precariedad de la época en estímulo para la invención y la reflexión.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 21:10:00 +0000</pubDate>
+          <dc:creator>GLORIA LUZ ANGEL</dc:creator>
+          <guid isPermaLink="false">98966 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>ARRIENDO CASA</title>
+  <link>https://www.lapatria.com/clasificados/arriendo-casa-15</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;ARRIENDO CASA&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-02T08:16:04-05:00" title="Miércoles, Diciembre 2, 2026 - 08:16" class="datetime"&gt;Mié, 02/12/2026 - 08:16&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=98953&amp;amp;2=bookmark&amp;amp;3=rss" token="Nm-4qJBK0ugYbgkECn2UWYwVZ5_wAN2R0hbpGLl7hTs"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;311-6090720, 301-3977485&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 13:16:04 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">98953 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Venta de vehículo</title>
+  <link>https://www.lapatria.com/clasificados/venta-de-vehiculo-42</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Venta de vehículo&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-02T08:13:30-05:00" title="Miércoles, Diciembre 2, 2026 - 08:13" class="datetime"&gt;Mié, 02/12/2026 - 08:13&lt;/time&gt;
+&lt;/span&gt;
+
+  &lt;div class="field field--name-field-lp-price field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Precio&lt;/div&gt;
+              &lt;div class="field__item"&gt;9.000.000&lt;/div&gt;
+          &lt;/div&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=98952&amp;amp;2=bookmark&amp;amp;3=rss" token="QbMk516w9oFDut8FQGCymOOfLTbvFSCAiX65X_Le6eg"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3365" hreflang="es"&gt;Carros / Motos&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt; 312-2612255.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 13:13:30 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">98952 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Egresados se reunieron para festejar los 60 años de un colegio de Caldas</title>
+  <link>https://www.lapatria.com/galerias/egresados-se-reunieron-para-festejar-los-60-anos-de-un-colegio-de-caldas</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Egresados se reunieron para festejar los 60 años de un colegio de Caldas&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-02T00:00:00-05:00" title="Miércoles, Diciembre 2, 2026 - 00:00" class="datetime"&gt;Mié, 02/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;la Institución Educativa Aureliano Flórez Cardona de Anserma, Caldas, cumplió 60 años al servicio de la comunidad. &amp;nbsp;La Alcaldía entregó reconocimientos y sus egresados se reunieron para festejar.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/egresados-se-reunieron-para-festejar-los-60-anos-de-un-colegio-de-caldas" data-a2a-title="Egresados se reunieron para festejar los 60 años de un colegio de Caldas"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fegresados-se-reunieron-para-festejar-los-60-anos-de-un-colegio-de-caldas&amp;amp;title=Egresados%20se%20reunieron%20para%20festejar%20los%2060%20a%C3%B1os%20de%20un%20colegio%20de%20Caldas"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">98896 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Con una cena en familia, celebró su grado de bachillerato</title>
+  <link>https://www.lapatria.com/galerias/con-una-cena-en-familia-celebro-su-grado-de-bachillerato</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Con una cena en familia, celebró su grado de bachillerato&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-02T00:00:00-05:00" title="Miércoles, Diciembre 2, 2026 - 00:00" class="datetime"&gt;Mié, 02/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Isabelle Sophia Uribe celebró su grado de bachillerato del colegio Bosques del Norte con una cena en el restaurante La Shiraka junto a su familia.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/con-una-cena-en-familia-celebro-su-grado-de-bachillerato" data-a2a-title="Con una cena en familia, celebró su grado de bachillerato"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fcon-una-cena-en-familia-celebro-su-grado-de-bachillerato&amp;amp;title=Con%20una%20cena%20en%20familia%2C%20celebr%C3%B3%20su%20grado%20de%20bachillerato"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">98895 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Con un mensaje de amor, familia despide a "Nachito"</title>
+  <link>https://www.lapatria.com/galerias/con-un-mensaje-de-amor-familia-despide-nachito</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Con un mensaje de amor, familia despide a "Nachito"&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-02T00:00:00-05:00" title="Miércoles, Diciembre 2, 2026 - 00:00" class="datetime"&gt;Mié, 02/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;José Ignacio Giraldo Valencia (1952 - 2025). "Dios te ha recibido en sus brazos y aunque ya no estás entre nosotros, tu hermosa y valiosa presencia ilumina nuestras vidas. En tu aniversario te recordamos con amor y con la alegría de haber tenido el mejor padre, esposo, abuelo y suegro del mundo.Vives y vivirás en nuestros corazones, Nachito". De tu esposa, tus hijos, tus nietas y tus nueras.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/con-un-mensaje-de-amor-familia-despide-nachito" data-a2a-title="Con un mensaje de amor, familia despide a &amp;quot;Nachito&amp;quot;"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fcon-un-mensaje-de-amor-familia-despide-nachito&amp;amp;title=Con%20un%20mensaje%20de%20amor%2C%20familia%20despide%20a%20%22Nachito%22"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">98894 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Wilson, Carolina y Camila compartieron un almuerzo en popular restaurante de Manizales</title>
+  <link>https://www.lapatria.com/galerias/wilson-carolina-y-camila-compartieron-un-almuerzo-en-popular-restaurante-de-manizales</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Wilson, Carolina y Camila compartieron un almuerzo en popular restaurante de Manizales&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-02T00:00:00-05:00" title="Miércoles, Diciembre 2, 2026 - 00:00" class="datetime"&gt;Mié, 02/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Wilson Fernando Ríos, Carolina Ríos y Camila Cano compartieron un almuerzo en el restaurante Asados Chavita.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/wilson-carolina-y-camila-compartieron-un-almuerzo-en-popular-restaurante-de-manizales" data-a2a-title="Wilson, Carolina y Camila compartieron un almuerzo en popular restaurante de Manizales"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fwilson-carolina-y-camila-compartieron-un-almuerzo-en-popular-restaurante-de-manizales&amp;amp;title=Wilson%2C%20Carolina%20y%20Camila%20compartieron%20un%20almuerzo%20en%20popular%20restaurante%20de%20Manizales"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">98893 at https://www.lapatria.com</guid>
+          </item>
+</channel>
+</rss>
