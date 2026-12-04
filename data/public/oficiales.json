@@ -1,8 +1,237 @@
 {
- "generated_at": "2026-12-03T04:01:22.934Z",
- "run_date": "2026-12-02",
- "total": 315,
+ "generated_at": "2026-12-04T04:01:15.189Z",
+ "run_date": "2026-12-03",
+ "total": 318,
  "items": [
+  {
+   "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-15-de-agosto-tras-terremoto-de-7-4-en-colombia-294-fallecidos-3-935-heridos-320-desaparecidos-y-353-rescatados-3578602",
+   "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-15-de-agosto-tras-terremoto-de-7-4-en-colombia-294-fallecidos-3-935-heridos-320-desaparecidos-y-353-rescatados-3578602",
+   "title": "Balance oficial de la UNGRD este 15 de agosto tras terremoto de 7,4 en Colombia: 294 fallecidos, 3.935 heridos y 320 desaparecidos",
+   "snapshot_id": "2026-12-03:https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-15-de-agosto-tras-terremoto-de-7-4-en-colombia-294-fallecidos-3-935-heridos-320-desaparecidos-y-353-rescatados-3578602",
+   "search_date": "2026-12-03",
+   "search_query": "UNGRD SGC terremoto Colombia 03-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+   "publisher": {
+    "name": "El Tiempo",
+    "domain": "eltiempo.com",
+    "channel": "web",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-15-de-agosto-tras-terremoto-de-7-4-en-colombia-294-fallecidos-3-935-heridos-320-desaparecidos-y-353-rescatados-3578602"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    },
+    {
+     "id": "SGC",
+     "name": "Servicio Geológico Colombiano",
+     "type": "oficial_nacional",
+     "url": "https://www.sgc.gov.co/"
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - prensa temporal encontrada",
+   "source_level": "temporal_prensa",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "temporal_prensa",
+   "content_sha256": "9bf5364a6c17ff48295f7b1228487190f05ff62ec77699fe48099fac98085ce3",
+   "captured_at": "2026-12-04T04:01:10.208Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a23f35-941b-75e6-9765-a184a290e4a4",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:UNGRD SGC balance oficial por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# Balance oficial de la UNGRD este 15 de agosto tras terremoto de 7,4 en Colombia: 294 fallecidos, 3.935 heridos y 320 desaparecidos\n\n![UNGRD/EFE](https://imagenes2.eltiempo.com/files/image_1200_535/files/fp/uploads/2026/08/14/6a7f4d88d64ed.r_d.572-268.png)\n\n### **Balance oficial de víctimas y población afectada por el terremoto**\nEl nuevo consolidado nacional establece:\n- **Personas fallecidas:** 294\n- **Personas heridas:** 3.935\n- **Personas desaparecidas:** 320\n- **Personas rescatadas:** 353\n- **Departamentos afectados:** 15\n- **Municipios afectados:** 448\n- **Familias afectadas:** 54.008\n- **Personas afectadas:** 115.461\n\n### **Viviendas destruidas y daños en infraestructura tras el fuerte sismo**\nEl informe también registra **daños en viviendas, edificaciones, infraestructura** y servicios esenciales:\n- **Viviendas averiadas:** 81.506\n- **Viviendas destruidas:** 14.493\n- **Edificios colapsados:** 66\n- **Centros de salud afectados:** 241\n- **Centros educativos afectados:**  2.612\n- **Centros comunitarios afectados:** 3.621\n- **Vías afectadas:** 298\n- **Acueductos afectados:** 59\n- **Puentes vehiculares afectados:** 44\n- **Puentes peatonales afectados:** 5\n- **Aeropuertos afectados:** 5.\n\nEl reporte oficial también **da cuenta de 578 animales afectados y 188 rescatados.**\n\n### **Gobierno prepara plan de reconstrucción**\nEl plan se desarrollará bajo las directrices del **presidente de la República** y articulará las capacidades de la **Unidad Nacional para la Gestión del Riesgo de Desastres (UNGRD)**, el **Ministerio de Vivienda**, los **empresarios** y las **entidades territoriales**, junto con otros actores públicos y privados, entidades financieras y organismos de cooperación.\n\nLa **coordinación de las acciones y los recursos** se llevará a cabo en el marco del **Fondo Milagro**, creado por el Gobierno Nacional como instrumento para **articular los esfuerzos destinados a la reconstrucción** de las zonas afectadas.\n\nEl **terremoto** afectó a los departamentos de Caldas, Quindío y Chocó, región del Pacífico colombiano donde se ubicó el epicentro, en el municipio de San José del Palmar.",
+   "publicado_en": "2026-08-15T10:18:42-05:00",
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": "2026-08-15",
+   "departamentos": [
+    "Caldas",
+    "Chocó",
+    "Quindío"
+   ],
+   "municipios": [
+    "San José del Palmar"
+   ],
+   "estado": "oficial_con_posibles_cifras",
+   "cifras": {
+    "departamentos_afectados": 15,
+    "municipios_afectados": 448,
+    "personas_afectadas": 115461,
+    "familias_afectadas": 54008,
+    "viviendas_averiadas": 81506,
+    "viviendas_destruidas": 14493,
+    "heridos": 3935,
+    "fallecidos": 294,
+    "desaparecidos": 320,
+    "rescatados": 188
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# Balance oficial de la UNGRD este 15 de agosto tras terremoto de 7,4 en Colombia: 294 fallecidos, 3.935 heridos y 320 desaparecidos\n\n![UNGRD/EFE](https://imagenes2.eltiempo.com/files/image_1200_535/files/fp/uploads/2026/08/14/6a7f4d88d64ed.r_d.572-268.png)\n\n### **Balance oficial",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KY92Eix7Wu8",
+   "publication_url": "https://www.youtube.com/watch?v=KY92Eix7Wu8",
+   "title": "Nuevo balance de terremoto en Colombia: UNGRD reporta 239 muertes y 3.755 heridos",
+   "snapshot_id": "2026-12-03:https://www.youtube.com/watch?v=KY92Eix7Wu8",
+   "search_date": "2026-12-03",
+   "search_query": "UNGRD SGC terremoto Colombia 03-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+   "publisher": {
+    "name": "YouTube",
+    "domain": "youtube.com",
+    "channel": "youtube",
+    "url": "https://www.youtube.com/watch?v=KY92Eix7Wu8"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - búsqueda diaria por fecha",
+   "source_level": "busqueda_web_temporal",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "busqueda_web_temporal",
+   "content_sha256": "2fcf0028df7f1776f981538251262aab0b0c462820c471bca84cd4ce99979b86",
+   "captured_at": "2026-12-04T04:01:10.208Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a23f35-941b-75e6-9765-a184a290e4a4",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:UNGRD SGC balance oficial por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "![Thumbnail (1920x1080)](https://i.ytimg.com/vi_webp/KY92Eix7Wu8/maxresdefault.webp)\n# [Nuevo balance de terremoto en Colombia: UNGRD reporta 239 muertes y 3.755 heridos](https://www.youtube.com/watch?v=KY92Eix7Wu8)\n\n**Visibility**: Public  \n**Uploaded by**: [Noticias Caracol](https://www.youtube.com/@noticiascaracol)  \n**Uploaded at**: 2026-08-12  \n**Length**: 09:42  \n**Views**: 74798  \n**Likes**: 705  \n**Category**: News & Politics\n\n## Description\n\nSegún un nuevo reporte de la Evaluación Situacional de Daños de la UNGRD, con corte al 12 de agosto a las 7:30 a. m., el terremoto de magnitud 7,4 deja más afectaciones. El reporte contabiliza: 239 fallecidos, 287 desaparecidos, 3.755 heridos y 1.667 centros educativos afectados. El Valle del Cauca concentra el mayor número de víctimas mortales, con 125 fallecidos; Risaralda con 94; Chocó con 14; y Caldas con 6.\n\n## Transcript\n\nY a 55 minutos de la mañana, mucha atención, Nicole Buitrago, sigue aumentando la cifra de fallecidos por el terremoto en Colombia, adelante.  \nJuan Camilo, se acaba de conocer este nuevo reporte del puesto de mando unificado a nivel nacional con corte a las 7:30 de la mañana. Reportan 239 personas fallecidas, 49,214 personas damnificadas, lo que reúne acerca de 24,000 familias. Estamos hablando de 3,755 heridos que han sido registrados en estos sitios de la catástrofe y que han sido dirigidos a centros hospitalarios.  \nY hay una cifra muy importante porque hasta el día de ayer todavía no teníamos un resumen, un resultado de los desaparecidos, pero ya el puesto de mando unificado asegura que esta cifra incrementó a 287 personas de las que todavía no se tiene ningún rastro y que están siendo buscadas. Ahora hablemos de la infraestructura, porque lo que registran son 9,215 viviendas destruidas, completamente destruidas, 45,457 viviendas que tienen que ser reconstruidas porque necesitan algún tipo o tienen algún tipo de afectación. Si hablamos del sector educativo, hasta el día de ayer estaban cerca a 1,100 centros educativos, ya hoy se registran 1,667 entre colegios, escuelas y universidades afectados tras este sismo. Hablamos también de 20 puentes vehiculares y 188 centros de salud que registran en este momento el puesto de mando unificado nacional.  \nYo le tengo que decir que en este puesto que se está dando en la ciudad de Bogotá, pues ya están conectadas las autoridades que estaban en este momento desplegadas en diferentes municipios.  \nVamos a dar reporte de desaparecidos las personas, precisamente 287 desaparecidos está reportando a esta hora el gobierno nacional.  \nAvance de Noticias Caracol.  \nLa Unidad Nacional de Gestión del Riesgo reporta 14 departamentos afectados, 403 municipios, 239 fallecidos, 3755 heridos y 332 personas rescatadas.  \nDe otra parte, el Instituto Nacional de Medicina Legal entregó un nuevo reporte sobre las víctimas del terremoto que sacudió al país el pasado lunes. De los 202 cuerpos que han ingresado a la entidad, 122 ya fueron identificados.",
+   "publicado_en": "2026-08-12T09:54:09-07:00",
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": "2026-08-12",
+   "departamentos": [
+    "Caldas",
+    "Chocó",
+    "Risaralda",
+    "Valle del Cauca"
+   ],
+   "municipios": [],
+   "estado": "oficial_posible_edan_rud",
+   "cifras": {
+    "departamentos_afectados": 14,
+    "municipios_afectados": null,
+    "personas_afectadas": 49214,
+    "familias_afectadas": null,
+    "viviendas_averiadas": null,
+    "viviendas_destruidas": 9215,
+    "heridos": 3755,
+    "fallecidos": 239,
+    "desaparecidos": 287,
+    "rescatados": 332
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "![Thumbnail (1920x1080)](https://i.ytimg.com/vi_webp/KY92Eix7Wu8/maxresdefault.webp)\n# [Nuevo balance de terremoto en Colombia: UNGRD reporta 239 muertes y 3.755 heridos](https://www.youtube.com/watch?v=KY92Eix7Wu8)\n\n**Visibility**: Public  \n**Uploaded by**: [Noticias Caracol](ht",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
+  {
+   "url": "https://reliefweb.int/report/colombia/respuesta-al-terremoto-en-colombia-reporte-de-situacion-14-3-de-noviembre-de-2026",
+   "publication_url": "https://reliefweb.int/report/colombia/respuesta-al-terremoto-en-colombia-reporte-de-situacion-14-3-de-noviembre-de-2026",
+   "title": "Respuesta al terremoto en Colombia Reporte de situación #14 | 3 de noviembre de 2026",
+   "snapshot_id": "2026-12-03:https://reliefweb.int/report/colombia/respuesta-al-terremoto-en-colombia-reporte-de-situacion-14-3-de-noviembre-de-2026",
+   "search_date": "2026-12-03",
+   "search_query": "Gobernación Alcaldía terremoto Colombia 03-12-2026 personas familias viviendas municipios departamentos afectados",
+   "publisher": {
+    "name": "ReliefWeb",
+    "domain": "reliefweb.int",
+    "channel": "web",
+    "url": "https://reliefweb.int/report/colombia/respuesta-al-terremoto-en-colombia-reporte-de-situacion-14-3-de-noviembre-de-2026"
+   },
+   "reported_data_source": [],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - búsqueda diaria por fecha",
+   "source_level": "busqueda_web_temporal",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "busqueda_web_temporal",
+   "content_sha256": "b15fa07ecd28ae9855c49c50abb4e62923bd81b603a457e1652e2e17eb23c542",
+   "captured_at": "2026-12-04T04:01:10.208Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a23f35-9fdb-764a-9d68-4e2438d32ce7",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:Gobernacion Alcaldia afectacion por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "## Attachments\n\n- [![Preview of COL_SitRep14_031126_ES_.pdf](https://reliefweb.int/sites/default/files/styles/small/public/previews/aa/2c/aa2c68a0-e3c6-5f9e-98d0-fd374df171b9.png?2752039-1-0)**Download Report**(PDF | 490.71 KB)](https://reliefweb.int/attachments/aa2c68a0-e3c6-5f9e-98d0-fd374df171b9/COL_SitRep14_031126_ES_.pdf)\n\n**CONTEXTO GENERAL**\n\nDe acuerdo con la información consolidada del Registro Único de Damnificados – RUD, información sectorial y la evaluación EDANPRI a corte de octubre hay 778.281 personas afectadas registradas, 326.648 jefes de hogar, 255.079 viviendas afectadas entre las que se cuentan 203.301 averiadas y 51.778 destruidas, 5.309 sedes educativas afectadas con 1.042.228 estudiantes y de ellas 547 sedes requieren reconstrucción total, y 4.238 personas heridas, 358 fallecidas y 98 desaparecidos en 409 municipios de 16 departamentos.\n\nDurante las dos últimas semanas, la respuesta frente al terremoto ha continuado desplazándose hacia acciones de recuperación y reconstrucción, con énfasis en vivienda, infraestructura de salud, reactivación económica y recuperación de equipamientos afectados. Este 30 de octubre, el Gobierno anunció una inversión inicial estimada de $1,7 billones para la reconstrucción del sector vivienda y una meta de entregar hasta 5.000 viviendas nuevas a familias damnificadas, la estrategia contempla adquirir y entregar viviendas que ya están construidas y disponibles en el inventario de los constructores. Sin embargo, resulta necesario mantener el seguimiento a las familias que permanecen en alojamientos temporales y a las comunidades rurales y étnicas que enfrentan mayores dificultades de acceso a servicios y asistencia.\n\nAdemás, en esta última semana el Ministerio de Educación Nacional socializó el mecanismo de Obras por Impuestos para la Reconstrucción (OXI-R), orientado a financiar la recuperación de sedes educativas afectadas por el terremoto, aunque se han desarrollado acciones para restablecer la prestación del servicio educativo, persiste una necesidad importante de recuperación física de las escuelas, particularmente en los territorios más afectados.",
+   "publicado_en": null,
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": null,
+   "departamentos": [],
+   "municipios": [],
+   "estado": "oficial_posible_edan_rud",
+   "cifras": {
+    "departamentos_afectados": null,
+    "municipios_afectados": null,
+    "personas_afectadas": 778281,
+    "familias_afectadas": null,
+    "viviendas_averiadas": 255079,
+    "viviendas_destruidas": null,
+    "heridos": 4238,
+    "fallecidos": 358,
+    "desaparecidos": 98,
+    "rescatados": null
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "ninguna",
+   "cita": "## Attachments\n\n- [![Preview of COL_SitRep14_031126_ES_.pdf](https://reliefweb.int/sites/default/files/styles/small/public/previews/aa/2c/aa2c68a0-e3c6-5f9e-98d0-fd374df171b9.png?2752039-1-0)**Download Report**(PDF | 490.71 KB)](https://reliefweb.int/attachments/aa2c68a0-e3c6-5f9",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
   {
    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-287-fallecidos-3-975-heridos-y-378-desaparecidos-3578445",
    "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-287-fallecidos-3-975-heridos-y-378-desaparecidos-3578445",
@@ -27183,8 +27412,8 @@
        "label": "UNGRD SGC balance oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a23a0f-907d-7005-8406-e23acae723b0",
-       "query": "UNGRD SGC terremoto Colombia 02-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+       "id": "01a23f35-941b-75e6-9765-a184a290e4a4",
+       "query": "UNGRD SGC terremoto Colombia 03-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
        "results": 10,
        "warning": null
       },
@@ -27192,8 +27421,8 @@
        "label": "Gobernacion Alcaldia afectacion por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a23a0f-9bec-70ee-b44f-031702fbb403",
-       "query": "Gobernación Alcaldía terremoto Colombia 02-12-2026 personas familias viviendas municipios departamentos afectados",
+       "id": "01a23f35-9fdb-764a-9d68-4e2438d32ce7",
+       "query": "Gobernación Alcaldía terremoto Colombia 03-12-2026 personas familias viviendas municipios departamentos afectados",
        "results": 10,
        "warning": null
       },
@@ -27201,8 +27430,8 @@
        "label": "Presidencia reporte oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a23a0f-a620-727b-aed7-64b43d5eebee",
-       "query": "Presidencia Colombia UNGRD SGC terremoto 02-12-2026 reporte oficial afectados",
+       "id": "01a23f35-af99-76ce-b502-90763ae3b78e",
+       "query": "Presidencia Colombia UNGRD SGC terremoto 03-12-2026 reporte oficial afectados",
        "results": 10,
        "warning": null
       }
@@ -27344,9 +27573,9 @@
      "note": "Portal oficial de noticias; puede bloquear 403 a tráfico automatizado.",
      "http_status": 200,
      "ok": true,
-     "links_found": 120,
-     "candidates": 0,
-     "result": "no_event_specific_links"
+     "links_found": 121,
+     "candidates": 1,
+     "result": "candidate_links"
     }
    ]
   },
@@ -27381,6 +27610,6 @@
  },
  "archivado_de": {
   "fuente": "worker de extracción de balances (cuenta ajena)",
-  "snapshot": "data/snapshots/2026-12-03/oficiales_feed.json"
+  "snapshot": "data/snapshots/2026-12-04/oficiales_feed.json"
  }
 }
