@@ -1,8 +1,254 @@
 {
- "generated_at": "2026-12-04T04:01:15.189Z",
- "run_date": "2026-12-03",
- "total": 318,
+ "generated_at": "2026-12-05T04:01:09.837Z",
+ "run_date": "2026-12-04",
+ "total": 321,
  "items": [
+  {
+   "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-273-fallecidos-3-824-heridos-y-377-desaparecidos-3578196",
+   "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-273-fallecidos-3-824-heridos-y-377-desaparecidos-3578196",
+   "title": "Balance oficial de la UNGRD tras terremoto de magnitud 7,4 en Colombia: 281 fallecidos, 3.971 heridos y 379 desaparecidos",
+   "snapshot_id": "2026-12-04:https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-273-fallecidos-3-824-heridos-y-377-desaparecidos-3578196",
+   "search_date": "2026-12-04",
+   "search_query": "UNGRD SGC terremoto Colombia 04-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+   "publisher": {
+    "name": "El Tiempo",
+    "domain": "eltiempo.com",
+    "channel": "web",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-273-fallecidos-3-824-heridos-y-377-desaparecidos-3578196"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - prensa temporal encontrada",
+   "source_level": "temporal_prensa",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "temporal_prensa",
+   "content_sha256": "f88578c6129ed8317c2a7152645fc6767847288aaf395d30231e57de1a5acba2",
+   "captured_at": "2026-12-05T04:01:02.092Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a2445b-f03f-72dc-abac-73e9f37d8e39",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:UNGRD SGC balance oficial por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# Balance oficial de la UNGRD tras terremoto de magnitud 7,4 en Colombia: 281 fallecidos, 3.971 heridos y 379 desaparecidos\n\n## El consolidado contempla, además, daños en viviendas, centros educativos y servicios esenciales en las zonas impactadas.\n\n![UNGRD/EFE](https://imagenes2.eltiempo.com/files/image_1200_535/files/fp/uploads/2026/08/13/6a7e0293687cb.r_d.600-268.png)\n\nEl Gobierno presentó el balance oficial de la emergencia este jueves 13 de agosto. Foto: UNGRD/EFE\n\n### Cifras oficiales de víctimas que deja el terremoto en Colombia\n\nEl consolidado presentado por la UNGRD, con corte de las 5 de la tarde, reporta las siguientes cifras de afectación a la población:\n\n- **Familias afectadas:** 44.936.\n- **Personas afectadas:** 102.105.\n- **Fallecidos:** 281.\n- **Heridos:** 3.971.\n- **Desaparecidos:** 379, según cifras de la Fiscalía General de la Nación.\n- **Departamentos afectados:** 15.\n- **Municipios afectados:** 426.\n- **Personas rescatadas:** 348.\n\nDe los fallecidos, **260 han ingresado a Medicina Legal**, **246 han sido reconocidos** y **222 cuerpos han sido entregados a sus familias.**\n\n![Tragedia en Colombia tras fuerte terremoto.](https://imagenes2.eltiempo.com/files/image_600_455/files/fp/uploads/2026/08/13/6a7dd9020bf6e.r_d.640-360-6316.jpeg)\n\nEl terremoto tuvo una magnitud de 7,4 y su epicentro estuvo en San José del Palmar. Foto:SERGIO CÁRDENAS/ EL TIEMPO\n\n### Daños en viviendas e infraestructura por el terremoto en Colombia\n\nEl balance presentado por la entidad también da cuenta de **daños en viviendas, edificaciones y servicios esenciales**:\n\n- **Viviendas destruidas:** 10.677.\n- **Viviendas averiadas:** 65.841.\n- **Edificios colapsados:** 127.\n- **Centros educativos afectados:** 2.136.\n- **Centros de salud afectados:** 236.\n- **Centros comunitarios afectados:** 825.\n- **Vías:** 198.\n- **Puentes vehiculares:** 34.\n- **Puentes peatonales:** 12.\n- **Acueductos afectados:** 71.\n- **Entidades bancarias afectadas:** 29.\n- **Aeropuertos afectados:** 5.\n\nEl reporte oficial también registra **243 animales afectados** y **169 rescatados**, que permanecen en **albergues con atención veterinaria**.\n\n### Imágenes satelitales y drones respaldan monitoreo de municipios afectados\n\nDurante una rueda de prensa este jueves, David Santiago Tamayo Roldán, **director de la UNGRD**, también se refirió a las herramientas tecnológicas utilizadas **para evaluar las zonas afectadas por el terremoto**. Explicó que, mediante alianzas con la **NASA** y otras entidades, **se han procesado 166 imágenes satelitales de alta definición.**\n\n![Brigada de socorristas mexicanos Los Topos Aztecas en Cali tras el terremoto.](https://imagenes2.eltiempo.com/files/image_120_120/files/fp/uploads/2026/08/13/6a7deb55e0737.r_d.982-349.jpeg)\n\n### Gobierno mantiene monitoreo del volcán Puracé en alerta naranja\n\nAunque el terremoto **constituye la prioridad nacional**, Tamayo precisó que la UNGRD mantiene la **atención sobre otras situaciones críticas** que permanecen activas en el territorio.\n\nLa entidad trabaja de manera simultánea frente al sismo, la **actividad volcánica y los incendios forestales**. En el caso del **volcán Puracé**, que continúa en **alerta naranja**, una **comisión técnica de la UNGRD** permanece en la zona desde el pasado fin de semana **para evaluar su actividad.**\n\nEl director de la UNGRD señaló que este seguimiento hace parte del **despliegue técnico y humano que el Gobierno** mantiene frente a las **diferentes emergencias activas en el país.**",
+   "publicado_en": "2026-08-13T13:05:00-05:00",
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": "2026-08-13",
+   "departamentos": [
+    "Chocó"
+   ],
+   "municipios": [
+    "San José del Palmar"
+   ],
+   "estado": "oficial_con_posibles_cifras",
+   "cifras": {
+    "departamentos_afectados": 15,
+    "municipios_afectados": 426,
+    "personas_afectadas": 102105,
+    "familias_afectadas": 44936,
+    "viviendas_averiadas": 65841,
+    "viviendas_destruidas": 10677,
+    "heridos": 3971,
+    "fallecidos": 281,
+    "desaparecidos": 379,
+    "rescatados": 169
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# Balance oficial de la UNGRD tras terremoto de magnitud 7,4 en Colombia: 281 fallecidos, 3.971 heridos y 379 desaparecidos\n\n## El consolidado contempla, además, daños en viviendas, centros educativos y servicios esenciales en las zonas impactadas.",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
+  {
+   "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133",
+   "publication_url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133",
+   "title": "Nuevo balance de la UNGRD: estas son las afectaciones y cifra de fallecidos que ha dejado el terremoto en Colombia",
+   "snapshot_id": "2026-12-04:https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133",
+   "search_date": "2026-12-04",
+   "search_query": "UNGRD SGC terremoto Colombia 04-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+   "publisher": {
+    "name": "NTN24",
+    "domain": "ntn24.com",
+    "channel": "web",
+    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - búsqueda diaria por fecha",
+   "source_level": "busqueda_web_temporal",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "busqueda_web_temporal",
+   "content_sha256": "676852956ddf713213446a89362bea32fa906468215acf688bb842cf406f058b",
+   "captured_at": "2026-12-05T04:01:02.092Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a2445b-f03f-72dc-abac-73e9f37d8e39",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:UNGRD SGC balance oficial por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# Nuevo balance de la UNGRD: estas son las afectaciones y cifra de fallecidos que ha dejado el terremoto en Colombia\n\nagosto 24, 2026\n\nPor: Redacción NTN24\n\n![Cifras actualizadas del terremoto en Colombia - EFE](https://intn24.lalr.co/cms/2026/08/24103819/Cifras-actualizadas-del-terremoto-en-Colombia-EFE.jpg)\n\nLas cifras muestran que, dos semanas después del terremoto, las consecuencias de la emergencia continúan extendiéndose a distintos ámbitos de las comunidades afectadas.\n\nEste lunes 24 de agosto se cumplen dos semanas del terremoto de magnitud 7,4 registrado el pasado 10 de agosto, cuyo epicentro estuvo ubicado en San José del Palmar, Chocó. A 14 días de la emergencia, el más reciente balance de la Unidad Nacional para la Gestión del Riesgo de Desastres (UNGRD), con corte a las 6:30 de la mañana, da cuenta de la magnitud de las afectaciones.\n\n**Según las cifras oficiales, la emergencia ha dejado 329 personas fallecidas, 4.592 heridas y 234 desaparecidas.** Además, los organismos de atención y respuesta han logrado rescatar a 364 personas durante las labores desplegadas desde el momento en que ocurrió el terremoto.\n\n**Esta tragedia ha dejado a 16 departamentos y 494 municipios afectados, donde se contabilizan 159.924 familias que han sufrido las consecuencias de la emergencia, lo que representa un total de 324.157 personas perjudicadas por algún tipo de afectación derivada del terremoto.**\n\nUno de los principales impactos continúa concentrado en las viviendas. El reporte de la UNGRD registra 178.236 viviendas averiadas y otras 31.519 completamente destruidas. A estas cifras se suman 5.884 edificios que presentan afectaciones y 591 que han colapsado como consecuencia de la emergencia.\n\nAsimismo, las afectaciones también alcanzan diferentes sectores de infraestructura y servicios esenciales. **Según el balance nacional, 378 centros de salud han resultado afectados, al igual que 3.726 centros educativos y 4.140 centros comunitarios.**\n\nEn materia de movilidad, el reporte señala afectaciones en 435 vías, mientras que cinco aeropuertos presentan daños. A esto se suman 115 acueductos afectados, además de 70 puentes vehiculares y 15 puentes peatonales que registran algún tipo de afectación.\n\nDel mismo modo, la emergencia también ha tenido consecuencias sobre los animales. **El balance actualizado de la UNGRD señala que 1.764 animales han resultado afectados, mientras que los organismos que participan en las labores de atención han logrado rescatar a 2.847.**\n\nFinalmente, mientras avanzan las labores de atención y recuperación en los territorios afectados, el balance de la UNGRD permite dimensionar el impacto que ha tenido el terremoto de magnitud 7,4 en Colombia y las condiciones que enfrentan las comunidades cuando se cumplen 14 días desde la tragedia.",
+   "publicado_en": null,
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": null,
+   "departamentos": [
+    "Chocó"
+   ],
+   "municipios": [
+    "San José del Palmar"
+   ],
+   "estado": "oficial_con_posibles_cifras",
+   "cifras": {
+    "departamentos_afectados": null,
+    "municipios_afectados": 494,
+    "personas_afectadas": null,
+    "familias_afectadas": 159924,
+    "viviendas_averiadas": 178236,
+    "viviendas_destruidas": null,
+    "heridos": 4592,
+    "fallecidos": 329,
+    "desaparecidos": 234,
+    "rescatados": null
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": [
+      "personas_afectadas < familias_afectadas",
+      "personas_afectadas < heridos"
+     ]
+    },
+    {
+     "intento": 2,
+     "sobre": "texto_crudo",
+     "incoherencias": [
+      "personas_afectadas < familias_afectadas",
+      "personas_afectadas < heridos"
+     ]
+    }
+   ],
+   "extraccion_descartada": {
+    "cifras": [
+     "personas_afectadas"
+    ],
+    "motivo": [
+     "personas_afectadas < familias_afectadas",
+     "personas_afectadas < heridos"
+    ]
+   },
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# Nuevo balance de la UNGRD: estas son las afectaciones y cifra de fallecidos que ha dejado el terremoto en Colombia\n\nagosto 24, 2026\n\nPor: Redacción NTN24\n\n![Cifras actualizadas del terremoto en Colombia - EFE](https://intn24.lalr.co/cms/2026/08/24103819/Cifras-actualizadas-del-",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
+  {
+   "url": "https://www.cali.gov.co/gobierno/publicaciones/193607/terremoto-de-cali-repositorio-oficial-de-informacion/",
+   "publication_url": "https://www.cali.gov.co/gobierno/publicaciones/193607/terremoto-de-cali-repositorio-oficial-de-informacion/",
+   "title": "Terremoto de Cali | Repositorio Oficial de Información",
+   "snapshot_id": "2026-12-04:https://www.cali.gov.co/gobierno/publicaciones/193607/terremoto-de-cali-repositorio-oficial-de-informacion/",
+   "search_date": "2026-12-04",
+   "search_query": "Gobernación Alcaldía terremoto Colombia 04-12-2026 personas familias viviendas municipios departamentos afectados",
+   "publisher": {
+    "name": "502 Bad Gateway",
+    "domain": "cali.gov.co",
+    "channel": "web",
+    "url": "https://www.cali.gov.co/gobierno/publicaciones/193607/terremoto-de-cali-repositorio-oficial-de-informacion/"
+   },
+   "reported_data_source": [
+    {
+     "id": "alcaldia",
+     "name": "Alcaldía citada en el texto",
+     "type": "oficial_municipal_por_verificar",
+     "url": null
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - fuente institucional oficial encontrada",
+   "source_level": "oficial_institucional",
+   "official": true,
+   "temporal_source_policy": "institucion_oficial_no_edan",
+   "original_source_level": "oficial_institucional",
+   "content_sha256": "dfcff6f1862705d826df8f4771a50e0bf5f1e48dc85da602c0465d102202dc50",
+   "captured_at": "2026-12-05T04:01:02.092Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a2445b-fbba-703c-a756-78c4e8648a17",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:Gobernacion Alcaldia afectacion por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# 502 Bad Gateway\n\n* * *\n\nnginx",
+   "publicado_en": null,
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": null,
+   "departamentos": [],
+   "municipios": [],
+   "estado": "oficial_no_relacionado",
+   "cifras": {
+    "departamentos_afectados": null,
+    "municipios_afectados": null,
+    "personas_afectadas": null,
+    "familias_afectadas": null,
+    "viviendas_averiadas": null,
+    "viviendas_destruidas": null,
+    "heridos": null,
+    "fallecidos": null,
+    "desaparecidos": null,
+    "rescatados": null
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "ninguna",
+   "cita": "# 502 Bad Gateway\n\n* * *\n\nnginx",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
   {
    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-15-de-agosto-tras-terremoto-de-7-4-en-colombia-294-fallecidos-3-935-heridos-320-desaparecidos-y-353-rescatados-3578602",
    "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-15-de-agosto-tras-terremoto-de-7-4-en-colombia-294-fallecidos-3-935-heridos-320-desaparecidos-y-353-rescatados-3578602",
@@ -27412,8 +27658,8 @@
        "label": "UNGRD SGC balance oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a23f35-941b-75e6-9765-a184a290e4a4",
-       "query": "UNGRD SGC terremoto Colombia 03-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+       "id": "01a2445b-f03f-72dc-abac-73e9f37d8e39",
+       "query": "UNGRD SGC terremoto Colombia 04-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
        "results": 10,
        "warning": null
       },
@@ -27421,8 +27667,8 @@
        "label": "Gobernacion Alcaldia afectacion por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a23f35-9fdb-764a-9d68-4e2438d32ce7",
-       "query": "Gobernación Alcaldía terremoto Colombia 03-12-2026 personas familias viviendas municipios departamentos afectados",
+       "id": "01a2445b-fbba-703c-a756-78c4e8648a17",
+       "query": "Gobernación Alcaldía terremoto Colombia 04-12-2026 personas familias viviendas municipios departamentos afectados",
        "results": 10,
        "warning": null
       },
@@ -27430,8 +27676,8 @@
        "label": "Presidencia reporte oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a23f35-af99-76ce-b502-90763ae3b78e",
-       "query": "Presidencia Colombia UNGRD SGC terremoto 03-12-2026 reporte oficial afectados",
+       "id": "01a2445c-04f5-70e5-afcf-73dc1d8a5e49",
+       "query": "Presidencia Colombia UNGRD SGC terremoto 04-12-2026 reporte oficial afectados",
        "results": 10,
        "warning": null
       }
@@ -27450,11 +27696,9 @@
      "type": "html",
      "url": "https://portal.gestiondelriesgo.gov.co/Paginas/Noticias/",
      "note": "Listado SharePoint de noticias; los datos útiles están en /Paginas/Noticias/2026/*.aspx.",
-     "http_status": 200,
-     "ok": true,
-     "links_found": 189,
-     "candidates": 0,
-     "result": "no_event_specific_links"
+     "ok": false,
+     "result": "error",
+     "error": "The operation was aborted due to timeout"
     },
     {
      "role": "vista_sharepoint",
@@ -27574,7 +27818,7 @@
      "http_status": 200,
      "ok": true,
      "links_found": 121,
-     "candidates": 1,
+     "candidates": 2,
      "result": "candidate_links"
     }
    ]
@@ -27610,6 +27854,6 @@
  },
  "archivado_de": {
   "fuente": "worker de extracción de balances (cuenta ajena)",
-  "snapshot": "data/snapshots/2026-12-04/oficiales_feed.json"
+  "snapshot": "data/snapshots/2026-12-05/oficiales_feed.json"
  }
 }
