@@ -1,0 +1,682 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Diario Occidente</title>
+	<atom:link href="https://occidente.co/feed/" rel="self" type="application/rss+xml" />
+	<link>https://occidente.co/</link>
+	<description>Noticias de Cali, Valle y Colombia.</description>
+	<lastBuildDate>Sun, 06 Dec 2026 14:30:00 +0000</lastBuildDate>
+	<language>es-CO</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1</generator>
+
+<image>
+	<url>https://occidente.co/wp-content/uploads/2024/06/cropped-ico-occide-32x32.png</url>
+	<title>Diario Occidente</title>
+	<link>https://occidente.co/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Google Gemini y Golden State: nueva alianza AI</title>
+		<link>https://occidente.co/secciones/tecnologia/google-gemini-golden-state-alianza-ai/</link>
+					<comments>https://occidente.co/secciones/tecnologia/google-gemini-golden-state-alianza-ai/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 14:30:00 +0000</pubDate>
+				<category><![CDATA[Tecnología]]></category>
+		<category><![CDATA[Inteligencia Artificial]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446089</guid>
+
+					<description><![CDATA[<p>Gemini ya actúa dentro de la experiencia de los partidos En los partidos y actividades del Golden State ahora se integrará Google Gemini para ofrecer una experiencia más interactiva a los asistentes y a quienes siguen desde casa. Google anunció el 24 de noviembre de 2026 la expansión de su alianza con la organización: Gemini...</p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/google-gemini-golden-state-alianza-ai/">Google Gemini y Golden State: nueva alianza AI</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h2>Gemini ya actúa dentro de la experiencia de los partidos</h2>
+</p>
+<p>En los partidos y actividades del Golden State ahora se integrará Google Gemini para ofrecer una experiencia más interactiva a los asistentes y a quienes siguen desde casa. Google anunció el 24 de noviembre de 2026 la expansión de su alianza con la organización: Gemini será el &#8220;Official AI Assistant Partner&#8221; y el &#8220;Official Generative AI &amp; Enterprise LLM Partner&#8221; de los Warriors, las Valkyries y del Chase Center.</p>
+</p>
+<h2>Google Gemini: qué ocurrió y por qué importa</h2>
+</p>
+<p>Google y Golden State acordaron llevar Gemini a toda la estructura del equipo y la sede. El anuncio señala que la plataforma se usará tanto para funciones visibles al público como para herramientas internas de trabajo. Un modelo generativo de lenguaje (LLM, por sus siglas en inglés) como Gemini procesa texto y puede crear agentes personalizados: en este caso servirá para mejorar la comunicación con aficionados y optimizar procesos administrativos y operativos.</p>
+</p>
+<h2>Qué cambia para los aficionados y la organización</h2>
+</p>
+<h3>Experiencia en el estadio más interactiva</h3>
+</p>
+<p>Dentro del Chase Center se activarán funciones de videoboard interactivas que usarán Gemini para ofrecer contenido dinámico durante los partidos, lo que busca hacer más participativa la jornada de los asistentes.</p>
+</p>
+<h3>Mayor interacción para quienes siguen desde casa</h3>
+</p>
+<p>En canales digitales se integrarán características creadas con Gemini para que los seguidores remotos reciban información y contenidos más personalizados durante los encuentros.</p>
+</p>
+<h3>Herramientas internas para eficiencia operativa</h3>
+</p>
+<p>En actividades de negocio y en operaciones de baloncesto, el equipo implementará agentes de AI personalizados con Gemini para automatizar tareas y facilitar el trabajo de distintos equipos dentro de la organización.</p>
+</p>
+<h2>Aspectos pendientes por confirmar</h2>
+</p>
+<p>El anuncio describe el alcance general de la alianza, pero no detalla el calendario de despliegue ni los límites específicos de las funciones dentro del estadio y en los canales digitales. Tampoco se especifican medidas concretas sobre privacidad de datos ni cómo se integrarán los sistemas existentes del equipo con Gemini. Esos puntos quedan sujetos a futuras implementaciones y comunicaciones oficiales.</p>
+</p>
+<h2>Contexto y cierre</h2>
+</p>
+<p>La ampliación de esta alianza continúa una tendencia en la que equipos deportivos usan herramientas de inteligencia artificial para mejorar interacción con el público y eficiencia interna. La adopción práctica por parte de Golden State mostrará si estas aplicaciones mejoran la experiencia del fan y la gestión operativa sin generar fricciones en privacidad o integración tecnológica.</p>
+</p>
+<h3>Por qué importa</h3>
+</p>
+<p><strong>Usuarios:</strong> Acceso a experiencias de partido más interactivas y contenido personalizado.</p>
+</p>
+<p><strong>Negocio:</strong> Mejora de procesos y mayor eficiencia en operaciones del equipo y la sede.</p>
+</p>
+<p><strong>Industria:</strong> Más ejemplos de uso de modelos generativos en entretenimiento y deportes.</p>
+</p>
+<h3>Nota de Transparencia</h3>
+</p>
+<p>Esta nota fue generada 100% con IA. La fuente fue aprobada por <span style="color: #00bfa5;"><strong><a style="color: #00bfa5;" href="https://occidente.co/" target="_blank" rel="noopener">Diario Occidente</a></strong></span> y el contenido final fue revisado por un miembro del equipo de redacción.</p>
+</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2025/08/Sello-IA.jpg" alt="Sello IA"></p>
+</p>
+<p></p>
+</p>
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750"></a></p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/google-gemini-golden-state-alianza-ai/">Google Gemini y Golden State: nueva alianza AI</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tecnologia/google-gemini-golden-state-alianza-ai/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Grabar citas con IA: por qué no usarla</title>
+		<link>https://occidente.co/secciones/tecnologia/grabar-citas-con-ia-por-que-no-usarla/</link>
+					<comments>https://occidente.co/secciones/tecnologia/grabar-citas-con-ia-por-que-no-usarla/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 14:30:00 +0000</pubDate>
+				<category><![CDATA[Tecnología]]></category>
+		<category><![CDATA[Inteligencia Artificial]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446093</guid>
+
+					<description><![CDATA[<p>Grabar citas con IA: qué pasó y qué cambia Un joven gestor de fondos en Nueva York grabó en secreto varias de sus citas y subió las transcripciones a un chatbot de IA para pedirle consejos sobre su comportamiento. Grabar citas: qué ocurrió y por qué importa Según un perfil periodístico, el hombre usó una...</p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/grabar-citas-con-ia-por-que-no-usarla/">Grabar citas con IA: por qué no usarla</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h2>Grabar citas con IA: qué pasó y qué cambia</h2>
+</p>
+<p>Un joven gestor de fondos en Nueva York grabó en secreto varias de sus citas y subió las transcripciones a un chatbot de IA para pedirle consejos sobre su comportamiento.</p>
+<h2>Grabar citas: qué ocurrió y por qué importa</h2>
+</p>
+<p>Según un perfil periodístico, el hombre usó una app de transcripción para registrar conversaciones y luego consultó a un chatbot (Claude) para obtener un “informe post‑cita”. El hecho ocurrió mientras usaba aplicaciones de citas como Hinge; las grabaciones se hicieron en Nueva York, un estado que permite la grabación con el consentimiento de una sola parte. Aunque esa condición lo hacía legal, varias personas entrevistadas por el reportero calificaron la conducta como invasiva y preocupante.</p>
+</p>
+<h2>Qué cambia para las personas</h2>
+</p>
+<h3>Confianza y relaciones personales afectadas</h3>
+</p>
+<p>Grabar citas sin avisar puede dañar la confianza y generar rechazo inmediato: algunas de las personas grabadas dijeron sentirse incómodas o sorprendidas al enterarse de la práctica.</p>
+</p>
+<h3>Consecuencias en plataformas de citas</h3>
+</p>
+<p>El usuario fue vetado de Hinge y de otras aplicaciones del mismo grupo, lo que muestra que, además de la dimensión legal y ética, las plataformas pueden restringir cuentas por comportamiento que consideren inapropiado.</p>
+</p>
+<h3>Uso de IA para mejorar interacciones</h3>
+</p>
+<p>Las herramientas de IA pueden ofrecer retroalimentación útil sobre estilo de conversación o fotos, pero su uso indebido —como analizar grabaciones sin consentimiento— plantea problemas de privacidad y de trato hacia otras personas.</p>
+</p>
+<h2>Aspectos pendientes y dudas por resolver</h2>
+</p>
+<p>Queda por confirmar hasta qué punto las plataformas aplican prohibiciones por grabaciones o por otros usos de IA y qué políticas específicas rigen estas prácticas. Tampoco está resuelto cómo se debería regular el uso de transcripciones y evaluaciones automáticas en contextos sociales, ni qué límites éticos deben exigir los desarrolladores de apps de IA y de citas.</p>
+</p>
+<p>Además, la legalidad varía según la jurisdicción: lo que es permitido en un estado no lo es en otro, por lo que la protección legal de las personas grabadas depende de la ubicación y de las leyes locales.</p>
+</p>
+<p>En resumen, la historia muestra que la disponibilidad de herramientas de IA no elimina la necesidad de respetar la privacidad y la autonomía de las personas en situaciones personales.</p>
+</p>
+<h3>Por qué importa</h3>
+</p>
+<p><strong>Usuarios:</strong> Grabar citas sin aviso puede afectar la confianza y provocar sanciones en apps.</p>
+</p>
+<p><strong>Negocio:</strong> Las plataformas de citas pueden suspender cuentas y ajustar sus políticas por estos casos.</p>
+</p>
+<p><strong>Industria:</strong> Abre el debate sobre normas éticas y límites en el uso de IA en interacciones personales.</p>
+</p>
+<h3>Nota de Transparencia</h3>
+</p>
+<p>Esta nota fue generada 100% con IA. La fuente fue aprobada por <span style="color: #00bfa5;"><strong><a style="color: #00bfa5;" href="https://occidente.co/" target="_blank" rel="noopener">Diario Occidente</a></strong></span> y el contenido final fue revisado por un miembro del equipo de redacción.</p>
+</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2025/08/Sello-IA.jpg" alt="Sello IA"></p>
+</p>
+<p></p>
+</p>
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750"></a></p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/grabar-citas-con-ia-por-que-no-usarla/">Grabar citas con IA: por qué no usarla</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tecnologia/grabar-citas-con-ia-por-que-no-usarla/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Alumbrado navideño: ¿gasto o inversión?</title>
+		<link>https://occidente.co/opinion/columnistas/alumbrado-navideno-gasto-o-inversion/</link>
+					<comments>https://occidente.co/opinion/columnistas/alumbrado-navideno-gasto-o-inversion/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 05:00:14 +0000</pubDate>
+				<category><![CDATA[Columnistas]]></category>
+		<category><![CDATA[Rosa María Agudelo]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446062</guid>
+
+					<description><![CDATA[<p>Un fuerte debate ha suscitado el alumbrado navideño en Cali. Es comprensible. Veintisiete mil millones de pesos es una cifra considerable para algo que muchos pueden catalogar como suntuario. La ciudad tiene numerosas necesidades. Hay que invertir en seguridad, recuperar la malla vial y mejorar la educación. Ni qué decir de los recursos que se...</p>
+<p>The post <a href="https://occidente.co/opinion/columnistas/alumbrado-navideno-gasto-o-inversion/">Alumbrado navideño: ¿gasto o inversión?</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Un fuerte debate ha suscitado el alumbrado navideño en Cali. Es comprensible. Veintisiete mil millones de pesos es una cifra considerable para algo que muchos pueden catalogar como suntuario.</p>
+<p>La ciudad tiene numerosas necesidades. Hay que invertir en seguridad, recuperar la malla vial y mejorar la educación.</p>
+<p>Ni qué decir de los recursos que se requieren para reconstruir los colegios y centros de salud afectados por el terremoto.</p>
+<p>Asimismo, las familias damnificadas siguen necesitando apoyo para recuperar sus viviendas, adquirir insumos básicos e incluso costear las demoliciones.</p>
+<p>A este debate se suma el riesgo de un racionamiento energético y los llamados al ahorro de energía que hacen las propias autoridades.</p>
+<p>Sin embargo, no podemos perder de vista que este tipo de iniciativas también pueden constituir una inversión social.</p>
+<p>El alumbrado navideño es todo un acontecimiento recreativo en una ciudad con una limitada oferta lúdica gratuita.</p>
+<p>Además, representa una oportunidad para dinamizar la economía, especialmente la informal, que se mueve alrededor de las multitudes que congregan estos eventos.</p>
+<p>Uno de los argumentos con los que la Administración ha justificado el elevado costo es que este año el alumbrado llegará a las 22 comunas de Cali.</p>
+<p>La descentralización es importante, sobre todo considerando las dificultades de movilidad que enfrenta la ciudad.</p>
+<p>El debate no debería limitarse a cuánto cuesta el alumbrado, sino extenderse a los beneficios que genera.</p>
+<p>Es legítimo que los caleños exijamos austeridad y transparencia en el manejo de los recursos públicos, pero también que tengamos espacios para el disfrute colectivo.</p>
+<p>El próximo 7 de diciembre se encenderá el alumbrado. A partir de ese momento empezaremos a ver si sus resultados sociales y económicos están a la altura de la inversión.</p>
+<p>The post <a href="https://occidente.co/opinion/columnistas/alumbrado-navideno-gasto-o-inversion/">Alumbrado navideño: ¿gasto o inversión?</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/opinion/columnistas/alumbrado-navideno-gasto-o-inversion/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Gran Vitrina Verde: una apuesta por el ambiente que transforma la economía colombiana</title>
+		<link>https://occidente.co/medio-ambiente/gran-vitrina-verde-cierra-el-5-de-diciembre-en-cali/</link>
+					<comments>https://occidente.co/medio-ambiente/gran-vitrina-verde-cierra-el-5-de-diciembre-en-cali/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 02:36:45 +0000</pubDate>
+				<category><![CDATA[Medio Ambiente]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446214</guid>
+
+					<description><![CDATA[<p>Con 400 negocios verdes de diferentes regiones de Colombia, millonarias ventas y una variada programación ambiental, académica y cultural, la quinta Gran Vitrina Verde, liderada por la CVC, culmina este sábado 5 de diciembre en Cali. La entrada es gratuita. La conservación del medio ambiente también puede ser una fuente de ingresos, una oportunidad para...</p>
+<p>The post <a href="https://occidente.co/medio-ambiente/gran-vitrina-verde-cierra-el-5-de-diciembre-en-cali/">Gran Vitrina Verde: una apuesta por el ambiente que transforma la economía colombiana</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Con 400 negocios verdes de diferentes regiones de Colombia, millonarias ventas y una variada programación ambiental, académica y cultural, la quinta Gran Vitrina Verde, liderada por la CVC, culmina este sábado 5 de diciembre en Cali. La entrada es gratuita.</p>
+<p>La conservación del medio ambiente también puede ser una fuente de ingresos, una oportunidad para transformar comunidades y una alternativa para impulsar el desarrollo económico de los territorios.</p>
+<p>Así lo demuestran los 400 negocios verdes que participan en la quinta versión de la Gran Vitrina Verde de Colombia, encuentro liderado por la Corporación Autónoma Regional del Valle del Cauca, CVC, que culmina este sábado 5 de diciembre en la plazoleta de San Francisco, en Cali.</p>
+<p>Con un balance comercial muy positivo, reflejado en millonarias ventas, este encuentro nacional ha permitido que emprendedores de diferentes regiones del país encuentren nuevas oportunidades para comercializar sus productos, compartir experiencias y dar a conocer iniciativas que tienen como denominador común el aprovechamiento responsable de los recursos naturales y la protección de la biodiversidad.</p>
+<p>La Gran Vitrina Verde, que cuenta también con el respaldo de la Gobernación del Valle del Cauca y la Asociación de Corporaciones Autónomas Regionales y de Desarrollo Sostenible, Asocars, ofrece a caleños y vallecaucanos la oportunidad de conocer una forma diferente de producir y consumir.</p>
+<p>Hasta este sábado, las familias podrán recorrer gratuitamente la exposición, adquirir productos, participar en actividades culturales y conocer las historias de quienes han hecho de la sostenibilidad ambiental una alternativa de desarrollo.</p>
+<h2>De iniciativa regional a encuentro nacional</h2>
+<p>Lo que comenzó como una exposición de 25 negocios verdes en el parqueadero de la CVC se convirtió en un encuentro de alcance nacional, en el que confluyen emprendimientos del Caribe, el Pacífico, la Amazonía, la Orinoquía y el centro del país.</p>
+<p>Así lo recordó el director general de la CVC, Marco Antonio Suárez Gutiérrez, durante la inauguración de esta quinta versión, al destacar la evolución que ha tenido una iniciativa concebida para brindar oportunidades comerciales a quienes desarrollan actividades productivas amigables con el medio ambiente.</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2026/12/2.jpg" alt="Quinta Gran Vitrina Verde en la plazoleta de San Francisco en Cali con 400 negocios verdes, entrega de árboles y agenda ambiental" /></p>
+<p>“<em>Esto surgió en el parqueadero de la CVC con 25 negocios verdes. Empezamos a hacerlo a nivel Pacífico y después se volvió a nivel nacional. Hoy es el encuentro de negocios verdes más importante de Colombia</em>”, <strong>manifestó Suárez</strong>.</p>
+<p>Uno de los aspectos más importantes de este modelo es que los emprendedores llegan con el respaldo de las corporaciones ambientales, no deben aportar recursos económicos para participar y las ganancias obtenidas son para ellos.</p>
+<p>Esta característica permite que el impacto económico de la Gran Vitrina Verde llegue directamente a sus protagonistas, entre quienes se encuentran productores rurales, artesanos, empresas familiares y emprendedores que han incorporado criterios ambientales a sus procesos productivos.</p>
+<p>El crecimiento del encuentro también refleja el trabajo articulado de las autoridades ambientales.</p>
+<p><strong>Según Yesid González Duque, director ejecutivo de Asocars, las corporaciones vienen apoyando a más de cuatro mil negocios verdes en Colombia</strong>.</p>
+<p>Durante la inauguración, González entregó al director de la CVC una medalla en reconocimiento a su liderazgo en materia ambiental, particularmente en el impulso a los negocios verdes, las áreas protegidas y el fortalecimiento del Sistema Nacional Ambiental.</p>
+<h3>Una economía que aprovecha los recursos naturales</h3>
+<p>Recorrer la Gran Vitrina Verde permite descubrir cómo materiales que habitualmente son desechados pueden convertirse en materias primas para la elaboración de nuevos productos.</p>
+<p>También es una oportunidad para conocer alternativas tecnológicas que contribuyen a solucionar problemas ambientales asociados a diferentes actividades económicas.</p>
+<p>Uno de los ejemplos es Ingeprodes Biorecol, emprendimiento de Palmira liderado por Diego Fernando Gaviria, que lleva cerca de diez años trabajando en soluciones para el aprovechamiento de residuos orgánicos generados en granjas productivas.</p>
+<p>Con el acompañamiento de la CVC, a través de su portafolio de negocios verdes y de capacitaciones, esta iniciativa promueve la implementación de biodigestores para tratar los residuos provenientes de la cría de cerdos, vacas y pollos, evitando que terminen contaminando el suelo o las fuentes hídricas.</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2026/12/3.jpg" alt="Quinta Gran Vitrina Verde en la plazoleta de San Francisco en Cali con 400 negocios verdes, entrega de árboles y agenda ambiental" /></p>
+<p>“<em>Con ese proceso se producen dos componentes: el biogás, que sirve para cocinar o generar energía eléctrica, y el biol, que es un fertilizante para la tierra y las plantas</em>”, <strong>explicó Gaviria</strong>.</p>
+<p>El emprendimiento también ha incorporado soluciones de energía solar para atender necesidades básicas de las comunidades rurales, especialmente en lugares donde el acceso a la electricidad puede ser limitado.</p>
+<p>Entre las experiencias de economía circular presentes en la exposición también se encuentra un espumógeno para extinguir incendios, elaborado mediante el reciclaje de aceite de cocina usado.</p>
+<p>Son propuestas que muestran las posibilidades de incorporar la innovación a los procesos de conservación ambiental, al tiempo que se generan oportunidades comerciales alrededor de soluciones que permiten aprovechar los residuos.</p>
+<h4>La biodiversidad, fuente de inspiración</h4>
+<p>La riqueza natural de Colombia también está representada en los productos artesanales que han llegado a Cali desde diferentes departamentos.</p>
+<p>Sus creadores encuentran en la biodiversidad una fuente de inspiración y una oportunidad para preservar conocimientos, fortalecer economías familiares y transmitir mensajes de conservación.</p>
+<p>Desde San Andrés llegó Jessica Samantha Pereira Hooker, creadora de By Jessica Hoo, emprendimiento dedicado a la elaboración de accesorios con fibras naturales y materiales recuperados del entorno marino.</p>
+<p>Con el respaldo de Coralina, la autoridad ambiental del archipiélago, la emprendedora participa en la Gran Vitrina Verde con productos elaborados a partir de hojas de palma silvestre, semillas, cocos secos y fragmentos de madera recogidos en las orillas del mar.</p>
+<p>Su colección Madera Náufraga aprovecha piezas de madera pulidas naturalmente por las olas, que posteriormente son transformadas en accesorios con diseños propios.</p>
+<p>“<em>La isla no solamente es playa, brisa y mar; también tenemos emprendimientos muy novedosos que llaman la atención</em>”, <strong>expresó Pereira Hooker</strong>.</p>
+<p>Desde Cundinamarca, con el respaldo de la autoridad ambiental de ese departamento, llegó Sugey Mateo Molina, quien, junto a su madre, desarrolla Artis, un emprendimiento que utiliza diferentes materiales reutilizados para elaborar productos artesanales inspirados en las aves colombianas.</p>
+<p>Tapas de envases, fragmentos de madera, semillas, piedras y guaduas son aprovechados para crear accesorios y objetos decorativos que, además de generar ingresos, buscan transmitir un mensaje sobre la importancia de proteger las aves y sus entornos naturales.</p>
+<p>También participa la Asociación de Artesanos del Vaupés, integrada por 27 personas, en su mayoría madres cabeza de familia, que trabajan cinco líneas artesanales: fibra de cumare, cerámica, semillas, totumos y madera.</p>
+<p>Para estos emprendedores, la Gran Vitrina Verde representa una oportunidad de ampliar sus mercados, pero también de conocer experiencias de otras regiones y compartir conocimientos alrededor del aprovechamiento responsable de los recursos naturales.</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2026/12/4.jpg" alt="Quinta Gran Vitrina Verde en la plazoleta de San Francisco en Cali con 400 negocios verdes, entrega de árboles y agenda ambiental" /></p>
+<h2>Producción limpia</h2>
+<p>El impacto de los negocios verdes también se refleja en las iniciativas que han encontrado en los productos naturales una alternativa para fortalecer sus economías familiares.</p>
+<p>Desde el corregimiento de Palmaseca, en la zona rural de Palmira, Catherine Lizet Jiménez Bastidas participa con Cath Essence, una línea de cuidado capilar y corporal elaborada con productos naturales.</p>
+<p>Ortiga, eucalipto, romero, caléndula y laurel, cultivados con bioabonos en una finca del corregimiento, son utilizados para producir champús, jabones y tónicos capilares.</p>
+<p>La emprendedora destaca las capacitaciones y el acompañamiento recibido de la CVC y el Sena para sacar adelante su iniciativa.</p>
+<p>Otro ejemplo es Moon Fruit, emprendimiento caleño liderado por Diana Carolina Díaz Arango, dedicado a la comercialización de frutas deshidratadas y a la elaboración de bebidas a base de frutas.</p>
+<p>Esta empresa familiar, integrada por cuatro personas, lleva cinco años en el mercado y cuenta con el apoyo del Dagma y la CVC.</p>
+<p>Detrás de estos productos hay familias que han apostado por la producción limpia y que encuentran en escenarios como la Gran Vitrina Verde la posibilidad de acercarse directamente a los consumidores y explicarles las características de sus procesos productivos.</p>
+<h3>Más de 60 mil árboles para sembrar</h3>
+<p>El impacto ambiental de la Gran Vitrina Verde trasciende la actividad comercial.</p>
+<p>Como parte de la programación, la CVC dispuso más de 60 mil árboles de aproximadamente 60 especies forestales para entregar gratuitamente a los visitantes hasta este sábado.</p>
+<p>La iniciativa busca involucrar directamente a la ciudadanía en la recuperación de ecosistemas, cuencas hidrográficas y áreas degradadas, así como promover la siembra de árboles en jardines, antejardines y predios rurales.</p>
+<p>Héctor Bonilla Guzmán, ingeniero forestal de la CVC, explicó que la muestra reúne especies que pueden establecerse en diferentes pisos térmicos, desde el nivel del mar hasta el páramo.</p>
+<p>Entre las especies disponibles se encuentran nogales, guayacanes lilas y amarillos, acacias, botón de oro, fique y cabuya, entre otras.</p>
+<p>“<em>La idea es que la gente se lleve su árbol y lo siembre y lo cuide</em>”, <strong>manifestó Bonilla</strong>.</p>
+<p>Detrás de esta iniciativa existe un trabajo conjunto entre la autoridad ambiental y las comunidades campesinas, que participan en la identificación de los periodos de floración y producción de semillas de aproximadamente 180 especies forestales del Valle del Cauca.</p>
+<p>Las semillas son recolectadas para su posterior producción y las comunidades también solicitan árboles para sembrarlos en las mismas cuencas y áreas protegidas donde tienen sus predios.</p>
+<p>Aunque la Gran Vitrina Verde culmina este sábado, las donaciones continuarán.</p>
+<p>Los interesados podrán solicitar árboles directamente a la CVC, a través de su página web, www.cvc.gov.co, o del teléfono 6206600.</p>
+<h4>Conocer la biodiversidad para protegerla</h4>
+<p>La Gran Vitrina Verde también ha servido como escenario para divulgar los resultados de investigaciones y estrategias de conservación ambiental adelantadas en el departamento.</p>
+<p>Uno de los momentos destacados fue la presentación de los resultados del monitoreo de fauna silvestre de la Red Otus-CVC, que permitió obtener 11.261 registros mediante cámaras trampa e identificar 166 especies, 12 de ellas bajo algún grado de amenaza.</p>
+<p>Pumas, jaguares, osos y venados conejo hacen parte de las especies registradas durante este ejercicio, realizado entre 2025 y 2026 en 26 municipios del Valle del Cauca y 15 áreas protegidas y de importancia ambiental.</p>
+<p>Para desarrollar este monitoreo, la CVC adquirió 200 cámaras trampa, distribuidas entre sus ocho regionales.</p>
+<p>Además de conocer la riqueza de la fauna silvestre del departamento, los registros han permitido identificar amenazas, como la presencia de perros que persiguen animales silvestres.</p>
+<p>Durante la presentación de los resultados fueron entregados 17 reconocimientos a propietarios de predios y comunidades que contribuyeron al monitoreo.</p>
+<p>También se distribuyeron kits de ahuyentamiento con luces y dispositivos sonoros para prevenir encuentros negativos entre carnívoros silvestres y animales domésticos.</p>
+<p>La agenda académica del encuentro ha abordado igualmente experiencias de bioeconomía amazónica, restauración de ecosistemas, producción sostenible, educación ambiental y aplicaciones de la cartografía inteligente en modelos verdes.</p>
+<h2>Una invitación para toda la familia</h2>
+<p>Más allá de las oportunidades comerciales, la Gran Vitrina Verde fue concebida como un espacio de encuentro ciudadano, en el que la gastronomía, la música, las expresiones artísticas y el conocimiento ambiental complementan la exposición de productos y servicios sostenibles.</p>
+<p>El director general de la CVC, Marco Antonio Suárez Gutiérrez, destacó la importancia de que las familias participen en estas actividades y tengan la oportunidad de aprender directamente de los emprendedores cómo elaboran sus productos.</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2026/12/1.jpg" alt="Quinta Gran Vitrina Verde en la plazoleta de San Francisco en Cali con 400 negocios verdes, entrega de árboles y agenda ambiental" /></p>
+<p>“<em>Esto es un encuentro de la familia. Aquí pueden venir con sus padres, sus abuelos, sus niños</em>”, <strong>expresó el funcionario</strong>.</p>
+<p>Para el cierre de este sábado 5 de diciembre está previsto un mercado agroecológico campesino que contará con la participación de al menos 30 mercados del Valle del Cauca, una oportunidad adicional para apoyar a los productores del departamento.</p>
+<p>La invitación de la CVC es a aprovechar la última jornada de la Gran Vitrina Verde, recorrer la plazoleta de San Francisco, conocer a los emprendedores, adquirir sus productos y participar en las diferentes actividades.</p>
+<p>Cada compra representa un respaldo a quienes han encontrado en la protección de la naturaleza una alternativa de desarrollo económico.</p>
+<p>Cada árbol entregado es una oportunidad para contribuir a la recuperación ambiental.</p>
+<p>Y cada experiencia compartida permite conocer nuevas formas de producir y consumir sin desconocer la importancia de conservar los recursos naturales.</p>
+<p>La entrada es gratuita y este sábado será la última oportunidad para disfrutar de un encuentro que reúne en Cali la creatividad, la biodiversidad y el potencial de los negocios verdes de Colombia.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/medio-ambiente/gran-vitrina-verde-cierra-el-5-de-diciembre-en-cali/">Gran Vitrina Verde: una apuesta por el ambiente que transforma la economía colombiana</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/medio-ambiente/gran-vitrina-verde-cierra-el-5-de-diciembre-en-cali/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Vida en las profundidades de los océanos al espacio</title>
+		<link>https://occidente.co/secciones/tendencias/extremofilos-vida-en-el-oceano-y-el-espacio/</link>
+					<comments>https://occidente.co/secciones/tendencias/extremofilos-vida-en-el-oceano-y-el-espacio/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 02:24:20 +0000</pubDate>
+				<category><![CDATA[Tendencias]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446209</guid>
+
+					<description><![CDATA[<p>La ciencia ha encontrado organismos capaces de sobrevivir en ambientes con temperaturas extremas, presiones aplastantes, escasez de oxígeno y ausencia de luz solar. Estos descubrimientos amplían las posibilidades de encontrar formas de vida fuera de la Tierra, aunque no necesariamente seres inteligentes ni civilizaciones extraterrestres. La vida parece tener una capacidad de adaptación mucho mayor...</p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/extremofilos-vida-en-el-oceano-y-el-espacio/">Vida en las profundidades de los océanos al espacio</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>La ciencia ha encontrado organismos capaces de sobrevivir en ambientes con temperaturas extremas, presiones aplastantes, escasez de oxígeno y ausencia de luz solar.</p>
+<p>Estos descubrimientos amplían las posibilidades de encontrar formas de vida fuera de la Tierra, aunque no necesariamente seres inteligentes ni civilizaciones extraterrestres.</p>
+<p>La vida parece tener una capacidad de adaptación mucho mayor de lo que la humanidad ha imaginado.</p>
+<p>En los lugares más inhóspitos de la Tierra, donde las condiciones ambientales harían imposible la supervivencia humana, existen organismos que han desarrollado mecanismos para alimentarse, reproducirse y mantenerse vivos.</p>
+<p>Desde los desiertos más calientes hasta los hielos polares, pasando por las profundidades oceánicas y los ambientes subterráneos, la naturaleza demuestra que la vida puede abrirse camino incluso en escenarios que parecen incompatibles con ella.</p>
+<h2>Los extremófilos</h2>
+<p>Estos organismos son conocidos como extremófilos.</p>
+<p>Se trata de seres vivos adaptados a condiciones ambientales extremas, como temperaturas muy elevadas o cercanas al punto de congelación, concentraciones de sal extraordinarias, ambientes ácidos, radiación intensa, altas presiones y lugares con muy poco oxígeno.</p>
+<p>En la Tierra existen bacterias que sobreviven en aguas termales a temperaturas elevadas, microorganismos que habitan en ambientes extremadamente ácidos y seres vivos capaces de soportar condiciones de frío intenso.</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2026/12/Vida-en-las-profundidades-de-los-oceanos-al-espacio-2.jpg" alt="Investigación sobre organismos extremófilos en ambientes extremos del océano profundo y su relación con la astrobiología" /></p>
+<p>Algunos microorganismos también han sido encontrados en glaciares, rocas del subsuelo y zonas donde la luz solar nunca llega.</p>
+<p>Uno de los aspectos más sorprendentes de estas investigaciones es que la vida no necesita necesariamente de la energía del Sol para mantenerse.</p>
+<p>En determinados ecosistemas oceánicos, por ejemplo, los organismos obtienen energía mediante procesos químicos.</p>
+<p>Es lo que se conoce como quimiosíntesis, un mecanismo que permite producir materia orgánica utilizando la energía de sustancias inorgánicas, como el sulfuro de hidrógeno o el metano.</p>
+<h3>Las profundidades del océano</h3>
+<p>Uno de los hallazgos más reveladores sobre la resistencia de la vida se produjo en las profundidades del océano Pacífico.</p>
+<p>En julio de 2025, una investigación publicada en la revista científica Nature documentó comunidades de organismos que habitan en las fosas Kuriles-Kamchatka y Aleutianas, a profundidades de entre 5.800 y 9.533 metros.</p>
+<p>La expedición, realizada con el sumergible tripulado Fendouzhe, identificó extensas comunidades de gusanos tubícolas y moluscos bivalvos, entre otros organismos, que sobreviven en un ambiente de oscuridad permanente y presiones extraordinarias.</p>
+<p>Estos ecosistemas no dependen de la fotosíntesis.</p>
+<p>Su supervivencia está relacionada con filtraciones naturales de fluidos ricos en metano y sulfuro de hidrógeno, que alimentan comunidades de microorganismos capaces de obtener energía mediante reacciones químicas.</p>
+<p>Los resultados demostraron que incluso en las zonas más profundas del océano pueden existir ecosistemas complejos.</p>
+<p>A este descubrimiento se suma una investigación anunciada en noviembre de 2026 por científicos de la Universidad de Ciencia y Tecnología de Hong Kong.</p>
+<p>Los investigadores estudiaron un molusco marino denominado Chaetoderma shenloong, que habita sedimentos del fondo marino con cantidades extremadamente reducidas de oxígeno.</p>
+<p>El organismo mantiene una relación de simbiosis con bacterias que le proporcionan nutrientes y energía.</p>
+<p>Los científicos identificaron una estructura celular especializada, denominada dracosphera, relacionada con el mantenimiento de esa asociación.</p>
+<p>El hallazgo resulta particularmente interesante porque muestra cómo un animal puede adaptarse a un ambiente prácticamente carente de oxígeno.</p>
+<p>Sin embargo, los investigadores no afirman que viva en ausencia absoluta de este elemento: sus bacterias presentan adaptaciones para funcionar con cantidades mínimas de oxígeno.</p>
+<h4>¿Y si la vida también existe fuera de la Tierra?</h4>
+<p>Estos descubrimientos tienen implicaciones que van mucho más allá de nuestro planeta.</p>
+<p><strong>Si la vida puede desarrollarse en ambientes terrestres sometidos a temperaturas extremas, presiones enormes, oscuridad y escasez de oxígeno, surge una pregunta inevitable:</strong> ¿podrían existir organismos en otros lugares del universo con condiciones ambientales igualmente difíciles?</p>
+<p>El espacio presenta escenarios todavía más hostiles. En él encontramos temperaturas extremadamente bajas, radiación intensa, ausencia de una atmósfera protectora y condiciones de vacío.</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2026/12/Vida-en-las-profundidades-de-los-oceanos-al-espacio-1.jpg" alt="Investigación sobre organismos extremófilos en ambientes extremos del océano profundo y su relación con la astrobiología" /></p>
+<p>En otros cuerpos celestes, como Marte, o en las lunas Europa, de Júpiter, y Encélado, de Saturno, existen características ambientales que despiertan el interés de los investigadores.</p>
+<p>Europa y Encélado, por ejemplo, son especialmente interesantes porque existen evidencias de océanos de agua líquida bajo sus superficies heladas.</p>
+<p>En el caso de Encélado, las observaciones de la misión Cassini permitieron identificar géiseres que expulsan material procedente de su océano subterráneo.</p>
+<p>Estos ambientes son objeto de estudio porque podrían reunir algunos de los ingredientes necesarios para la vida.</p>
+<p>Aquí entra en escena la exobiología, disciplina dedicada al estudio de la posibilidad de vida fuera de la Tierra.</p>
+<p>Actualmente, el término astrobiología también se utiliza ampliamente para referirse a este campo científico, que investiga el origen, la evolución y la distribución de la vida en el universo.</p>
+<p>La investigación de organismos extremófilos es fundamental para esta disciplina.</p>
+<p>Conocer hasta dónde puede llegar la capacidad de adaptación de los seres vivos terrestres permite establecer nuevas hipótesis sobre los ambientes que podrían ser habitables en otros planetas o lunas.</p>
+<p>Sin embargo, existe una diferencia fundamental que conviene aclarar: hablar de la posibilidad de encontrar vida extraterrestre no significa necesariamente encontrar seres inteligentes, humanoides o civilizaciones tecnológicamente desarrolladas.</p>
+<p><strong>La vida fuera de la Tierra podría presentarse en sus formas más sencillas:</strong> microorganismos, bacterias o estructuras biológicas diferentes a las conocidas en nuestro planeta.</p>
+<p>Incluso la detección de indicios de actividad biológica no demostraría, por sí sola, la existencia de organismos complejos.</p>
+<p>Los virus también pueden formar parte de las investigaciones sobre sistemas biológicos extraterrestres, aunque existe un debate científico sobre si deben considerarse seres vivos, debido a que necesitan células hospedadoras para reproducirse.</p>
+<p>Por ahora, no existe evidencia científica confirmada de vida fuera de la Tierra. Las investigaciones buscan identificar posibles señales biológicas y determinar si otros ambientes del universo reúnen condiciones compatibles con su existencia.</p>
+<p>La gran lección que dejan los descubrimientos en los océanos, los desiertos, los hielos y los ambientes subterráneos es que la vida es mucho más resistente y diversa de lo que se pensaba.</p>
+<p>Quizás el universo no esté lleno de civilizaciones esperando comunicarse con nosotros, pero tampoco se puede descartar que, en algún océano oculto bajo el hielo de una luna distante o en el subsuelo de otro planeta, exista alguna forma microscópica de vida.</p>
+<p>La ciencia apenas comienza a comprender los límites de la vida. Y cada nuevo descubrimiento en la Tierra amplía las preguntas sobre lo que podría estar ocurriendo más allá de ella.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/extremofilos-vida-en-el-oceano-y-el-espacio/">Vida en las profundidades de los océanos al espacio</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tendencias/extremofilos-vida-en-el-oceano-y-el-espacio/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Munchique revela nueva joya de su biodiversidad</title>
+		<link>https://occidente.co/medio-ambiente/columnea-galeanoae-nueva-especie-en-munchique/</link>
+					<comments>https://occidente.co/medio-ambiente/columnea-galeanoae-nueva-especie-en-munchique/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 02:15:41 +0000</pubDate>
+				<category><![CDATA[Medio Ambiente]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446206</guid>
+
+					<description><![CDATA[<p>En los bosques de niebla del Parque Nacional Natural Munchique fue identificada Columnea galeanoae, una especie de flores amarillas que atrae a los colibríes y amplía el conocimiento de la flora colombiana. Entre las montañas y los bosques de niebla del Parque Nacional Natural Munchique, en el Cauca, la naturaleza sigue revelando sus secretos. Allí,...</p>
+<p>The post <a href="https://occidente.co/medio-ambiente/columnea-galeanoae-nueva-especie-en-munchique/">Munchique revela nueva joya de su biodiversidad</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>En los bosques de niebla del Parque Nacional Natural Munchique fue identificada Columnea galeanoae, una especie de flores amarillas que atrae a los colibríes y amplía el conocimiento de la flora colombiana.</p>
+<p>Entre las montañas y los bosques de niebla del Parque Nacional Natural Munchique, en el Cauca, la naturaleza sigue revelando sus secretos.</p>
+<p><strong>Allí, en medio de la vegetación del bosque subandino, fue recolectada una planta que hoy tiene un lugar en la ciencia:</strong> Columnea galeanoae, una nueva especie para el conocimiento de la biodiversidad colombiana.</p>
+<p>Su descubrimiento ocurrió durante una expedición científica realizada en 2017, tras la reapertura temporal del parque luego de la firma del Acuerdo de Paz.</p>
+<p><strong>En la investigación participó Laura Clavijo, profesora del Instituto de Ciencias Naturales de la Universidad Nacional de Colombia (UNAL)</strong>, junto con otros investigadores y el apoyo de la Fundación EcoHabitats.</p>
+<p>La planta se distingue por sus tallos cubiertos de pequeños pelos rojizos y sus flores amarillas atravesadas por dos líneas moradas, que atraen a los colibríes.</p>
+<p>Además, pertenece a la familia Gesneriaceae, un grupo de más de 3.900 especies en el mundo.</p>
+<p><strong><em>Su nombre rinde homenaje a Gloria Galeano Garcés, reconocida botánica colombiana.</em></strong><br />
+<strong><em>El hallazgo hace parte de una investigación que permitió describir tres nuevas especies del género Columnea, publicada el 6 de noviembre en la revista científica PhytoKeys</em></strong>.</p>
+<p>Las otras dos son Columnea baqueroi y Columnea magnicalyx.</p>
+<p>Más allá de ampliar los registros botánicos, este descubrimiento recuerda que Munchique es un territorio de enorme riqueza natural, donde todavía quedan especies por conocer y proteger.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/medio-ambiente/columnea-galeanoae-nueva-especie-en-munchique/">Munchique revela nueva joya de su biodiversidad</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/medio-ambiente/columnea-galeanoae-nueva-especie-en-munchique/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Solo el 13 % de los residuos plásticos se recicla en Colombia</title>
+		<link>https://occidente.co/medio-ambiente/residuos-plasticos-meta-de-circularidad-al-2040/</link>
+					<comments>https://occidente.co/medio-ambiente/residuos-plasticos-meta-de-circularidad-al-2040/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 02:11:41 +0000</pubDate>
+				<category><![CDATA[Medio Ambiente]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446203</guid>
+
+					<description><![CDATA[<p>Colombia enfrenta un desafío ambiental de grandes proporciones: cerca de dos millones de toneladas de residuos plásticos deben gestionarse cada año, pero apenas el 13 % logra reciclarse. Esta situación evidencia la necesidad de transformar los hábitos de consumo y los sistemas de aprovechamiento de residuos en el país. Ante este panorama, el Gobierno nacional,...</p>
+<p>The post <a href="https://occidente.co/medio-ambiente/residuos-plasticos-meta-de-circularidad-al-2040/">Solo el 13 % de los residuos plásticos se recicla en Colombia</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Colombia enfrenta un desafío ambiental de grandes proporciones: cerca de dos millones de toneladas de residuos plásticos deben gestionarse cada año, pero apenas el 13 % logra reciclarse.</p>
+<p>Esta situación evidencia la necesidad de transformar los hábitos de consumo y los sistemas de aprovechamiento de residuos en el país.</p>
+<p>Ante este panorama, el Gobierno nacional, junto con WWF Colombia y el Foro Económico Mundial, presentó una hoja de ruta con metas al 2040, orientada a reducir en un 68 % los residuos plásticos mal gestionados.</p>
+<p>La propuesta contempla aumentar la circularidad de los plásticos del 13 % al 59 %, reducir en un 48 % la demanda de plástico virgen y disminuir en un 29 % las emisiones de gases de efecto invernadero frente al escenario tendencial de 2040.</p>
+<p>Entre las principales acciones se encuentran ocho intervenciones a lo largo del ciclo de vida del plástico, que incluyen reducir su consumo, promover la reutilización, impulsar el ecodiseño, sustituir materiales de manera responsable y fortalecer los sistemas de recolección y reciclaje.</p>
+<p>El Ministerio de Ambiente también propone transformar el modelo de gestión de residuos sólidos, priorizando el aprovechamiento de materiales sobre su transporte y disposición final.</p>
+<p>La iniciativa destaca, además, el papel de los recicladores de oficio y la importancia de generar oportunidades económicas y sociales.</p>
+<p>El reto ahora será convertir estas metas en acciones concretas que permitan reducir la contaminación y avanzar hacia una economía circular sostenible e inclusiva.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/medio-ambiente/residuos-plasticos-meta-de-circularidad-al-2040/">Solo el 13 % de los residuos plásticos se recicla en Colombia</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/medio-ambiente/residuos-plasticos-meta-de-circularidad-al-2040/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Erosión costera golpea a Juanchaco y deja familias sin vivienda</title>
+		<link>https://occidente.co/medio-ambiente/erosion-costera-en-juanchaco-entregan-ayudas-y-costales/</link>
+					<comments>https://occidente.co/medio-ambiente/erosion-costera-en-juanchaco-entregan-ayudas-y-costales/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 02:08:22 +0000</pubDate>
+				<category><![CDATA[Medio Ambiente]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446199</guid>
+
+					<description><![CDATA[<p>Ante el avance de la erosión costera en el corregimiento de Juanchaco, la Alcaldía de Buenaventura entregó ayudas humanitarias y anunció medidas transitorias para atender a las comunidades afectadas por el avance del mar. La erosión costera continúa afectando a los habitantes de Juanchaco, donde las fuertes oleadas han provocado daños en viviendas y pérdidas...</p>
+<p>The post <a href="https://occidente.co/medio-ambiente/erosion-costera-en-juanchaco-entregan-ayudas-y-costales/">Erosión costera golpea a Juanchaco y deja familias sin vivienda</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Ante el avance de la erosión costera en el corregimiento de Juanchaco, la Alcaldía de Buenaventura entregó ayudas humanitarias y anunció medidas transitorias para atender a las comunidades afectadas por el avance del mar.</p>
+<p>La erosión costera continúa afectando a los habitantes de Juanchaco, donde las fuertes oleadas han provocado daños en viviendas y pérdidas materiales, dejando a varias familias en condiciones difíciles.</p>
+<p>Este fenómeno ocurre cuando el mar desgasta, arrastra y retira materiales de las playas y terrenos cercanos, ocasionando el retroceso de la línea de costa hacia el interior.</p>
+<p>Aunque es un proceso natural, factores como el aumento del nivel del mar, los cambios climáticos y algunas actividades humanas pueden acelerar sus efectos.</p>
+<p>Ante esta emergencia, la Alcaldía Distrital de Buenaventura, liderada por Ligia del Carmen Córdoba Martínez, llegó hasta el corregimiento, a través de la Oficina de Atención y Prevención de Desastres, para escuchar a la comunidad y conocer las afectaciones.</p>
+<p>Durante el encuentro, el director de la dependencia, Juan Antonio Cortés, anunció la entrega de 4.000 costales como medida transitoria para adelantar acciones de contención.</p>
+<p>Así mismo, se socializó un proyecto a mediano plazo que se venía trabajando con la Unidad Nacional para la Gestión del Riesgo de Desastres.</p>
+<p>La Administración también entregó mercados, kits de aseo, kits de cocina y carpas a las familias que perdieron sus viviendas y pertenencias.</p>
+<p>Lady Johana Rivas Castilla, habitante afectada, manifestó que perdió todo y agradeció el acompañamiento institucional.</p>
+<p>La erosión costera no solo amenaza las viviendas, también pone en riesgo los ecosistemas, el turismo y las actividades pesqueras. Por ello, proteger los manglares y promover soluciones sostenibles resulta fundamental para reducir sus impactos.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/medio-ambiente/erosion-costera-en-juanchaco-entregan-ayudas-y-costales/">Erosión costera golpea a Juanchaco y deja familias sin vivienda</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/medio-ambiente/erosion-costera-en-juanchaco-entregan-ayudas-y-costales/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Proyecto de vida en los escenarios</title>
+		<link>https://occidente.co/secciones/tendencias/la-universal-band-20-anos-de-musica-en-cali/</link>
+					<comments>https://occidente.co/secciones/tendencias/la-universal-band-20-anos-de-musica-en-cali/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 01:46:12 +0000</pubDate>
+				<category><![CDATA[Tendencias]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446194</guid>
+
+					<description><![CDATA[<p>Luis Ángel Muñoz Zúñiga Especial Diario Occidente La Universal Band es una orquesta caleña que cumple dos décadas, fue fundada por iniciativa de Jhon Erick Ortiz Delischerff, su actual director, cuando apenas tenía 17 años y soñaba con un proyecto de vida para materializar su vocación artística. La orquesta tiene formatos flexibles que dependen de...</p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/la-universal-band-20-anos-de-musica-en-cali/">Proyecto de vida en los escenarios</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><em>Luis Ángel Muñoz Zúñiga</em></p>
+<p><em>Especial <strong><span style="color: #03bfa5;"><a style="color: #03bfa5;" href="http://occidente.co" target="_blank" rel="noopener">Diario Occidente</a></span></strong></em></p>
+<p>La Universal Band es una orquesta caleña que cumple dos décadas, fue fundada por iniciativa de Jhon Erick Ortiz Delischerff, su actual director, cuando apenas tenía 17 años y soñaba con un proyecto de vida para materializar su vocación artística.</p>
+<p>La orquesta tiene formatos flexibles que dependen de las necesidades logísticas, las posibilidades presupuestales y la clase de espectáculo requerido.</p>
+<p><strong>La Universal Band está integrada por:</strong><em> Jhon Erick Ortiz Delischerff (trombón, sintetizador y dirección musical), Ivonne Stephany Muñoz Ortega (bajo eléctrico), Lizeth Aristizábal Ruiz (voz principal), Marcelo Galindres (voz principal) y, Jaime Andrés Arboleda Campo (percusión)</em>.</p>
+<p>Su director, Jhon Erick y la bajista, Ivonne, muy amables atendieron esta entrevista para el <strong><a href="http://occidente.co" target="_blank" rel="noopener"><span style="color: #03bfa5;">Diario Occidente.</span></a></strong></p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2026/12/Proyecto-de-vida-en-los-escenarios-1.jpg" alt="Entrevista especial sobre los 20 años de La Universal Band en Cali con su director Jhon Erick Ortiz y la bajista Ivonne Stephany Muñoz" /></p>
+<h3>¿Cuál es la historia de la Universal Band?</h3>
+<p><em>La Universal Band en sus primeros años fue un proyecto alternativo, una orquesta familiar de salsa, de merengue y música tropical, que evolucionó desde La Facultad, el Grupo 8, y finalmente se convierte en la Universal Band. </em></p>
+<p><em>Ahora explora varios horizontes musicales: rock, balada, reggae y, demás géneros. </em></p>
+<p><em>Su nombre es una declaración de identidad universal, no solamente por los estilos musicales, sino por lograr que cada género suene con la calidad, la intención y la identidad merecidas.</em></p>
+<p><em>Jhon Erick: En 2010 se incorporó al proyecto la bajista Ivonne Stephany Muñoz Ortega, actualmente mi esposa de Jhon Erick Ortiza, y con uniendo esfuerzos hacemos crecer la orquesta, fortalecemos su estructura de trabajo, los ensayos, las grabaciones, la participación en convocatorias, festivales y procesos de circulación artística.</em></p>
+<h3>¿Son historias unidas por la música?</h3>
+<p><em>Jhon Erick: A los 10 años descubrí mi vocación. A los 17 años fundé La Universal Band.</em></p>
+<p><em> Vivir exclusivamente de la música es una opción afectada por el mercado del arte, problemas económicos, informalidad laboral y falta de garantías sociales. </em></p>
+<p><em>Sin embargo, mi pasión por la música me mantiene firme en mi profesión.</em></p>
+<p><em>Ivonne Stephany Muñoz Ortega: en mi infancia descubrí mi vocación al ser influenciada por mi hermano, Ahariam Muñoz, reconocido pianista caleño, quien me llevaba a sus conciertos. </em></p>
+<p><em>En el INEM Jorge Isaacs, cuando estudiaba mi bachillerato, hice parte del Grupo Semillas, dirigido por el maestro Miguel Cuaichar, igual que del Cuarteto de Cuerdas y la Sinfónica Juvenil, bajo la orientación del maestro Germán Hoyos. </em></p>
+<p><em>De aquella época conservo recuerdos especiales, por ejemplo, el intercambio cultural en Ecuador con el Grupo Semillas y mis primeras experiencias en escenarios. A la par, me titulé Administradora de Empresas en la Universidad del Valle.</em></p>
+<p><em>John Erick e Ivonne: Somos una pareja complementaria, él asume la dirección musical, la creación y la producción artística; Ivonne la administración, la organización y la gestión.</em></p>
+<p><em> Caminamos hacia un mismo objetivo, avanzamos mutuamente y compartimos escenarios. La Universal Band es nuestro proyecto de vida.</em></p>
+<h3>¿Formación musical profesional?</h3>
+<p><em>Jhon Erick Ortiz Delischerff: estudié música en el Instituto Popular de Cultura, obtuve título de Maestro de Trombón en el Conservatorio Antonio María Valencia. </em></p>
+<p><em>En 2008 realicé una especialización en Música Barroca en el Instituto Superior de Arte de La Habana, Cuba. En esta amplia experiencia me distingo como trombonista, pianista, arreglista, compositor, productor musical y director. </em></p>
+<p><em>He participado en agrupaciones de diferentes formatos y géneros, incluyendo orquestas populares, sinfónicas y proyectos musicales de reconocimiento nacional. También desarrollo la docencia y la formación musical con nuevas generaciones.</em></p>
+<h3>¿Repertorio de la Universal Band?</h3>
+<p><em>Jhon Erick: la Universal Band ha construido un amplio repertorio: crossover, salsa, merengue, música tropical, vallenato, reguetón, champeta, rock en español, baladas y música disco, entre otros. Esta diversidad nos permite conectar con públicos de distintas generaciones y ofrecer propuestas musicales adaptadas a diferentes escenarios y contextos. Mi Muñequita, es una canción inédita. </em></p>
+<p><em>Tiene versiones de temas: Pelao, del artista Ralphi Pagan, y una adaptación al género salsa de El Barco, canción de Karol G, tema a la que le hacemos una nueva identidad sonora. Esta última versión ya ha sido interpretada en vivo y se encuentra en la etapa final de producción: su mezcla está terminada y próximamente tendrá su estreno en plataformas digitales.</em></p>
+<p><em> Asimismo, trabajamos en la construcción armónica de nuevas canciones inéditas, con la intención de seguir ampliando nuestro repertorio.</em></p>
+<h3>¿Participación en festivales?</h3>
+<p>Jhon Erick e Ivonne: entre los escenarios más significativos, participamos en el Festival Mundial de Salsa de Cali, nuestra agrupación ha resultado ganadora en convocatorias en tres años consecutivos: 2024, 2025 y 2026.</p>
+<p>Este reconocimiento representa un respaldo a nuestra propuesta artística y al trabajo continuo que desarrollamos en torno a la música y la salsa desde la ciudad.</p>
+<p>También hemos participado en varias ediciones de la Feria de Cali, uno de los encuentros culturales y festivos más importantes de la región.</p>
+<p>En 2024 fuimos ganadores de la convocatoria de Actores de la Salsa, proceso que nos permitió presentarnos en el Bulevar del Oriente.</p>
+<p>Otro acontecimiento destacado fue nuestra participación en la programación cultural de la COP16, realizada en Cali en 2024, por invitación oficial de la Alcaldía.</p>
+<p>Esta experiencia nos permitió ampliarnos al contexto internacional, encuentro ambiental más importante realizado en la ciudad.</p>
+<h3>¿Legado cultural?</h3>
+<p><em>Jhon Erick e Ivonne: consideramos que uno de los principales aportes de La Universal Band a las nuevas generaciones es demostrar con ejemplo que la música puede convertirse en un proyecto de vida, construido con disciplina, preparación, creatividad y perseverancia. </em></p>
+<p><em>Nuestra agrupación trabaja por mantener viva la riqueza de los géneros musicales, especialmente aquellos que hacen parte de la identidad cultural de Cali, como la salsa y la música tropical. </em></p>
+<p><em>Al mismo tiempo, buscamos acercar estos sonidos a públicos generacionales de distintas edades, integrándolos con nuevas tendencias y propuestas musicales.</em></p>
+<h3>¿Innovaciones orquestales?</h3>
+<p><em>Ivonne Stephany: la innovación musical de La Universal Band está guiada por la visión de Jhon Erick Ortiz Delischerff como músico, arreglista y director. </em></p>
+<p><em>Su experiencia en diferentes formatos y géneros nos ha permitido desarrollar una manera particular de abordar los procesos de creación, adaptación y montaje musical. </em></p>
+<p><em>Uno de los aspectos que distingue su trabajo es la elaboración de arreglos pensados para las características reales de la agrupación y de los músicos que participan en cada producción. Esto implica explorar recursos instrumentales, distribuir las voces y los acompañamientos, que nos permiten una sonoridad sólida y coherente. </em></p>
+<p><em>También incorporamos nuevas herramientas tecnológicas en los procesos de trabajo, por ejemplo, utilizar dispositivos digitales para consultar partituras y organizar el material musical, el monitoreo, la comunicación y el control de la interpretación en presentaciones. Estos recursos mejoran la precisión y la coordinación musical en tarima.</em></p>
+<p><strong><em>Jhon Erick e Ivonne: la Universal Band concibe la innovación como una búsqueda constante de mejores formas creativas, producción e interpretación musicales.</em></strong></p>
+<p><strong><em>Se trata de mantener una agrupación en evolución, abierta al aprendizaje y a las posibilidades que ofrecen tanto los conocimientos musicales tradicionales como las nuevas herramientas de producción.</em></strong></p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/la-universal-band-20-anos-de-musica-en-cali/">Proyecto de vida en los escenarios</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tendencias/la-universal-band-20-anos-de-musica-en-cali/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>HLA 0201 y riesgo de cáncer de páncreas</title>
+		<link>https://occidente.co/secciones/salud/hla-0201-riesgo-cancer-pancreas/</link>
+					<comments>https://occidente.co/secciones/salud/hla-0201-riesgo-cancer-pancreas/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 01:10:00 +0000</pubDate>
+				<category><![CDATA[Salud]]></category>
+		<guid isPermaLink="false">https://occidente.co/uncategorized/hla-0201-riesgo-cancer-pancreas/</guid>
+
+					<description><![CDATA[<p>HLA 0201 y riesgo de cáncer de páncreas Un estudio del Grupo de Epidemiología y Genética Molecular del Centro Nacional de Investigaciones Oncológicas (CNIO) identifica variantes en la región HLA del genoma que están asociadas con un menor riesgo de desarrollar adenocarcinoma ductal de páncreas y con una mayor supervivencia en quienes llegan a tener...</p>
+<p>The post <a href="https://occidente.co/secciones/salud/hla-0201-riesgo-cancer-pancreas/">HLA 0201 y riesgo de cáncer de páncreas</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h2>HLA 0201 y riesgo de cáncer de páncreas</h2>
+</p>
+<p>Un estudio del Grupo de Epidemiología y Genética Molecular del Centro Nacional de Investigaciones Oncológicas (CNIO) identifica variantes en la región HLA del genoma que están asociadas con un menor riesgo de desarrollar adenocarcinoma ductal de páncreas y con una mayor supervivencia en quienes llegan a tener el tumor. La palabra clave HLA 0201 aparece entre los rasgos genéticos vinculados a un mejor pronóstico.</p>
+</p>
+<h2>Qué encontró el estudio sobre HLA 0201</h2>
+</p>
+<p>La investigación, dirigida por Núria Malats y Evangelina López de Maturana y con Alberto Langtry como primer firmante, analizó la variación de la región HLA, una familia de genes que controla el sistema inmunitario y que presenta gran variabilidad entre individuos. El trabajo, publicado recientemente en The Lancet Oncology, asocia la presencia del alelo HLA 0201 con una disminución del riesgo de cáncer de páncreas en varias cohortes —incluida una amplia del Reino Unido— y valida este hallazgo en estudios de Estados Unidos, Países Bajos y un grupo del Hospital Vall d’Hebron.</p>
+</p>
+<p>El estudio también encontró que HLA 0201 se relaciona con mayor supervivencia. Además, los autores informan una interacción concreta entre HLA 0201 y una mutación tumoral en el gen KRAS (G12V): los pacientes que combinan este alelo heredado con esa mutación somática mostraron un pronóstico aún mejor. Esta observación destaca la interacción entre un rasgo genético heredado y una alteración del propio tumor.</p>
+</p>
+<h2>Qué significa esto para las personas</h2>
+</p>
+<h3>Más variables para estimar riesgo</h3>
+</p>
+<p>El hallazgo aporta nuevos rasgos genéticos que podrían integrarse en herramientas de cálculo de riesgo personal. En el CNIO trabajan en una &#8216;app&#8217; que combinaría factores clínicos (obesidad, diabetes, pancreatitis, tabaquismo, alcohol) con biomarcadores genéticos, de metilación, microbioma y metaboloma.</p>
+</p>
+<h3>Pistas para inmunoterapia personalizada</h3>
+</p>
+<p>Como la región HLA regula la respuesta inmune, la asociación entre HLA 0201 y mejor pronóstico, y su interacción con la mutación KRAS G12V, sugiere vías para diseñar estudios y ensayos enfocados en inmunoterapia dirigida a subgrupos con esas características genéticas.</p>
+</p>
+<h3>Limitaciones y alcance</h3>
+</p>
+<p>El estudio describe asociaciones observacionales validadas en varias cohortes, pero no establece causalidad definitiva. Además, la investigación señala la necesidad de ensayos específicos para evaluar tratamientos personalizados según estos rasgos genéticos.</p>
+</p>
+<h2>Explicación contextual</h2>
+</p>
+<p>La región HLA agrupa genes que ayudan al sistema inmunitario a distinguir lo propio de lo extraño. Un alelo, como HLA 0201, es una de las formas alternativas que puede tener un gen en una persona. KRAS es un gen que puede sufrir mutaciones en tumores; algunas de esas mutaciones, como G12V, afectan al comportamiento del cáncer. El estudio investiga cómo la combinación de una variante heredada (HLA 0201) y una mutación tumoral (KRAS G12V) se relaciona con el pronóstico.</p>
+</p>
+<h2>Qué falta por resolver</h2>
+</p>
+<p>Quedan pendientes ensayos clínicos que confirmen si las asociaciones observadas pueden traducirse en estrategias eficaces de prevención o tratamiento. También es necesario determinar hasta qué punto la inclusión de HLA 0201 en modelos de riesgo mejora la identificación de personas que podrían beneficiarse de cribados o de ensayos de inmunoterapia. Finalmente, la utilidad clínica de la &#8216;app&#8217; que proponen depende de validar su capacidad para predecir riesgo en poblaciones diversas.</p>
+</p>
+<p>El cáncer de páncreas sigue siendo una enfermedad con mal pronóstico y detección tardía; identificar factores que ayuden a predecir riesgo o a seleccionar tratamientos personalizados es un paso hacia mejorar su manejo, según los autores.</p>
+</p>
+<h3>Por qué importa</h3>
+</p>
+<p><strong>Personas:</strong> La información podría ayudar a identificar individuos con menor o mayor riesgo, y a incluir rasgos genéticos en estimaciones personales.</p>
+</p>
+<p><strong>Salud pública:</strong> El hallazgo ofrece pistas para desarrollar cribados más completos y ensayos de inmunoterapia dirigidos a subgrupos genéticos.</p>
+</p>
+<p><strong>Evidencia:</strong> Se trata de asociaciones validadas en varias cohortes; hacen falta ensayos clínicos para confirmar utilidad clínica.</p>
+</p>
+<h3>Nota de Transparencia</h3>
+</p>
+<p>Este artículo fue generada con IA, a partir de información del Servicio de Información y Noticias Científicas, SINC. La fuente fue aprobada por <span style="color: #00bfa5;"><strong><a style="color: #00bfa5;" href="https://occidente.co/" target="_blank" rel="noopener">Diario Occidente</a></strong></span> y el contenido final fue revisado por un miembro del equipo de redacción.</p>
+</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2025/08/Sello-IA.jpg" alt="Sello IA"></p>
+</p>
+<p></p>
+</p>
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750"></a></p>
+<p>The post <a href="https://occidente.co/secciones/salud/hla-0201-riesgo-cancer-pancreas/">HLA 0201 y riesgo de cáncer de páncreas</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/salud/hla-0201-riesgo-cancer-pancreas/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Ensayos clínicos y desigualdad global</title>
+		<link>https://occidente.co/secciones/salud/ensayos-clinicos-desigualdad-global/</link>
+					<comments>https://occidente.co/secciones/salud/ensayos-clinicos-desigualdad-global/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 01:05:00 +0000</pubDate>
+				<category><![CDATA[Salud]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=446193</guid>
+
+					<description><![CDATA[<p>Los ensayos clínicos excluyen a gran parte de la población afectada Un estudio internacional publicado en la revista Nature encontró que la participación en ensayos clínicos se concentra en países de mayores ingresos, incluso cuando las enfermedades causan más impacto en regiones más desfavorecidas. La frase clave &#8220;ensayos clínicos&#8221; aparece en los primeros párrafos del...</p>
+<p>The post <a href="https://occidente.co/secciones/salud/ensayos-clinicos-desigualdad-global/">Ensayos clínicos y desigualdad global</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h2>Los ensayos clínicos excluyen a gran parte de la población afectada</h2>
+</p>
+<p>Un estudio internacional publicado en la revista Nature encontró que la participación en ensayos clínicos se concentra en países de mayores ingresos, incluso cuando las enfermedades causan más impacto en regiones más desfavorecidas. La frase clave &#8220;ensayos clínicos&#8221; aparece en los primeros párrafos del análisis de los autores.</p>
+</p>
+<h2>Ensayos clínicos: qué descubrió el estudio</h2>
+</p>
+<p>Investigadores de INGENIO (CSIC-UPV) y las universidades de Nankai, Montreal y Tennessee analizaron más de 78.000 ensayos clínicos aleatorizados realizados entre 2000 y 2024, que suman más de 185 millones de participantes. Compararon la distribución geográfica de la participación con la carga de enfermedad de cada país y hallaron una concentración notable de participantes en países industrializados y de altos ingresos.</p>
+</p>
+<p>El estudio muestra, por ejemplo, que más del 70 % de las personas que participan en ensayos sobre problemas cardiovasculares viven en países del norte global. En afecciones relacionadas con el embarazo, parto y recién nacidos, pese a afectar más al sur global, el 59 % de participantes se encontraba en el norte. Según los autores, el país donde se realizan los ensayos pesa más que la enfermedad investigada para explicar las desigualdades observadas.</p>
+</p>
+<h2>Qué significa esto para las personas</h2>
+</p>
+<h3>Representación insuficiente en los estudios</h3>
+</p>
+<p>Las poblaciones con mayor carga de enfermedad no siempre están representadas proporcionalmente en los ensayos clínicos. Esto limita su acceso a terapias experimentales, atención y seguimiento especializado ofrecidos en esos estudios y dificulta conocer si los tratamientos funcionan igual en esas poblaciones.</p>
+</p>
+<h3>Desigualdad impulsada por factores nacionales</h3>
+</p>
+<p>Los autores identifican que factores como la riqueza, el tamaño de la población, la capacidad de investigación, la infraestructura y los recursos sanitarios explican la mayor parte de la variación en la participación. Los factores específicos de cada enfermedad aportan una contribución marginal.</p>
+</p>
+<h3>Implicaciones para la política de investigación</h3>
+</p>
+<p>Los investigadores plantean que además de financiar estudios sobre enfermedades concretas es necesario invertir en personal, infraestructuras y sistemas científicos y sanitarios en los países menos representados. Así se facilitaría la participación en ensayos diversos y se reducirían desigualdades estructurales.</p>
+</p>
+<h2>Limitaciones y preguntas pendientes</h2>
+</p>
+<p>El estudio analiza la distribución geográfica y factores asociados, pero las conclusiones se centran en patrones observacionales: describen desigualdades en la participación sin establecer causas concretas más allá de la asociación con características nacionales. Los autores señalan la necesidad de reforzar sistemas científicos y sanitarios, pero no proponen medidas concretas evaluadas en el trabajo.</p>
+</p>
+<p>También queda por investigar cómo cambios específicos en financiación, formación de personal investigador o mejoras en infraestructura podrían modificar la distribución de la participación en ensayos clínicos a nivel global.</p>
+</p>
+<h3>Por qué importa</h3>
+</p>
+<p><strong>Personas:</strong> La falta de representación puede limitar el acceso a tratamientos experimentales y la certeza sobre su eficacia en poblaciones afectadas.</p>
+</p>
+<p><strong>Salud pública:</strong> La desigualdad en la participación dificulta conocer si los resultados de los ensayos son aplicables a regiones con mayor carga de enfermedad.</p>
+</p>
+<p><strong>Evidencia:</strong> El estudio describe asociaciones claras entre características nacionales y participación, pero no establece causalidad ni evalúa intervenciones que corrijan la desigualdad.</p>
+</p>
+<h3>Nota de Transparencia</h3>
+</p>
+<p>Este artículo fue generada con IA, a partir de información del Servicio de Información y Noticias Científicas, SINC. La fuente fue aprobada por <span style="color: #00bfa5;"><strong><a style="color: #00bfa5;" href="https://occidente.co/" target="_blank" rel="noopener">Diario Occidente</a></strong></span> y el contenido final fue revisado por un miembro del equipo de redacción.</p>
+</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2025/08/Sello-IA.jpg" alt="Sello IA"></p>
+</p>
+<p></p>
+</p>
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750"></a></p>
+<p>The post <a href="https://occidente.co/secciones/salud/ensayos-clinicos-desigualdad-global/">Ensayos clínicos y desigualdad global</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/salud/ensayos-clinicos-desigualdad-global/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

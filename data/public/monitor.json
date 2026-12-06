@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05",
- "fecha": "2026-12-05",
+ "generado": "2026-12-06",
+ "fecha": "2026-12-06",
  "evento": {
   "codigo": "EMSR916",
   "usgs_id": "us6000tjl2",
@@ -63,8 +63,8 @@
    ],
    "cruce": {
     "estado": "no_comparable",
-    "n_prensa": 2041,
-    "n_oficial": 107,
+    "n_prensa": 2044,
+    "n_oficial": 108,
     "n_ciudadano": 501,
     "etiqueta": "No comparable 1:1"
    },
@@ -149,8 +149,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2077,
-    "n_oficial": 107,
+    "n_prensa": 2088,
+    "n_oficial": 108,
     "n_ciudadano": 1,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -253,8 +253,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 958,
-    "n_oficial": 104,
+    "n_prensa": 960,
+    "n_oficial": 105,
     "n_ciudadano": 417,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -339,8 +339,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2077,
-    "n_oficial": 107,
+    "n_prensa": 2088,
+    "n_oficial": 108,
     "n_ciudadano": 3,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -428,7 +428,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 165,
-    "n_oficial": 107,
+    "n_oficial": 108,
     "n_ciudadano": 51,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -513,7 +513,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 153,
-    "n_oficial": 107,
+    "n_oficial": 108,
     "n_ciudadano": 0,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -613,7 +613,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 447,
-    "n_oficial": 106,
+    "n_oficial": 107,
     "n_ciudadano": 5,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -643,7 +643,7 @@
    "gdelt": 1.8642,
    "fuentes": 409,
    "chatmap": 45,
-   "feeds": 1311
+   "feeds": 1320
   },
   {
    "fecha": "2026-08-11",
@@ -651,7 +651,7 @@
    "gdelt": 2.6773,
    "fuentes": 467,
    "chatmap": 93,
-   "feeds": 1036
+   "feeds": 1043
   },
   {
    "fecha": "2026-08-12",
@@ -659,7 +659,7 @@
    "gdelt": 1.5606,
    "fuentes": 344,
    "chatmap": 84,
-   "feeds": 726
+   "feeds": 727
   },
   {
    "fecha": "2026-08-13",
@@ -667,7 +667,7 @@
    "gdelt": 1.08,
    "fuentes": 200,
    "chatmap": 123,
-   "feeds": 709
+   "feeds": 712
   },
   {
    "fecha": "2026-08-14",
@@ -675,7 +675,7 @@
    "gdelt": 0.848,
    "fuentes": 71,
    "chatmap": 77,
-   "feeds": 652
+   "feeds": 653
   },
   {
    "fecha": "2026-08-15",
@@ -683,7 +683,7 @@
    "gdelt": 0.9958,
    "fuentes": null,
    "chatmap": 14,
-   "feeds": 587
+   "feeds": 590
   },
   {
    "fecha": "2026-08-16",
@@ -715,7 +715,7 @@
    "gdelt": 0.5095,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 378
+   "feeds": 379
   },
   {
    "fecha": "2026-08-20",
@@ -731,7 +731,7 @@
    "gdelt": 0.4747,
    "fuentes": null,
    "chatmap": 26,
-   "feeds": 390
+   "feeds": 391
   },
   {
    "fecha": "2026-08-22",
@@ -747,7 +747,7 @@
    "gdelt": 0.2353,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 178
+   "feeds": 179
   },
   {
    "fecha": "2026-08-24",
@@ -771,7 +771,7 @@
    "gdelt": 0.198,
    "fuentes": null,
    "chatmap": 21,
-   "feeds": 320
+   "feeds": 321
   },
   {
    "fecha": "2026-08-27",
@@ -779,7 +779,7 @@
    "gdelt": 0.2597,
    "fuentes": null,
    "chatmap": 18,
-   "feeds": 322
+   "feeds": 323
   },
   {
    "fecha": "2026-08-28",
@@ -827,7 +827,7 @@
    "gdelt": 0.0798,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 183
+   "feeds": 184
   },
   {
    "fecha": "2026-09-03",
@@ -835,7 +835,7 @@
    "gdelt": 0.0953,
    "fuentes": null,
    "chatmap": 21,
-   "feeds": 202
+   "feeds": 203
   },
   {
    "fecha": "2026-09-04",
@@ -859,7 +859,7 @@
    "gdelt": 0.0588,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 100
+   "feeds": 101
   },
   {
    "fecha": "2026-09-07",
@@ -891,7 +891,7 @@
    "gdelt": 0.1096,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 383
+   "feeds": 384
   },
   {
    "fecha": "2026-09-11",
@@ -947,7 +947,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 76,
-   "feeds": 155
+   "feeds": 156
   },
   {
    "fecha": "2026-09-18",
@@ -987,7 +987,7 @@
    "gdelt": 0.0646,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 155
+   "feeds": 156
   },
   {
    "fecha": "2026-09-23",
@@ -1115,7 +1115,7 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 68
+   "feeds": 69
   },
   {
    "fecha": "2026-10-09",
@@ -1323,7 +1323,7 @@
    "gdelt": 0.0882,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 362
+   "feeds": 363
   },
   {
    "fecha": "2026-11-04",
@@ -1451,7 +1451,7 @@
    "gdelt": 0.0126,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 80
+   "feeds": 81
   },
   {
    "fecha": "2026-11-20",
@@ -1467,7 +1467,7 @@
    "gdelt": 0.0675,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 105
+   "feeds": 106
   },
   {
    "fecha": "2026-11-22",
@@ -1515,7 +1515,7 @@
    "gdelt": 0.0511,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 92
+   "feeds": 93
   },
   {
    "fecha": "2026-11-28",
@@ -1555,7 +1555,7 @@
    "gdelt": 0.0293,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 51
+   "feeds": 52
   },
   {
    "fecha": "2026-12-03",
@@ -1563,7 +1563,7 @@
    "gdelt": 0.037,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 47
+   "feeds": 49
   },
   {
    "fecha": "2026-12-04",
@@ -1571,15 +1571,23 @@
    "gdelt": 0.0281,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 36
+   "feeds": 38
   },
   {
    "fecha": "2026-12-05",
    "emm": null,
+   "gdelt": 0.0202,
+   "fuentes": null,
+   "chatmap": 0,
+   "feeds": 36
+  },
+  {
+   "fecha": "2026-12-06",
+   "emm": null,
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": null,
-   "feeds": 27
+   "feeds": 17
   }
  ],
  "entregas": [
@@ -7880,7 +7888,7 @@
    }
   },
   "criterio": "Cada edificio se cuenta una vez. Dos puntos de servicios distintos a menos de 20 m son el mismo edificio; dos puntos del mismo servicio, nunca. No se suman las cifras de dos satélites sobre el mismo municipio ni se elige la mayor.",
-  "generado": "2026-12-05"
+  "generado": "2026-12-06"
  },
  "citizen": {
   "chatmap_total": 1055,
