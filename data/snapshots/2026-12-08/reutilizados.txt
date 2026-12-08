@@ -1,0 +1,6 @@
+# Cuerpos que este día no se volvieron a archivar: la fuente devolvió lo
+# mismo que ya teníamos, así que la copia viva es la de otro día. Una
+# línea por cuerpo: nombre que habría tenido aquí, copia vigente, sha256.
+# El índice completo de peticiones es data/dumps/sources_log.csv.
+hdx_search.json	data/snapshots/2026-12-02/hdx_search.json	38309888544fc009e666f1dbfefa5f2c14d363e93a615ec6f33c0cfea0332e8c
+ops_salud_hub_onu.html	data/snapshots/2026-11-29/ops_salud_hub_onu.html	d56abfae83d847802fb32d449434852d982f57517951e62c9fb7a39ed6e5a464

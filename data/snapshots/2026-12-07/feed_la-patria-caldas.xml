@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="https://www.lapatria.com/">
+  <channel>
+    <title>La Patria</title>
+    <link>https://www.lapatria.com/</link>
+    <description><![CDATA[]]></description>
+    <language>es</language>
+        <pubDate>Mon, 07 Dec 26 07:55:57 -0500</pubDate>
+<item>
+  <title>VENTA LOTES</title>
+  <link>https://www.lapatria.com/clasificados/venta-lotes-2</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA LOTES&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-04-22T08:27:38-05:00" title="Miércoles, Abril 22, 2026 - 08:27" class="datetime"&gt;Mié, 22/04/2026 - 08:27&lt;/time&gt;
+&lt;/span&gt;
+
+  &lt;div class="field field--name-field-lp-price field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Precio&lt;/div&gt;
+              &lt;div class="field__item"&gt;4.500.000.000&lt;/div&gt;
+          &lt;/div&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=81819&amp;amp;2=bookmark&amp;amp;3=rss" token="Tub1nbbQ8uBXraJbv5OadmdavOhMp2LKhGj_OTW6GX0"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-lp-subtitle field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Subtítulo&lt;/div&gt;
+              &lt;div class="field__item"&gt;A 5 KM DE ZONA FRANCA LA VIRGINIA &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;3122612255&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 22 Apr 2026 13:27:38 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">81819 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>EMPLEO </title>
+  <link>https://www.lapatria.com/clasificados/empleo-134</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EMPLEO &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-07T07:55:57-05:00" title="Lunes, Diciembre 7, 2026 - 07:55" class="datetime"&gt;Lun, 07/12/2026 - 07:55&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99305&amp;amp;2=bookmark&amp;amp;3=rss" token="tsopmUSO_X2SQGDy5uEdjPGcT5uAkv9anRott6YMlvI"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3366" hreflang="es"&gt;Empleos&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;324-6911100&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 12:55:57 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99305 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>EMPLEO </title>
+  <link>https://www.lapatria.com/clasificados/empleo-133</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EMPLEO &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-07T07:54:51-05:00" title="Lunes, Diciembre 7, 2026 - 07:54" class="datetime"&gt;Lun, 07/12/2026 - 07:54&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99304&amp;amp;2=bookmark&amp;amp;3=rss" token="JfilSW-jeY4bod4m_zr3CnJ25P_79de-QJOv25Z8fKg"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3366" hreflang="es"&gt;Empleos&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt; 316-4822182.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 12:54:51 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99304 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>ARRIENDO APARTAESTUDIO</title>
+  <link>https://www.lapatria.com/clasificados/arriendo-apartaestudio-19</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;ARRIENDO APARTAESTUDIO&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-07T07:53:20-05:00" title="Lunes, Diciembre 7, 2026 - 07:53" class="datetime"&gt;Lun, 07/12/2026 - 07:53&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99303&amp;amp;2=bookmark&amp;amp;3=rss" token="js-ScBNruOcQCY8mFpfiuaq95-722AciYUqmnMVyduE"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;301-2032938.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 12:53:20 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99303 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 7 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-7-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 7 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4553" typeof="schema:Person" property="schema:name" datatype&gt;Mariana Marín&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-07T06:00:00-05:00" title="Lunes, Diciembre 7, 2026 - 06:00" class="datetime"&gt;Lun, 07/12/2026 - 06:00&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=99296&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="lOmf98DL6j4w1hbnUfoA_jBveW0XvGpyOY5wtsm1k_M"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/LP-01A-07-12-26%20%281%29.jpg" width="600" height="782" alt="Portada 7 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 7 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
+          <dc:creator>Mariana Marín</dc:creator>
+          <guid isPermaLink="false">99296 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>El fotoperiodista manizaleño Federico Ríos Escobar inauguró en el Museo de Arte de Caldas su exposición fotográfica Umbral</title>
+  <link>https://www.lapatria.com/galerias/el-fotoperiodista-manizaleno-federico-rios-escobar-inauguro-en-el-museo-de-arte-de-caldas</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;El fotoperiodista manizaleño Federico Ríos Escobar inauguró en el Museo de Arte de Caldas su exposición fotográfica Umbral&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-07T00:00:00-05:00" title="Lunes, Diciembre 7, 2026 - 00:00" class="datetime"&gt;Lun, 07/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;El fotoperiodista manizaleño Federico Ríos Escobar inauguró en el Museo de Arte de Caldas su exposición fotográfica Umbral en la que repasa 25 años de trabajo documental por Colombia.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/el-fotoperiodista-manizaleno-federico-rios-escobar-inauguro-en-el-museo-de-arte-de-caldas" data-a2a-title="El fotoperiodista manizaleño Federico Ríos Escobar inauguró en el Museo de Arte de Caldas su exposición fotográfica Umbral"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fel-fotoperiodista-manizaleno-federico-rios-escobar-inauguro-en-el-museo-de-arte-de-caldas&amp;amp;title=El%20fotoperiodista%20manizale%C3%B1o%20Federico%20R%C3%ADos%20Escobar%20inaugur%C3%B3%20en%20el%20Museo%20de%20Arte%20de%20Caldas%20su%20exposici%C3%B3n%20fotogr%C3%A1fica%20Umbral"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">99183 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>La Agencia de Empleo de Confa realizó la apertura del Centro de Valoración por Destrezas</title>
+  <link>https://www.lapatria.com/galerias/la-agencia-de-empleo-de-confa-realizo-la-apertura-del-centro-de-valoracion-por-destrezas</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;La Agencia de Empleo de Confa realizó la apertura del Centro de Valoración por Destrezas&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-06T00:00:00-05:00" title="Domingo, Diciembre 6, 2026 - 00:00" class="datetime"&gt;Dom, 06/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;La Agencia de Empleo de Confa realizó la apertura del Centro de Valoración por Destrezas, diseñado para medir destrezas reales en entornos simulados y conectar el mejor talento con el tejido empresarial de la región.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/la-agencia-de-empleo-de-confa-realizo-la-apertura-del-centro-de-valoracion-por-destrezas" data-a2a-title="La Agencia de Empleo de Confa realizó la apertura del Centro de Valoración por Destrezas"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fla-agencia-de-empleo-de-confa-realizo-la-apertura-del-centro-de-valoracion-por-destrezas&amp;amp;title=La%20Agencia%20de%20Empleo%20de%20Confa%20realiz%C3%B3%20la%20apertura%20del%20Centro%20de%20Valoraci%C3%B3n%20por%20Destrezas"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">99193 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Hace un año, las campanas anunciaron la partida de Matilde Atehortúa, la gran matrona y orgullo de la familia Cardona Atehortúa</title>
+  <link>https://www.lapatria.com/galerias/hace-un-ano-las-campanas-anunciaron-la-partida-de-matilde-atehortua-la-gran-matrona-y</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Hace un año, las campanas anunciaron la partida de Matilde Atehortúa, la gran matrona y orgullo de la familia Cardona Atehortúa&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-06T00:00:00-05:00" title="Domingo, Diciembre 6, 2026 - 00:00" class="datetime"&gt;Dom, 06/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Hace un año, las campanas anunciaron la partida de MATILDE ATEHORTÚA, la gran matrona y orgullo de la familia Cardona Atehortúa. Hoy, sus hijos recuerdan con amor y gratitud a esa mujer ejemplar, cuyo legado de unión, valores y amor familiar permanece vivo en el corazón de quienes la conocieron. Elevan oraciones al Altísimo, con la fe y esperanza de que descansa en la paz del Señor. Su presencia vive en nuestros corazones y su legado perdurará por siempre.&amp;nbsp;&lt;br&gt;EUCARISTÍAS EN SU MEMORIA&lt;br&gt;Iglesia Nuestra Señora del Rosario de Chipre.&lt;br&gt;•&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Martes 8 de diciembre - 8:00 a. m.&amp;nbsp;&lt;br&gt;•&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Miércoles 9 de diciembre - 6:00 p. m.&lt;br&gt;•&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Jueves 10 de diciembre - 6:00 p. m.&lt;br&gt;Invita: Familia Cardona Atehortúa&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/hace-un-ano-las-campanas-anunciaron-la-partida-de-matilde-atehortua-la-gran-matrona-y" data-a2a-title="Hace un año, las campanas anunciaron la partida de Matilde Atehortúa, la gran matrona y orgullo de la familia Cardona Atehortúa"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fhace-un-ano-las-campanas-anunciaron-la-partida-de-matilde-atehortua-la-gran-matrona-y&amp;amp;title=Hace%20un%20a%C3%B1o%2C%20las%20campanas%20anunciaron%20la%20partida%20de%20Matilde%20Atehort%C3%BAa%2C%20la%20gran%20matrona%20y%20orgullo%20de%20la%20familia%20Cardona%20Atehort%C3%BAa"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">99189 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>En el Salón Olimpia del Teatro Los Fundadores se realizó la edición 31 del Premio de Periodismo Ciudad de Manizales Orlando Sierra Hernández 2026</title>
+  <link>https://www.lapatria.com/galerias/en-el-salon-olimpia-del-teatro-los-fundadores-se-realizo-la-edicion-31-del-premio-de</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;En el Salón Olimpia del Teatro Los Fundadores se realizó la edición 31 del Premio de Periodismo Ciudad de Manizales Orlando Sierra Hernández 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-06T00:00:00-05:00" title="Domingo, Diciembre 6, 2026 - 00:00" class="datetime"&gt;Dom, 06/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;En el Salón Olimpia del Teatro Los Fundadores se realizó la edición 31 del Premio de Periodismo Ciudad de Manizales Orlando Sierra Hernández 2026, organizado por la Alcaldía de Manizales.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/en-el-salon-olimpia-del-teatro-los-fundadores-se-realizo-la-edicion-31-del-premio-de" data-a2a-title="En el Salón Olimpia del Teatro Los Fundadores se realizó la edición 31 del Premio de Periodismo Ciudad de Manizales Orlando Sierra Hernández 2026"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fen-el-salon-olimpia-del-teatro-los-fundadores-se-realizo-la-edicion-31-del-premio-de&amp;amp;title=En%20el%20Sal%C3%B3n%20Olimpia%20del%20Teatro%20Los%20Fundadores%20se%20realiz%C3%B3%20la%20edici%C3%B3n%2031%20del%20Premio%20de%20Periodismo%20Ciudad%20de%20Manizales%20Orlando%20Sierra%20Hern%C3%A1ndez%202026"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">99181 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 6 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-6-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 6 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/65" typeof="schema:Person" property="schema:name" datatype&gt;Luis David Patiño&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-05T21:44:21-05:00" title="Sábado, Diciembre 5, 2026 - 21:44" class="datetime"&gt;Sáb, 05/12/2026 - 21:44&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=99256&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="iIEkbMkq_C9ATe5APZ7a51XEFaldddwPh65xFLva0-8"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/LP-03A-06-12-26%20%281%29.jpg" width="787" height="1005" alt="Portada 6 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 6 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sun, 06 Dec 2026 02:44:21 +0000</pubDate>
+          <dc:creator>Luis David Patiño</dc:creator>
+          <guid isPermaLink="false">99256 at https://www.lapatria.com</guid>
+          </item>
+</channel>
+</rss>
