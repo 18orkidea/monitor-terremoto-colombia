@@ -3,6 +3,12 @@
  "fecha": "2026-12-08",
  "alertas": [
   {
+   "tipo": "titulares_nuevos",
+   "nivel": "info",
+   "texto": "66 titular(es) nuevos sobre el terremoto en los feeds de prensa",
+   "n": 66
+  },
+  {
    "tipo": "hueco_de_captura_documentado",
    "nivel": "info",
    "texto": "rud_daily: 1 día(s) sin captura, ya explicados — 2026-08-26: cron de GitHub retrasado 3.5 h el 27-ago; la captura de ese día se etiquetó '27-ago' en vez de '26-ago' — blindado en dia_colombiano_consolidado(), hueco dejado implícito por decisión editorial (docs/DECISIONES.md, 28-ago-2026)",
@@ -35,6 +41,16 @@
    "puntos": 201
   },
   {
+   "tipo": "fuente_deja_de_honrar_condicionales",
+   "nivel": "media",
+   "texto": "1 URL(s) que antes contestaban 304 volvieron a mandar el cuerpo entero sin haber cambiado (0.0 MB). Ejemplo: https://services3.arcgis.com/Rv2iYa4TcJdIHIfq/arcgis/rest/services/SISE202608_Priorizadas_Final/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID%2CCOD_DANE%2CCORREO_INS%2CSEDE_PRINC%2CSECTOR%2CCONFIA_GEO%2CC%C3%B3digo_Establecimiento%2CNombre_Establecimiento%2CNombre_Sede%2CZona_1%2CDirecci%C3%B3n%2CTel%C3%A9fono%2CNiveles%2CNOM_REG%2CCOD_DEP%2CNOM_DEP%2CCOD_MUN%2CNOM_MUN%2CCAT_MUN%2CMUN_PDET%2CMUN_ZOMAC%2CCOD_ETC%2CNOM_ETC%2CTOTAL_MATRICULA%2CMATRICULA_PREL%2CESTADO_FISICO&outSR=4326&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID",
+   "urls": [
+    "https://services3.arcgis.com/Rv2iYa4TcJdIHIfq/arcgis/rest/services/SISE202608_Priorizadas_Final/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID%2CCOD_DANE%2CCORREO_INS%2CSEDE_PRINC%2CSECTOR%2CCONFIA_GEO%2CC%C3%B3digo_Establecimiento%2CNombre_Establecimiento%2CNombre_Sede%2CZona_1%2CDirecci%C3%B3n%2CTel%C3%A9fono%2CNiveles%2CNOM_REG%2CCOD_DEP%2CNOM_DEP%2CCOD_MUN%2CNOM_MUN%2CCAT_MUN%2CMUN_PDET%2CMUN_ZOMAC%2CCOD_ETC%2CNOM_ETC%2CTOTAL_MATRICULA%2CMATRICULA_PREL%2CESTADO_FISICO&outSR=4326&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID"
+   ],
+   "n": 1,
+   "bytes": 72
+  },
+  {
    "tipo": "manifiesto_r2_con_objetos_sin_reporte",
    "nivel": "media",
    "texto": "9 objeto(s) del manifiesto de R2 no corresponden a ningún reporte ciudadano de la base: o sobran en el bucket o la base perdió su fila. Ejemplo: airbus_8-10_cali_hdx_building_footprints_with_predictions_validated.gpkg",
@@ -59,7 +75,7 @@
   }
  ],
  "balance_consolidado": {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "regla": "serie_consolidada_ui_js",
   "cifras": {
    "departamentos_afectados": 16,
@@ -70,7 +86,7 @@
    "viviendas_destruidas": 36478,
    "heridos": 4611,
    "fallecidos": 335,
-   "desaparecidos": 234,
+   "desaparecidos": 496,
    "rescatados": 496
   },
   "origen": {
@@ -115,9 +131,9 @@
     "url": "https://www.vanguardia.com/colombia/2026/10/10/terremoto-en-colombia-estas-son-las-cifras-de-muertos-heridos-y-viviendas-afectadas-tras-dos-meses/"
    },
    "desaparecidos": {
-    "fecha": "2026-12-04",
-    "medio": "NTN24",
-    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
+    "fecha": "2026-12-07",
+    "medio": "El Tiempo",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
    },
    "rescatados": {
     "fecha": "2026-08-16",
@@ -125,48 +141,62 @@
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742"
    }
   },
-  "ultimo_balance": "2026-12-04",
+  "ultimo_balance": "2026-12-07",
   "ignoradas_del_balance": [
    {
-    "cifra": "municipios_afectados",
-    "valor": 494,
+    "cifra": "departamentos_afectados",
+    "valor": 14,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "NTN24",
-    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
+    "medio": "El Tiempo",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
    },
    {
-    "cifra": "familias_afectadas",
-    "valor": 159924,
+    "cifra": "municipios_afectados",
+    "valor": 403,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "NTN24",
-    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
+    "medio": "El Tiempo",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
+   },
+   {
+    "cifra": "personas_afectadas",
+    "valor": 53000,
+    "motivo": "retrocede sobre el máximo informado",
+    "medio": "El Tiempo",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
    },
    {
     "cifra": "viviendas_averiadas",
-    "valor": 178236,
+    "valor": 53526,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "NTN24",
-    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
+    "medio": "El Tiempo",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
+   },
+   {
+    "cifra": "viviendas_destruidas",
+    "valor": 11347,
+    "motivo": "retrocede sobre el máximo informado",
+    "medio": "El Tiempo",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
    },
    {
     "cifra": "heridos",
-    "valor": 4592,
+    "valor": 3494,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "NTN24",
-    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
+    "medio": "El Tiempo",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
    },
    {
     "cifra": "fallecidos",
-    "valor": 329,
+    "valor": 265,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "NTN24",
-    "url": "https://www.ntn24.com/noticias-actualidad/nuevo-balance-de-la-ungrd-estas-son-las-afectaciones-y-cifra-de-fallecidos-que-ha-dejado-el-terremoto-en-colombia-644133"
+    "medio": "El Tiempo",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
    }
   ],
   "derivado_de": {
    "url": "https://monitor-terremoto-colombia-oficiales-ai.inforesidencias.workers.dev/oficiales.json",
    "snapshot": "data/snapshots/2026-12-08/oficiales_feed.json",
-   "items": 327,
+   "items": 330,
    "regla_sha256": "b839e452fab2655d4d87ca25d417b846f15724df0bef931d7f299050b085dc1b"
   }
  }
