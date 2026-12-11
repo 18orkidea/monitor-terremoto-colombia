@@ -1,8 +1,248 @@
 {
- "generated_at": "2026-12-09T04:01:32.746Z",
- "run_date": "2026-12-08",
- "total": 333,
+ "generated_at": "2026-12-10T04:01:18.357Z",
+ "run_date": "2026-12-09",
+ "total": 336,
  "items": [
+  {
+   "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742",
+   "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742",
+   "title": "Balance oficial de la UNGRD este 16 de agosto tras terremoto de 7,4 en Colombia: 287 fallecidos, 4.147 heridos y 194 desaparecidos",
+   "snapshot_id": "2026-12-09:https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742",
+   "search_date": "2026-12-09",
+   "search_query": "UNGRD SGC terremoto Colombia 09-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+   "publisher": {
+    "name": "El Tiempo",
+    "domain": "eltiempo.com",
+    "channel": "web",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - prensa temporal encontrada",
+   "source_level": "temporal_prensa",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "temporal_prensa",
+   "content_sha256": "eeb10b3cd53f775941a1f6d5288296026a1ed371ec19c47ee19000048b595d74",
+   "captured_at": "2026-12-10T04:01:14.148Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a25e1b-d9a2-74f8-805f-0ef611abb473",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:UNGRD SGC balance oficial por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# Balance oficial de la UNGRD este 16 de agosto tras terremoto de 7,4 en Colombia: 287 fallecidos, 4.147 heridos y 194 desaparecidos\n\n## El consolidado contempla, además, daños en viviendas, centros educativos y servicios esenciales en las zonas impactadas.\n\n![Terremoto en Colombia](https://imagenes2.eltiempo.com/files/image_1200_535/files/fp/uploads/2026/08/15/6a80e96b75af4.r_d.752-129-9375.jpeg)\n\n### Balance oficial de víctimas y población afectada por el terremoto\n\nEl nuevo consolidado nacional establece:\n\n- **Personas fallecidas:** 287\n- **Personas heridas:** 4.147\n- **Personas desaparecidas:** 194\n- **Personas rescatadas:** 355\n- **Departamentos afectados:** 15\n- **Municipios afectados:** 472\n- **Familias afectadas:** 120.671\n- **Personas afectadas:** 185.996\n\nEl nuevo informe contabilizó 287 personas fallecidas, siete menos que en el reporte de ayer, algo que la entidad justificó con que **\"se están cotejando los reportes iniciales, mayormente verbales, con los registros oficiales de Fiscalía, Medicina Legal y organismos de socorro para evitar duplicados**\", informó EFE.\n\n![Municipio de Versalles en el norte del Valle, tras el devastador terremoto del 10 de agosto. En la localidad, 700 viviendas afectadas.](https://imagenes2.eltiempo.com/files/image_600_455/files/fp/uploads/2026/08/16/6a81c8384dbe8.r_d.210-581.jpeg)\n\n## **Viviendas destruidas y daños en infraestructura tras el fuerte sismo**\n\nEl informe también registra **daños en viviendas, edificaciones, infraestructura** y servicios esenciales:\n\n- **Viviendas averiadas:** 127.608\n- **Viviendas destruidas:** 26.392\n- **Edificios colapsados:** 197\n- **Centros de salud afectados:** 304\n- **Centros educativos afectados:** 3.207\n- **Centros comunitarios afectados:** 4.059\n- **Vías afectadas:** 410\n- **Acueductos afectados:** 95\n- **Puentes vehiculares afectados:** 48\n- **Puentes peatonales afectados:** 13\n- **Aeropuertos afectados:** 5.\n\n**El reporte oficial también da cuenta de 768 animales afectados y 496 rescatados.**\n\nEl terremoto tuvo su epicentro en San José del Palmar, en el departamento del Chocó, y afectó principalmente a esta región y a los departamentos de Valle del Cauca, Risaralda, Caldas y Quindío.\n\n## **Por ellos, ¡hay que levantarse!**\n\nPor ellos, ¡hay que levantarse!\n\nLa edición de este domingo de EL TIEMPO rinde homenaje a las víctimas del terremoto que sacudió al país y deja una mirada a los retos que vienen para Colombia.\n\nEn nuestra portada, los rostros de algunas de las víctimas recuerdan que detrás de cada cifra hay una historia, una familia y una vida que no se olvida.",
+   "publicado_en": "2026-08-16T10:37:00-05:00",
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": "2026-08-16",
+   "departamentos": [
+    "Caldas",
+    "Chocó",
+    "Quindío",
+    "Risaralda",
+    "Valle del Cauca"
+   ],
+   "municipios": [
+    "San José del Palmar"
+   ],
+   "estado": "oficial_con_posibles_cifras",
+   "cifras": {
+    "departamentos_afectados": 15,
+    "municipios_afectados": 472,
+    "personas_afectadas": 185996,
+    "familias_afectadas": 120671,
+    "viviendas_averiadas": 127608,
+    "viviendas_destruidas": 26392,
+    "heridos": 4147,
+    "fallecidos": 287,
+    "desaparecidos": 194,
+    "rescatados": 496
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# Balance oficial de la UNGRD este 16 de agosto tras terremoto de 7,4 en Colombia: 287 fallecidos, 4.147 heridos y 194 desaparecidos\n\n## El consolidado contempla, además, daños en viviendas, centros educativos y servicios esenciales en las zonas impactadas.",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
+  {
+   "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/",
+   "publication_url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/",
+   "title": "Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto",
+   "snapshot_id": "2026-12-09:https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/",
+   "search_date": "2026-12-09",
+   "search_query": "Gobernación Alcaldía terremoto Colombia 09-12-2026 personas familias viviendas municipios departamentos afectados",
+   "publisher": {
+    "name": "Gobernación del valle",
+    "domain": "valledelcauca.gov.co",
+    "channel": "web",
+    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
+   },
+   "reported_data_source": [
+    {
+     "id": "gobernacion",
+     "name": "Gobernación citada en el texto",
+     "type": "oficial_departamental_por_verificar",
+     "url": null
+    },
+    {
+     "id": "alcaldia",
+     "name": "Alcaldía citada en el texto",
+     "type": "oficial_municipal_por_verificar",
+     "url": null
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - fuente institucional oficial encontrada",
+   "source_level": "oficial_institucional",
+   "official": true,
+   "temporal_source_policy": "institucion_oficial_no_edan",
+   "original_source_level": "oficial_institucional",
+   "content_sha256": "53c9f42318e55840a6d8d1ef405e69c8b14a3fa8b4d6072714c08619170805a9",
+   "captured_at": "2026-12-10T04:01:14.148Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a25e1b-ed9a-7235-a2c7-7a5fdca3d68c",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:Gobernacion Alcaldia afectacion por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto\n\n![Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto](https://www.valledelcauca.gov.co/info/gobvalle/media/pubInt/thumbs/thpubInt_700X400_90168.webp)\n\n**Santiago de Cali, agosto 10 de 2026.** El presidente de la República, Abelardo De La Espriella; [la gobernadora del Valle del Cauca](http://www.valledelcauca.gov.co/), Dilian Francisca Toro; y el alcalde de Cali, Alejandro Eder, se reunieron en el Puesto de Mando Unificado, con el propósito de buscar soluciones a las necesidades más urgentes en los municipios impactados por el sismo de esta mañana.\n\n“Todo nos preocupa, pero en este punto en particular, las 188 personas desaparecidas. Hemos estado en contacto desde el inicio con la señora [Gobernadora](http://www.valledelcauca.gov.co/) y el señor Alcalde, y ellos nos solicitaron rescatistas. Ya tenemos en Cali 228 rescatistas y caninos que nos van a ayudar en esa búsqueda de los desaparecidos. Tenemos también, por solicitud de la señora [Gobernadora](http://www.valledelcauca.gov.co/) y el señor Alcalde, 105 ingenieros militares. **Ha habido saqueos y problemas de orden público. Por eso, al amanecer de mañana tendremos más de 1.000 hombres en la ciudad para protegerla y evitar situaciones que afecten el orden público**”, señaló De La Espriella.\n\nAgregó que a los damnificados “vamos a darles un subsidio para que puedan mudarse a otro lado y luego viene la recuperación de esas viviendas. **Por supuesto, se necesita agua, plantas eléctricas y carpas, estamos en la construcción de todo ello y debo decir que el sector privado, los empresarios, se han portado muy bien**”.\n\nPor su parte, la gobernadora del Valle del Cauca, Dilian Francisca Toro, explicó que “El Cairo, que es un municipio cercano a San José del Palmar, el 80% está completamente colapsado y destruido. En El Águila, el hospital se cayó completamente al igual que el hospital de Argelia. **Necesitamos hospitales de campaña. El Hospital Universitario colapsó el ala de pediatría. Ya logramos evacuar a las personas. Desafortunadamente, entre los fallecidos hay cuatro niñas y dos que estaban en estado crítico. Estaban en el colegio; les cayó una pared y eso les causó el fallecimiento**”.\n\nLa mandataria agregó que en Buenaventura, “mañana también se dirigirán 7 vuelos, apoyados por los empresarios del Valle del Cauca, para llevar medicamentos, carpas e insumos, tras todas las comunas afectadas y el colapso de las viviendas y un edificio. **Todas estas personas que fueron afectadas en sus viviendas ahora están en los coliseos y necesitamos enviarles kits de alimentación, aseo**”. Por primera vez el Gobierno Nacional, nos apoya inmediatamente y de verdad que estamos muy agradecidos”, puntualizó.\n\nEl alcalde Alejandro Eder, informó que “ordené la militarización de Cali esta noche y, con el apoyo del Gobierno Nacional, lo vamos a lograr. **Ya se están desplegando 600 tropas iniciales; de aquí a la madrugada llegarán las 400 o 500 que quedan faltando. Tenemos los equipos rescatistas de Cali trabajando. Ya están en proceso de llegar los 232 que le solicitamos al Gobierno Nacional**”, puntualizó.\n\nDe acuerdo con la actualización de daños y afectaciones, se registran cerca de 5.000 viviendas averiadas y colapsadas, 55 personas fallecidas y aproximadamente 700 heridas. Además, tres hospitales se encuentran colapsados y 18 presentan afectaciones, mientras que 39 centros educativos han resultado afectados. **El Aeropuerto Internacional ‘Alfonso Bonilla Aragón’ presenta averías y mantiene una operación restringida.**\n\n**_Lorena Ramírez_**\n\n**Gobernación del Valle del Cauca**",
+   "publicado_en": "2026-08-11T10:35:00-05:00",
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": null,
+   "departamentos": [
+    "Chocó",
+    "Valle del Cauca"
+   ],
+   "municipios": [
+    "Buenaventura",
+    "Cali",
+    "San José del Palmar"
+   ],
+   "estado": "oficial_posible_edan_rud",
+   "cifras": {
+    "departamentos_afectados": null,
+    "municipios_afectados": null,
+    "personas_afectadas": null,
+    "familias_afectadas": null,
+    "viviendas_averiadas": 5000,
+    "viviendas_destruidas": null,
+    "heridos": 700,
+    "fallecidos": 55,
+    "desaparecidos": 188,
+    "rescatados": null
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto\n\n![Gobierno Nacional, Gobernación del Valle y Alcaldía de Cali unen esfuerzos para atender emergencia tras terremoto](https://www.valledelcauca.gov.co/info/gobvalle",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
+  {
+   "url": "https://www.facebook.com/RedMasNoticias/posts/atenci%C3%B3n-terremoto-en-colombia-deja-319-muertos-y-4506-heridos-nuevo-balance-de-/1406362858301508/",
+   "publication_url": "https://www.facebook.com/RedMasNoticias/posts/atenci%C3%B3n-terremoto-en-colombia-deja-319-muertos-y-4506-heridos-nuevo-balance-de-/1406362858301508/",
+   "title": "ATENCIÓN | Terremoto en Colombia deja 319 muertos y 4.506 heridos. Nuevo balance de la UNGRD confirma además 260 desaparecidos y 36 rescatados.",
+   "snapshot_id": "2026-12-09:https://www.facebook.com/RedMasNoticias/posts/atenci%C3%B3n-terremoto-en-colombia-deja-319-muertos-y-4506-heridos-nuevo-balance-de-/1406362858301508/",
+   "search_date": "2026-12-09",
+   "search_query": "UNGRD SGC terremoto Colombia 09-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+   "publisher": {
+    "name": "facebook.com",
+    "domain": "facebook.com",
+    "channel": "facebook",
+    "url": "https://www.facebook.com/RedMasNoticias/posts/atenci%C3%B3n-terremoto-en-colombia-deja-319-muertos-y-4506-heridos-nuevo-balance-de-/1406362858301508/"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - búsqueda diaria por fecha",
+   "source_level": "busqueda_web_temporal",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "busqueda_web_temporal",
+   "content_sha256": "f458fd0f036961ffa9335061c13c5e488b5a5ec999420238ee3902b455a42c2f",
+   "captured_at": "2026-12-10T04:01:14.148Z",
+   "extraction_method": "firecrawl_search_snippet",
+   "firecrawl_job_id": "01a25e1b-d9a2-74f8-805f-0ef611abb473",
+   "firecrawl_scrape_status": 403,
+   "firecrawl_scrape_error": "We apologize for the inconvenience but we do not support this site. If you are part of an enterprise and want to have a further conversation about this, please contact our sales team here: https://www.firecrawl.dev/contact-sales",
+   "discovered_from": "firecrawl:UNGRD SGC balance oficial por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "ATENCIÓN | Terremoto en Colombia deja 319 muertos y 4.506 heridos. Nuevo balance de la UNGRD confirma además 260 desaparecidos y 36 ...",
+   "publicado_en": null,
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": null,
+   "departamentos": [],
+   "municipios": [],
+   "estado": "oficial_con_posibles_cifras",
+   "cifras": {
+    "departamentos_afectados": null,
+    "municipios_afectados": null,
+    "personas_afectadas": null,
+    "familias_afectadas": null,
+    "viviendas_averiadas": null,
+    "viviendas_destruidas": null,
+    "heridos": 4506,
+    "fallecidos": 319,
+    "desaparecidos": 260,
+    "rescatados": null
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "ATENCIÓN | Terremoto en Colombia deja 319 muertos y 4.506 heridos.",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
   {
    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-273-fallecidos-3-824-heridos-y-377-desaparecidos-3578196",
    "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-tras-terremoto-de-magnitud-7-4-en-colombia-273-fallecidos-3-824-heridos-y-377-desaparecidos-3578196",
@@ -28673,8 +28913,8 @@
        "label": "UNGRD SGC balance oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a258f5-7d50-7455-85c4-030ccd86ccce",
-       "query": "UNGRD SGC terremoto Colombia 08-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+       "id": "01a25e1b-d9a2-74f8-805f-0ef611abb473",
+       "query": "UNGRD SGC terremoto Colombia 09-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
        "results": 10,
        "warning": null
       },
@@ -28682,8 +28922,8 @@
        "label": "Gobernacion Alcaldia afectacion por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a258f5-9432-719d-9379-b073df6345e3",
-       "query": "Gobernación Alcaldía terremoto Colombia 08-12-2026 personas familias viviendas municipios departamentos afectados",
+       "id": "01a25e1b-ed9a-7235-a2c7-7a5fdca3d68c",
+       "query": "Gobernación Alcaldía terremoto Colombia 09-12-2026 personas familias viviendas municipios departamentos afectados",
        "results": 10,
        "warning": null
       },
@@ -28691,8 +28931,8 @@
        "label": "Presidencia reporte oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a258f5-9de7-7175-95e7-35b0945a367f",
-       "query": "Presidencia Colombia UNGRD SGC terremoto 08-12-2026 reporte oficial afectados",
+       "id": "01a25e1c-002f-779f-8391-c57ee69669f8",
+       "query": "Presidencia Colombia UNGRD SGC terremoto 09-12-2026 reporte oficial afectados",
        "results": 10,
        "warning": null
       }
@@ -28711,9 +28951,11 @@
      "type": "html",
      "url": "https://portal.gestiondelriesgo.gov.co/Paginas/Noticias/",
      "note": "Listado SharePoint de noticias; los datos útiles están en /Paginas/Noticias/2026/*.aspx.",
-     "ok": false,
-     "result": "error",
-     "error": "The operation was aborted due to timeout"
+     "http_status": 200,
+     "ok": true,
+     "links_found": 189,
+     "candidates": 0,
+     "result": "no_event_specific_links"
     },
     {
      "role": "vista_sharepoint",
@@ -28865,6 +29107,6 @@
  },
  "archivado_de": {
   "fuente": "worker de extracción de balances (cuenta ajena)",
-  "snapshot": "data/snapshots/2026-12-10/oficiales_feed.json"
+  "snapshot": "data/snapshots/2026-12-11/oficiales_feed.json"
  }
 }

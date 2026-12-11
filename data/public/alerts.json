@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-10",
- "fecha": "2026-12-10",
+ "generado": "2026-12-11",
+ "fecha": "2026-12-11",
  "alertas": [
   {
    "tipo": "titulares_nuevos",
    "nivel": "info",
-   "texto": "76 titular(es) nuevos sobre el terremoto en los feeds de prensa",
-   "n": 76
+   "texto": "142 titular(es) nuevos sobre el terremoto en los feeds de prensa",
+   "n": 142
   },
   {
    "tipo": "hueco_de_captura_documentado",
@@ -43,13 +43,12 @@
   {
    "tipo": "fuente_deja_de_honrar_condicionales",
    "nivel": "media",
-   "texto": "2 URL(s) que antes contestaban 304 volvieron a mandar el cuerpo entero sin haber cambiado (0.1 MB). Ejemplo: https://colombia.un.org/es/320793-informaci%C3%B3n-y-actualizaciones-sobre-el-terremoto-en-colombia",
+   "texto": "1 URL(s) que antes contestaban 304 volvieron a mandar el cuerpo entero sin haber cambiado (0.0 MB). Ejemplo: https://services3.arcgis.com/Rv2iYa4TcJdIHIfq/arcgis/rest/services/SISE202608_Priorizadas_Final/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID%2CCOD_DANE%2CCORREO_INS%2CSEDE_PRINC%2CSECTOR%2CCONFIA_GEO%2CC%C3%B3digo_Establecimiento%2CNombre_Establecimiento%2CNombre_Sede%2CZona_1%2CDirecci%C3%B3n%2CTel%C3%A9fono%2CNiveles%2CNOM_REG%2CCOD_DEP%2CNOM_DEP%2CCOD_MUN%2CNOM_MUN%2CCAT_MUN%2CMUN_PDET%2CMUN_ZOMAC%2CCOD_ETC%2CNOM_ETC%2CTOTAL_MATRICULA%2CMATRICULA_PREL%2CESTADO_FISICO&outSR=4326&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID",
    "urls": [
-    "https://colombia.un.org/es/320793-informaci%C3%B3n-y-actualizaciones-sobre-el-terremoto-en-colombia",
     "https://services3.arcgis.com/Rv2iYa4TcJdIHIfq/arcgis/rest/services/SISE202608_Priorizadas_Final/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID%2CCOD_DANE%2CCORREO_INS%2CSEDE_PRINC%2CSECTOR%2CCONFIA_GEO%2CC%C3%B3digo_Establecimiento%2CNombre_Establecimiento%2CNombre_Sede%2CZona_1%2CDirecci%C3%B3n%2CTel%C3%A9fono%2CNiveles%2CNOM_REG%2CCOD_DEP%2CNOM_DEP%2CCOD_MUN%2CNOM_MUN%2CCAT_MUN%2CMUN_PDET%2CMUN_ZOMAC%2CCOD_ETC%2CNOM_ETC%2CTOTAL_MATRICULA%2CMATRICULA_PREL%2CESTADO_FISICO&outSR=4326&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID"
    ],
-   "n": 2,
-   "bytes": 65759
+   "n": 1,
+   "bytes": 72
   },
   {
    "tipo": "manifiesto_r2_con_objetos_sin_reporte",
@@ -71,12 +70,12 @@
   {
    "tipo": "ops_serie_silenciosa",
    "nivel": "media",
-   "texto": "La OPS lleva 105 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
-   "dias": 105
+   "texto": "La OPS lleva 106 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
+   "dias": 106
   }
  ],
  "balance_consolidado": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "regla": "serie_consolidada_ui_js",
   "cifras": {
    "departamentos_afectados": 16,
@@ -87,7 +86,7 @@
    "viviendas_destruidas": 36478,
    "heridos": 4611,
    "fallecidos": 335,
-   "desaparecidos": 496,
+   "desaparecidos": 188,
    "rescatados": 496
   },
   "origen": {
@@ -132,9 +131,9 @@
     "url": "https://www.vanguardia.com/colombia/2026/10/10/terremoto-en-colombia-estas-son-las-cifras-de-muertos-heridos-y-viviendas-afectadas-tras-dos-meses/"
    },
    "desaparecidos": {
-    "fecha": "2026-12-07",
-    "medio": "El Tiempo",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
+    "fecha": "2026-12-09",
+    "medio": "Gobernación del valle",
+    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
    },
    "rescatados": {
     "fecha": "2026-08-16",
@@ -142,62 +141,55 @@
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742"
    }
   },
-  "ultimo_balance": "2026-12-07",
+  "ultimo_balance": "2026-12-09",
   "ignoradas_del_balance": [
    {
-    "cifra": "departamentos_afectados",
-    "valor": 14,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "El Tiempo",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
-   },
-   {
-    "cifra": "municipios_afectados",
-    "valor": 403,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "El Tiempo",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
-   },
-   {
-    "cifra": "personas_afectadas",
-    "valor": 53000,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "El Tiempo",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
-   },
-   {
     "cifra": "viviendas_averiadas",
-    "valor": 53526,
+    "valor": 5000,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "El Tiempo",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
-   },
-   {
-    "cifra": "viviendas_destruidas",
-    "valor": 11347,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "El Tiempo",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
+    "medio": "Gobernación del valle",
+    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
    },
    {
     "cifra": "heridos",
-    "valor": 3494,
+    "valor": 700,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "El Tiempo",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
+    "medio": "Gobernación del valle",
+    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
+   },
+   {
+    "cifra": "heridos",
+    "valor": 4506,
+    "motivo": "retrocede sobre el máximo informado",
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/RedMasNoticias/posts/atenci%C3%B3n-terremoto-en-colombia-deja-319-muertos-y-4506-heridos-nuevo-balance-de-/1406362858301508/"
    },
    {
     "cifra": "fallecidos",
-    "valor": 265,
+    "valor": 55,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "El Tiempo",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-del-gobierno-nacional-sobre-fallecidos-y-heridos-tras-el-terremoto-de-magnitud-7-4-en-colombia-3577811"
+    "medio": "Gobernación del valle",
+    "url": "https://www.valledelcauca.gov.co/publicaciones/90168/gobierno-nacional-gobernacion-del-valle-y-alcaldia-de-cali-unen-esfuerzos-para-atender-emergencia-tras-terremoto/"
+   },
+   {
+    "cifra": "fallecidos",
+    "valor": 319,
+    "motivo": "retrocede sobre el máximo informado",
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/RedMasNoticias/posts/atenci%C3%B3n-terremoto-en-colombia-deja-319-muertos-y-4506-heridos-nuevo-balance-de-/1406362858301508/"
+   },
+   {
+    "cifra": "desaparecidos",
+    "valor": 260,
+    "motivo": "mismo corte que el vigente (9-dic-2026) con otra cifra",
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/RedMasNoticias/posts/atenci%C3%B3n-terremoto-en-colombia-deja-319-muertos-y-4506-heridos-nuevo-balance-de-/1406362858301508/"
    }
   ],
   "derivado_de": {
    "url": "https://monitor-terremoto-colombia-oficiales-ai.inforesidencias.workers.dev/oficiales.json",
-   "snapshot": "data/snapshots/2026-12-10/oficiales_feed.json",
-   "items": 333,
+   "snapshot": "data/snapshots/2026-12-11/oficiales_feed.json",
+   "items": 336,
    "regla_sha256": "b839e452fab2655d4d87ca25d417b846f15724df0bef931d7f299050b085dc1b"
   }
  }

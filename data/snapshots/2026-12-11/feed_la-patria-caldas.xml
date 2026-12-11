@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="https://www.lapatria.com/">
+  <channel>
+    <title>La Patria</title>
+    <link>https://www.lapatria.com/</link>
+    <description><![CDATA[]]></description>
+    <language>es</language>
+        <pubDate>Thu, 10 Dec 26 09:06:08 -0500</pubDate>
+<item>
+  <title>VENTA LOTES</title>
+  <link>https://www.lapatria.com/clasificados/venta-lotes-2</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA LOTES&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-04-22T08:27:38-05:00" title="Miércoles, Abril 22, 2026 - 08:27" class="datetime"&gt;Mié, 22/04/2026 - 08:27&lt;/time&gt;
+&lt;/span&gt;
+
+  &lt;div class="field field--name-field-lp-price field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Precio&lt;/div&gt;
+              &lt;div class="field__item"&gt;4.500.000.000&lt;/div&gt;
+          &lt;/div&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=81819&amp;amp;2=bookmark&amp;amp;3=rss" token="Tub1nbbQ8uBXraJbv5OadmdavOhMp2LKhGj_OTW6GX0"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-lp-subtitle field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Subtítulo&lt;/div&gt;
+              &lt;div class="field__item"&gt;A 5 KM DE ZONA FRANCA LA VIRGINIA &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;3122612255&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 22 Apr 2026 13:27:38 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">81819 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>VENTA APARTAMENTO</title>
+  <link>https://www.lapatria.com/clasificados/venta-apartamento-41</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA APARTAMENTO&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-10T09:06:08-05:00" title="Jueves, Diciembre 10, 2026 - 09:06" class="datetime"&gt;Jue, 10/12/2026 - 09:06&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99525&amp;amp;2=bookmark&amp;amp;3=rss" token="lVcID_UqvwjsykfSE7CFJgKP1oC2GlKrmINCw72tjmQ"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;301-4126816.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 10 Dec 2026 14:06:08 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99525 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>VENTA APARTAMENTO</title>
+  <link>https://www.lapatria.com/clasificados/venta-apartamento-40</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA APARTAMENTO&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-10T09:05:10-05:00" title="Jueves, Diciembre 10, 2026 - 09:05" class="datetime"&gt;Jue, 10/12/2026 - 09:05&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99524&amp;amp;2=bookmark&amp;amp;3=rss" token="-6KxzKS9dgGIwf9mPovYbSWfUFX9Ks1apnZMhOez3RI"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;301-4126816&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 10 Dec 2026 14:05:10 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99524 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>VENTA CASA</title>
+  <link>https://www.lapatria.com/clasificados/venta-casa-105</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA CASA&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-10T09:01:27-05:00" title="Jueves, Diciembre 10, 2026 - 09:01" class="datetime"&gt;Jue, 10/12/2026 - 09:01&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99523&amp;amp;2=bookmark&amp;amp;3=rss" token="c4VT_i8GO4d7dHinwJStsUD-c-rNmPbKkuHbBVvYqM8"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;317-6417626.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 10 Dec 2026 14:01:27 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99523 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>ARTICULO Y ACCESORIOS VARIOS</title>
+  <link>https://www.lapatria.com/clasificados/articulo-y-accesorios-varios</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;ARTICULO Y ACCESORIOS VARIOS&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-10T08:37:35-05:00" title="Jueves, Diciembre 10, 2026 - 08:37" class="datetime"&gt;Jue, 10/12/2026 - 08:37&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99522&amp;amp;2=bookmark&amp;amp;3=rss" token="V8DjmSpVdWPGSf3Qkjr0HJBli7aJmEaSTLWhaRrGzlM"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3446" hreflang="es"&gt;ARTICULOS Y ACCESORIOS VARIOS&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt; 313-6582043&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 10 Dec 2026 13:37:35 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99522 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>ARRIENDO OFICINA </title>
+  <link>https://www.lapatria.com/clasificados/arriendo-oficina-6</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;ARRIENDO OFICINA &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-10T08:32:30-05:00" title="Jueves, Diciembre 10, 2026 - 08:32" class="datetime"&gt;Jue, 10/12/2026 - 08:32&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99521&amp;amp;2=bookmark&amp;amp;3=rss" token="lQHG6wKuH45_OsdJ0qPByrrXOCKkBDsuT4TBMGE6zbo"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt; 301-3275472&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 10 Dec 2026 13:32:30 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99521 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Exalumnas del Colegio Antonia Santos recuerdan a la maestra que las hizo viajar por la historia</title>
+  <link>https://www.lapatria.com/galerias/exalumnas-del-colegio-antonia-santos-recuerdan-la-maestra-que-las-hizo-viajar-por-la</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Exalumnas del Colegio Antonia Santos recuerdan a la maestra que las hizo viajar por la historia&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-10T00:00:00-05:00" title="Jueves, Diciembre 10, 2026 - 00:00" class="datetime"&gt;Jue, 10/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Hay maestras que enseñan materias y hay maestras que dejan huellas para toda la vida. Usted, Amanda Ruiz-Restrepo, pertenece a esas maestras extraordinarias que tienen el don de convertir una clase en un viaje maravilloso. En aquellos tiempos, cuando todavía no existían internet, Google, ni las herramientas tecnológicas de hoy, ella lograba algo verdaderamente mágico: con sus relatos, sus explicaciones y aquellas fotografías, mapas, paisajes que nos invitaba a no perder de vista, nos transportaba a otras épocas, nos llevaba a recorrer entre otras el Siglo XIV: nacimiento del Renacimiento en Italia; Siglo XV: Florecimiento de ciudades como Florencia, Venecia y Roma, con el ser humano en el centro, recuperando la antigüedad clásica e impulsando nuevas técnicas como la perspectiva cónica, con Filippo Brunelleschi; siglo XVI: expansión y apogeo del arte y el humanismo por Europa. Entre sus grandes representantes están Leonardo da Vinci, con su maravillosa obra la Monalisa, Miguel Ángel, Rafael de Urbino y Sandro Botticelli y muchos más que nunca olvidamos. Fue una oportunidad para conocer grandes personajes, para descubrir las maravillas de la historia y para sentirnos parte de aquellos acontecimientos que marcaron el mundo. Las Cataratas del Niágara y sus lagos, el gran Cañón del Colorado y el recuento de grandes ciudades, con sus características esenciales.&lt;br&gt;¡Qué maravilloso fue escucharla en las clases! Su voz despertaba nuestra imaginación y su conocimiento nos llevaba a mundos que nunca habíamos visto. Hoy, cincuenta años después, comprendemos que usted no solamente nos enseñó historia: nos enseñó a viajar con la imaginación, a cultivar la curiosidad y a descubrir que el conocimiento es una riqueza que nadie nos puede quitar. Gracias, señorita Amanda, por su inteligencia, su pasión por enseñar y por regalarnos recuerdos que siguen vivos en nuestra memoria. La tecnología podrá mostrarnos el mundo en una pantalla, pero usted tenía el talento de hacernos vivir la historia desde el corazón. Con admiración, gratitud y un cariño que permanece intacto después de tantos años. Usted fue nuestra internet de aquellos tiempos: sin pantallas ni conexiones, nos conectaba con la historia, con el conocimiento y con el mundo entero. ¡Gracias por enseñarnos a viajar sin movernos del salón de clase! La llevamos en nuestro corazón por siempre.&lt;br&gt;Promoción de bachilleres 1976, Colegio Antonia Santos (Manizales): Fanny Arboleda, Luz-Stella Álvarez, Teresita Duque, Adela Echeverri, Cristina Arboleda, María-Elena Alzate, Martha-Lucía Echeverri, Nelly-Patricia Gómez, Beatriz-Elena Arias, Consuelo Cuartas, Amparo Echeverri, Luz- Stella Gómez, María-Teresa Gómez, Clemencia Hincapié, Clara-Inés López, Blanca-Rocío Meza, Olga- Patricia Ramírez, Luz-Elena Vergara, Gloria-Berania Ospina, María-Amparo Ramírez, María del Socorro Ríos, Victoria-Eugenia Ruiz, Gloria-Inés Cardona y Martha-Lucía Castaño.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/exalumnas-del-colegio-antonia-santos-recuerdan-la-maestra-que-las-hizo-viajar-por-la" data-a2a-title="Exalumnas del Colegio Antonia Santos recuerdan a la maestra que las hizo viajar por la historia"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fexalumnas-del-colegio-antonia-santos-recuerdan-la-maestra-que-las-hizo-viajar-por-la&amp;amp;title=Exalumnas%20del%20Colegio%20Antonia%20Santos%20recuerdan%20a%20la%20maestra%20que%20las%20hizo%20viajar%20por%20la%20historia"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">99487 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Universidad de Manizales entregó insignia de médica interna a María Alejandra</title>
+  <link>https://www.lapatria.com/galerias/universidad-de-manizales-entrego-insignia-de-medica-interna-maria-alejandra</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Universidad de Manizales entregó insignia de médica interna a María Alejandra&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/59" typeof="schema:Person" property="schema:name" datatype&gt;Alejandro Calderin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-10T00:00:00-05:00" title="Jueves, Diciembre 10, 2026 - 00:00" class="datetime"&gt;Jue, 10/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;María Alejandra Quiroga recibió su insignia de médica interna de la Universidad de Manizales. Su familia la acompañó en este especial día.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/universidad-de-manizales-entrego-insignia-de-medica-interna-maria-alejandra" data-a2a-title="Universidad de Manizales entregó insignia de médica interna a María Alejandra"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Funiversidad-de-manizales-entrego-insignia-de-medica-interna-maria-alejandra&amp;amp;title=Universidad%20de%20Manizales%20entreg%C3%B3%20insignia%20de%20m%C3%A9dica%20interna%20a%20Mar%C3%ADa%20Alejandra"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Alejandro Calderin</dc:creator>
+          <guid isPermaLink="false">99486 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 10 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-10-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 10 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/65" typeof="schema:Person" property="schema:name" datatype&gt;Luis David Patiño&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-09T23:48:20-05:00" title="Miércoles, Diciembre 9, 2026 - 23:48" class="datetime"&gt;Mié, 09/12/2026 - 23:48&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=99516&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="VCNM9C_WLbQWaGSyoI0xRQAEUOBjy4I6OcIfBuwXJlY"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/LP-01A-10-12-26_page-0001%20%281%29.jpg" width="700" height="912" alt="Portada 10 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 10 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 10 Dec 2026 04:48:20 +0000</pubDate>
+          <dc:creator>Luis David Patiño</dc:creator>
+          <guid isPermaLink="false">99516 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 09 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-09-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 09 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4553" typeof="schema:Person" property="schema:name" datatype&gt;Mariana Marín&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-09T06:00:00-05:00" title="Miércoles, Diciembre 9, 2026 - 06:00" class="datetime"&gt;Mié, 09/12/2026 - 06:00&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=99427&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="30LpFH7I-K_IUg9NrqA-jBd5B640LkAsfkX2zqZAxnw"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/Portada-9-LP%20%281%29.jpg" width="787" height="1007" alt="Portada 09 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 09 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+          <dc:creator>Mariana Marín</dc:creator>
+          <guid isPermaLink="false">99427 at https://www.lapatria.com</guid>
+          </item>
+</channel>
+</rss>
