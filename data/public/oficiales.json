@@ -1,8 +1,89 @@
 {
- "generated_at": "2026-12-11T04:02:16.722Z",
- "run_date": "2026-12-10",
- "total": 338,
+ "generated_at": "2026-12-12T04:01:44.396Z",
+ "run_date": "2026-12-11",
+ "total": 339,
  "items": [
+  {
+   "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742",
+   "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742",
+   "title": "Balance oficial de la UNGRD este 16 de agosto tras terremoto de 7,4 en ...",
+   "snapshot_id": "2026-12-11:https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742",
+   "search_date": "2026-12-11",
+   "search_query": "UNGRD SGC terremoto Colombia 11-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+   "publisher": {
+    "name": "El Tiempo",
+    "domain": "eltiempo.com",
+    "channel": "web",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - prensa temporal encontrada",
+   "source_level": "temporal_prensa",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "temporal_prensa",
+   "content_sha256": "c686836de6f4ffc853f6e035c5aa339fc437993481032387166f41232acf7f06",
+   "captured_at": "2026-12-12T04:01:42.395Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a26868-ec19-70df-9ce8-380d548bafb1",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:UNGRD SGC balance oficial por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# Balance oficial de la UNGRD este 16 de agosto tras terremoto de 7,4 en Colombia: 287 fallecidos, 4.147 heridos y 194 desaparecidos\n\n## El consolidado contempla, además, daños en viviendas, centros educativos y servicios esenciales en las zonas impactadas.\n\n![Terremoto en Colombia](https://imagenes2.eltiempo.com/files/image_1200_535/files/fp/uploads/2026/08/15/6a80e96b75af4.r_d.752-129-9375.jpeg)\n\n**El correo electrónico de verificación se enviará a**\n\nclementine@ejemplo.com\n\nRevisa tu bandeja de entrada y si no, en tu carpeta de correo no deseado.\n\n## **Balance oficial de víctimas y población afectada por el terremoto**\n\nEl nuevo consolidado nacional establece:\n\n- **Personas fallecidas:** 287\n- **Personas heridas:** 4.147\n- **Personas desaparecidas:** 194\n- **Personas rescatadas:** 355\n- **Departamentos afectados:** 15\n- **Municipios afectados:** 472\n- **Familias afectadas:** 120.671\n- **Personas afectadas:** 185.996\n\nEl nuevo informe contabilizó 287 personas fallecidas, siete menos que en el reporte de ayer, algo que la entidad justificó con que **\"se están cotejando los reportes iniciales, mayormente verbales, con los registros oficiales de Fiscalía, Medicina Legal y organismos de socorro para evitar duplicados**\", informó EFE.\n\n## **Viviendas destruidas y daños en infraestructura tras el fuerte sismo**\n\nEl informe también registra  **daños en viviendas, edificaciones, infraestructura**  y servicios esenciales:\n\n- **Viviendas averiadas:** 127.608\n- **Viviendas destruidas:** 26.392\n- **Edificios colapsados:** 197\n- **Centros de salud afectados:** 304\n- **Centros educativos afectados:** 3.207\n- **Centros comunitarios afectados:** 4.059\n- **Vías afectadas:** 410\n- **Acueductos afectados:** 95\n- **Puentes vehiculares afectados:** 48\n- **Puentes peatonales afectados:** 13\n- **Aeropuertos afectados:** 5.\n\n**El reporte oficial también da cuenta de 768 animales afectados y 496 rescatados.**\n\nEl terremoto tuvo su epicentro en San José del Palmar, en el departamento del Chocó, y afectó principalmente a esta región y a los departamentos de Valle del Cauca, Risaralda, Caldas y Quindío.\n\n## **Por ellos, ¡hay que levantarse!**\n\nLa edición de este domingo de EL TIEMPO rinde homenaje a las víctimas del terremoto que sacudió al país y deja una mirada a los retos que vienen para Colombia.\n\nEn nuestra portada, los rostros de algunas de las víctimas recuerdan que detrás de cada cifra hay una historia, una familia y una vida que no se olvida.\n\n_GERALDINE BAJONERO VÁSQUEZ_  \n_Periodista Últimas Noticias de EL TIEMPO_",
+   "publicado_en": "2026-08-16T10:37:00-05:00",
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": null,
+   "fecha_corte": "2026-08-16",
+   "departamentos": [
+    "Caldas",
+    "Chocó",
+    "Quindío",
+    "Risaralda",
+    "Valle del Cauca"
+   ],
+   "municipios": [
+    "San José del Palmar"
+   ],
+   "estado": "oficial_con_posibles_cifras",
+   "cifras": {
+    "departamentos_afectados": 15,
+    "municipios_afectados": 472,
+    "personas_afectadas": 185996,
+    "familias_afectadas": 120671,
+    "viviendas_averiadas": 127608,
+    "viviendas_destruidas": 26392,
+    "heridos": 4147,
+    "fallecidos": 287,
+    "desaparecidos": 194,
+    "rescatados": 496
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# Balance oficial de la UNGRD este 16 de agosto tras terremoto de 7,4 en Colombia: 287 fallecidos, 4.147 heridos y 194 desaparecidos\n\n## El consolidado contempla, además, daños en viviendas, centros educativos y servicios esenciales en las zonas impactadas.",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
   {
    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742",
    "publication_url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742",
@@ -21206,9 +21287,9 @@
    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
    "publication_url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
    "title": "Decreto 1261 de 2026 Nivel Nacional",
-   "snapshot_id": "2026-12-10:https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
-   "search_date": "2026-12-10",
-   "search_query": "Gobernación Alcaldía terremoto Colombia 10-12-2026 personas familias viviendas municipios departamentos afectados",
+   "snapshot_id": "2026-12-11:https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
+   "search_date": "2026-12-11",
+   "search_query": "Gobernación Alcaldía terremoto Colombia 11-12-2026 personas familias viviendas municipios departamentos afectados",
    "publisher": {
     "name": "Decreto  1261 de 2026 Nivel Nacional",
     "domain": "alcaldiabogota.gov.co",
@@ -21244,9 +21325,9 @@
    "temporal_source_policy": "institucion_oficial_no_edan",
    "original_source_level": "oficial_institucional",
    "content_sha256": "8d85d595f5415aa3d6681fe987bf0e34d669227ba54531fb3a07a3dcf14c6e31",
-   "captured_at": "2026-12-11T04:02:15.368Z",
+   "captured_at": "2026-12-12T04:01:42.395Z",
    "extraction_method": "firecrawl_search_then_scrape",
-   "firecrawl_job_id": "01a26342-a11c-7215-9bbe-84577258cc64",
+   "firecrawl_job_id": "01a26868-f70c-7419-952d-2b34ac30f808",
    "firecrawl_scrape_status": 200,
    "firecrawl_scrape_error": null,
    "discovered_from": "firecrawl:Gobernacion Alcaldia afectacion por fecha",
@@ -29116,8 +29197,8 @@
        "label": "UNGRD SGC balance oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a26342-91c2-7551-bcb8-933b68087dfc",
-       "query": "UNGRD SGC terremoto Colombia 10-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+       "id": "01a26868-ec19-70df-9ce8-380d548bafb1",
+       "query": "UNGRD SGC terremoto Colombia 11-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
        "results": 10,
        "warning": null
       },
@@ -29125,8 +29206,8 @@
        "label": "Gobernacion Alcaldia afectacion por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a26342-a11c-7215-9bbe-84577258cc64",
-       "query": "Gobernación Alcaldía terremoto Colombia 10-12-2026 personas familias viviendas municipios departamentos afectados",
+       "id": "01a26868-f70c-7419-952d-2b34ac30f808",
+       "query": "Gobernación Alcaldía terremoto Colombia 11-12-2026 personas familias viviendas municipios departamentos afectados",
        "results": 10,
        "warning": null
       },
@@ -29134,8 +29215,8 @@
        "label": "Presidencia reporte oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a26342-ae46-74ab-9afb-1d3aab5fbb1e",
-       "query": "Presidencia Colombia UNGRD SGC terremoto 10-12-2026 reporte oficial afectados",
+       "id": "01a26869-0676-77e7-bf9b-54d906d4bae5",
+       "query": "Presidencia Colombia UNGRD SGC terremoto 11-12-2026 reporte oficial afectados",
        "results": 10,
        "warning": null
       }
@@ -29154,9 +29235,11 @@
      "type": "html",
      "url": "https://portal.gestiondelriesgo.gov.co/Paginas/Noticias/",
      "note": "Listado SharePoint de noticias; los datos útiles están en /Paginas/Noticias/2026/*.aspx.",
-     "ok": false,
-     "result": "error",
-     "error": "The operation was aborted due to timeout"
+     "http_status": 200,
+     "ok": true,
+     "links_found": 189,
+     "candidates": 0,
+     "result": "no_event_specific_links"
     },
     {
      "role": "vista_sharepoint",
@@ -29308,6 +29391,6 @@
  },
  "archivado_de": {
   "fuente": "worker de extracción de balances (cuenta ajena)",
-  "snapshot": "data/snapshots/2026-12-12/oficiales_feed.json"
+  "snapshot": "data/snapshots/2026-12-13/oficiales_feed.json"
  }
 }

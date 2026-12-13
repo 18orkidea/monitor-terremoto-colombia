@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-12",
- "fecha": "2026-12-12",
+ "generado": "2026-12-13",
+ "fecha": "2026-12-13",
  "evento": {
   "codigo": "EMSR916",
   "usgs_id": "us6000tjl2",
@@ -63,8 +63,8 @@
    ],
    "cruce": {
     "estado": "no_comparable",
-    "n_prensa": 2070,
-    "n_oficial": 112,
+    "n_prensa": 2075,
+    "n_oficial": 113,
     "n_ciudadano": 501,
     "etiqueta": "No comparable 1:1"
    },
@@ -149,8 +149,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2134,
-    "n_oficial": 112,
+    "n_prensa": 2137,
+    "n_oficial": 113,
     "n_ciudadano": 1,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -253,8 +253,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 973,
-    "n_oficial": 109,
+    "n_prensa": 976,
+    "n_oficial": 110,
     "n_ciudadano": 417,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -339,8 +339,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2134,
-    "n_oficial": 112,
+    "n_prensa": 2137,
+    "n_oficial": 113,
     "n_ciudadano": 3,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -428,7 +428,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 166,
-    "n_oficial": 112,
+    "n_oficial": 113,
     "n_ciudadano": 51,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -513,7 +513,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 154,
-    "n_oficial": 112,
+    "n_oficial": 113,
     "n_ciudadano": 0,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -613,7 +613,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 451,
-    "n_oficial": 111,
+    "n_oficial": 112,
     "n_ciudadano": 5,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -643,7 +643,7 @@
    "gdelt": 1.8642,
    "fuentes": 409,
    "chatmap": 45,
-   "feeds": 1339
+   "feeds": 1342
   },
   {
    "fecha": "2026-08-11",
@@ -651,7 +651,7 @@
    "gdelt": 2.6773,
    "fuentes": 467,
    "chatmap": 93,
-   "feeds": 1050
+   "feeds": 1051
   },
   {
    "fecha": "2026-08-12",
@@ -659,7 +659,7 @@
    "gdelt": 1.5606,
    "fuentes": 344,
    "chatmap": 84,
-   "feeds": 732
+   "feeds": 733
   },
   {
    "fecha": "2026-08-13",
@@ -667,7 +667,7 @@
    "gdelt": 1.08,
    "fuentes": 200,
    "chatmap": 123,
-   "feeds": 716
+   "feeds": 717
   },
   {
    "fecha": "2026-08-14",
@@ -675,7 +675,7 @@
    "gdelt": 0.848,
    "fuentes": 71,
    "chatmap": 77,
-   "feeds": 657
+   "feeds": 658
   },
   {
    "fecha": "2026-08-15",
@@ -683,7 +683,7 @@
    "gdelt": 0.9958,
    "fuentes": null,
    "chatmap": 14,
-   "feeds": 592
+   "feeds": 594
   },
   {
    "fecha": "2026-08-16",
@@ -699,7 +699,7 @@
    "gdelt": 0.4561,
    "fuentes": null,
    "chatmap": 3,
-   "feeds": 366
+   "feeds": 369
   },
   {
    "fecha": "2026-08-18",
@@ -707,7 +707,7 @@
    "gdelt": 0.7893,
    "fuentes": null,
    "chatmap": 22,
-   "feeds": 447
+   "feeds": 448
   },
   {
    "fecha": "2026-08-19",
@@ -747,7 +747,7 @@
    "gdelt": 0.2353,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 180
+   "feeds": 181
   },
   {
    "fecha": "2026-08-24",
@@ -755,7 +755,7 @@
    "gdelt": 0.2422,
    "fuentes": null,
    "chatmap": 97,
-   "feeds": 402
+   "feeds": 404
   },
   {
    "fecha": "2026-08-25",
@@ -771,7 +771,7 @@
    "gdelt": 0.198,
    "fuentes": null,
    "chatmap": 21,
-   "feeds": 324
+   "feeds": 325
   },
   {
    "fecha": "2026-08-27",
@@ -787,7 +787,7 @@
    "gdelt": 0.1485,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 261
+   "feeds": 262
   },
   {
    "fecha": "2026-08-29",
@@ -819,7 +819,7 @@
    "gdelt": 0.0773,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 217
+   "feeds": 218
   },
   {
    "fecha": "2026-09-02",
@@ -851,7 +851,7 @@
    "gdelt": 0.0662,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 124
+   "feeds": 125
   },
   {
    "fecha": "2026-09-06",
@@ -891,7 +891,7 @@
    "gdelt": 0.1096,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 387
+   "feeds": 388
   },
   {
    "fecha": "2026-09-11",
@@ -947,7 +947,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 76,
-   "feeds": 157
+   "feeds": 158
   },
   {
    "fecha": "2026-09-18",
@@ -1179,7 +1179,7 @@
    "gdelt": 0.0419,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 78
+   "feeds": 79
   },
   {
    "fecha": "2026-10-17",
@@ -1355,7 +1355,7 @@
    "gdelt": 0.048,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 50
+   "feeds": 51
   },
   {
    "fecha": "2026-11-08",
@@ -1387,7 +1387,7 @@
    "gdelt": 0.0563,
    "fuentes": null,
    "chatmap": 14,
-   "feeds": 110
+   "feeds": 111
   },
   {
    "fecha": "2026-11-12",
@@ -1483,7 +1483,7 @@
    "gdelt": 0.0375,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 80
+   "feeds": 81
   },
   {
    "fecha": "2026-11-24",
@@ -1523,7 +1523,7 @@
    "gdelt": 0.066,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 69
+   "feeds": 70
   },
   {
    "fecha": "2026-11-29",
@@ -1611,15 +1611,15 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 46
+   "feeds": 48
   },
   {
    "fecha": "2026-12-10",
    "emm": null,
-   "gdelt": null,
+   "gdelt": 0.0201,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 71
+   "feeds": 72
   },
   {
    "fecha": "2026-12-11",
@@ -1627,15 +1627,23 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 33
+   "feeds": 37
   },
   {
    "fecha": "2026-12-12",
    "emm": null,
    "gdelt": null,
    "fuentes": null,
+   "chatmap": 0,
+   "feeds": 31
+  },
+  {
+   "fecha": "2026-12-13",
+   "emm": null,
+   "gdelt": null,
+   "fuentes": null,
    "chatmap": null,
-   "feeds": 5
+   "feeds": 3
   }
  ],
  "entregas": [
@@ -7936,7 +7944,7 @@
    }
   },
   "criterio": "Cada edificio se cuenta una vez. Dos puntos de servicios distintos a menos de 20 m son el mismo edificio; dos puntos del mismo servicio, nunca. No se suman las cifras de dos satélites sobre el mismo municipio ni se elige la mayor.",
-  "generado": "2026-12-12"
+  "generado": "2026-12-13"
  },
  "citizen": {
   "chatmap_total": 1055,
@@ -9738,6 +9746,13 @@
    "category": "Flood",
    "countries": "Ecuador",
    "event_time": "2026-12-04T22:00:00"
+  },
+  {
+   "code": "EMSR940",
+   "name": "Flood in Maldives",
+   "category": "Flood",
+   "countries": "Maldives",
+   "event_time": "2026-12-10T00:00:00"
   }
  ],
  "institucional": [
