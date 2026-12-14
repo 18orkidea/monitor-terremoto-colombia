@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="https://www.lapatria.com/">
+  <channel>
+    <title>La Patria</title>
+    <link>https://www.lapatria.com/</link>
+    <description><![CDATA[]]></description>
+    <language>es</language>
+        <pubDate>Sun, 13 Dec 26 06:00:00 -0500</pubDate>
+<item>
+  <title>VENTA LOTES</title>
+  <link>https://www.lapatria.com/clasificados/venta-lotes-2</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA LOTES&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-04-22T08:27:38-05:00" title="Miércoles, Abril 22, 2026 - 08:27" class="datetime"&gt;Mié, 22/04/2026 - 08:27&lt;/time&gt;
+&lt;/span&gt;
+
+  &lt;div class="field field--name-field-lp-price field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Precio&lt;/div&gt;
+              &lt;div class="field__item"&gt;4.500.000.000&lt;/div&gt;
+          &lt;/div&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=81819&amp;amp;2=bookmark&amp;amp;3=rss" token="Tub1nbbQ8uBXraJbv5OadmdavOhMp2LKhGj_OTW6GX0"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-lp-subtitle field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Subtítulo&lt;/div&gt;
+              &lt;div class="field__item"&gt;A 5 KM DE ZONA FRANCA LA VIRGINIA &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;3122612255&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 22 Apr 2026 13:27:38 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">81819 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 13 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-13-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 13 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4553" typeof="schema:Person" property="schema:name" datatype&gt;Mariana Marín&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-13T06:00:00-05:00" title="Domingo, Diciembre 13, 2026 - 06:00" class="datetime"&gt;Dom, 13/12/2026 - 06:00&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=99755&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="c6LMbEYm2AxpAd5bOLBjhebUvhRFvRyi_e9mwavLbmQ"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/Portada%2013%20de%20diciembre%20del%202026.jpg" width="600" height="782" alt="Portada 13 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 13 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+          <dc:creator>Mariana Marín</dc:creator>
+          <guid isPermaLink="false">99755 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Se graduaron en 1976 y hoy celebran medio siglo de historias y vocación docente en Manizales</title>
+  <link>https://www.lapatria.com/galerias/se-graduaron-en-1976-y-hoy-celebran-medio-siglo-de-historias-y-vocacion-docente-en</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Se graduaron en 1976 y hoy celebran medio siglo de historias y vocación docente en Manizales&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-13T00:00:00-05:00" title="Domingo, Diciembre 13, 2026 - 00:00" class="datetime"&gt;Dom, 13/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;La promoción de normalistas 1976 de la Escuela Normal femenina de Manizales celebró el pasado 5 de diciembre los 50 años de egresadas como maestras. El evento se llevó a cabo con una solemne Eucaristía seguida de &amp;nbsp;un emotivo encuentro en un elegante &amp;nbsp;restaurante de la ciudad.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/se-graduaron-en-1976-y-hoy-celebran-medio-siglo-de-historias-y-vocacion-docente-en" data-a2a-title="Se graduaron en 1976 y hoy celebran medio siglo de historias y vocación docente en Manizales"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fse-graduaron-en-1976-y-hoy-celebran-medio-siglo-de-historias-y-vocacion-docente-en&amp;amp;title=Se%20graduaron%20en%201976%20y%20hoy%20celebran%20medio%20siglo%20de%20historias%20y%20vocaci%C3%B3n%20docente%20en%20Manizales"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">99678 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Ingenieros y arquitectos celebran 70 años de aportes al desarrollo de Manizales y Caldas</title>
+  <link>https://www.lapatria.com/galerias/ingenieros-y-arquitectos-celebran-70-anos-de-aportes-al-desarrollo-de-manizales-y-caldas</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ingenieros y arquitectos celebran 70 años de aportes al desarrollo de Manizales y Caldas&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-13T00:00:00-05:00" title="Domingo, Diciembre 13, 2026 - 00:00" class="datetime"&gt;Dom, 13/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Fotos | Argemiro Idárraga | LA PATRIA&lt;br&gt;La Sociedad Caldense de Ingenieros y Arquitectos celebró siete décadas de historia, conocimiento y compromiso con el desarrollo de Manizales y Caldas.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/ingenieros-y-arquitectos-celebran-70-anos-de-aportes-al-desarrollo-de-manizales-y-caldas" data-a2a-title="Ingenieros y arquitectos celebran 70 años de aportes al desarrollo de Manizales y Caldas"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fingenieros-y-arquitectos-celebran-70-anos-de-aportes-al-desarrollo-de-manizales-y-caldas&amp;amp;title=Ingenieros%20y%20arquitectos%20celebran%2070%20a%C3%B1os%20de%20aportes%20al%20desarrollo%20de%20Manizales%20y%20Caldas"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">99676 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Papel Salmón 12/12/2026</title>
+  <link>https://www.lapatria.com/publicacion/papel-salmon-12122026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Papel Salmón 12/12/2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4553" typeof="schema:Person" property="schema:name" datatype&gt;Mariana Marín&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-12T18:02:11-05:00" title="Sábado, Diciembre 12, 2026 - 18:02" class="datetime"&gt;Sáb, 12/12/2026 - 18:02&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=99754&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="eDel9-BWpzmcjsIc5bzmQxcuR16vpz7ndy0C0cTNKuc"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/Papel%20Salm%C3%B3n%2012_12_2026%20%281%29.jpg" width="1200" height="1564" alt="Papel Salmón 12/12/2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Papel Salmón 12/12/2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sat, 12 Dec 2026 23:02:11 +0000</pubDate>
+          <dc:creator>Mariana Marín</dc:creator>
+          <guid isPermaLink="false">99754 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 12 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-12-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 12 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4553" typeof="schema:Person" property="schema:name" datatype&gt;Mariana Marín&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-12T06:00:00-05:00" title="Sábado, Diciembre 12, 2026 - 06:00" class="datetime"&gt;Sáb, 12/12/2026 - 06:00&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=99730&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="RXSueJWCbsQvU5PflaHc9aAsolhceznh1FlFh1q7Hbs"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/Portada-LP.jpg" width="600" height="782" alt="Portada 12 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 12 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+          <dc:creator>Mariana Marín</dc:creator>
+          <guid isPermaLink="false">99730 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Jorge Andrés Zuluaga, Juan Camilo Marín García, Carlos Mario Patiño y Diego Armando Ospina Buitrago recibieron un reconocimiento por parte de la Asamblea Departamental</title>
+  <link>https://www.lapatria.com/galerias/jorge-andres-zuluaga-juan-camilo-marin-garcia-carlos-mario-patino-y-diego-armando-ospina</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Jorge Andrés Zuluaga, Juan Camilo Marín García, Carlos Mario Patiño y Diego Armando Ospina Buitrago recibieron un reconocimiento por parte de la Asamblea Departamental&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-12T00:00:00-05:00" title="Sábado, Diciembre 12, 2026 - 00:00" class="datetime"&gt;Sáb, 12/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Fotos | Argemiro Idárraga | LA PATRIA&lt;br&gt;Jorge Andrés Zuluaga, Juan Camilo Marín García, Carlos Mario Patiño y Diego Armando Ospina Buitrago recibieron un reconocimiento por parte de la Asamblea Departamental por su contribución al desarrrollo y fortalecimieto del departamento, desde sus diferentes ámbitos.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/jorge-andres-zuluaga-juan-camilo-marin-garcia-carlos-mario-patino-y-diego-armando-ospina" data-a2a-title="Jorge Andrés Zuluaga, Juan Camilo Marín García, Carlos Mario Patiño y Diego Armando Ospina Buitrago recibieron un reconocimiento por parte de la Asamblea Departamental"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fjorge-andres-zuluaga-juan-camilo-marin-garcia-carlos-mario-patino-y-diego-armando-ospina&amp;amp;title=Jorge%20Andr%C3%A9s%20Zuluaga%2C%20Juan%20Camilo%20Mar%C3%ADn%20Garc%C3%ADa%2C%20Carlos%20Mario%20Pati%C3%B1o%20y%20Diego%20Armando%20Ospina%20Buitrago%20recibieron%20un%20reconocimiento%20por%20parte%20de%20la%20Asamblea%20Departamental"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">99674 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>VENTA LOTES</title>
+  <link>https://www.lapatria.com/clasificados/venta-lotes-13</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA LOTES&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-11T15:19:31-05:00" title="Viernes, Diciembre 11, 2026 - 15:19" class="datetime"&gt;Vie, 11/12/2026 - 15:19&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99656&amp;amp;2=bookmark&amp;amp;3=rss" token="j9uvAGigWpgXGrEDzqi_1RJTXnk_8I0hzd2jNXXgFxU"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;314-8491245&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 11 Dec 2026 20:19:31 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99656 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>ARRIENDO FINCA</title>
+  <link>https://www.lapatria.com/clasificados/arriendo-finca-0</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;ARRIENDO FINCA&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-11T15:17:40-05:00" title="Viernes, Diciembre 11, 2026 - 15:17" class="datetime"&gt;Vie, 11/12/2026 - 15:17&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99654&amp;amp;2=bookmark&amp;amp;3=rss" token="cFPkfb4jdcv1vUhNcWJbfdTebdDdKQWRnAb0YFM-YkQ"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;311-7204115&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 11 Dec 2026 20:17:40 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99654 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>EMPLEO </title>
+  <link>https://www.lapatria.com/clasificados/empleo-137</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EMPLEO &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-11T15:15:36-05:00" title="Viernes, Diciembre 11, 2026 - 15:15" class="datetime"&gt;Vie, 11/12/2026 - 15:15&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=99652&amp;amp;2=bookmark&amp;amp;3=rss" token="yE9QI2Io6SMuZx0NKaiyN3lGAuwZAWm4Uo7kbQOWncY"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3366" hreflang="es"&gt;Empleos&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt; 310-4553732, 321-8163664&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 11 Dec 2026 20:15:36 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">99652 at https://www.lapatria.com</guid>
+          </item>
+</channel>
+</rss>

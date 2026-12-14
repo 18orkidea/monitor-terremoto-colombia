@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T04:01:44.396Z",
- "run_date": "2026-12-11",
- "total": 339,
+ "generated_at": "2026-12-13T04:03:04.671Z",
+ "run_date": "2026-12-12",
+ "total": 341,
  "items": [
   {
    "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742",
@@ -11397,6 +11397,85 @@
    "extraccion_version": 2
   },
   {
+   "url": "https://www.lafm.com.co/sociedad/terremoto-colombia-dos-menses-ultimo-balance-ungrd-octubre-10-413627",
+   "publication_url": "https://www.lafm.com.co/sociedad/terremoto-colombia-dos-menses-ultimo-balance-ungrd-octubre-10-413627",
+   "title": "Terremoto en Colombia: 103 desaparecidos, dos meses después",
+   "snapshot_id": "2026-12-12:https://www.lafm.com.co/sociedad/terremoto-colombia-dos-menses-ultimo-balance-ungrd-octubre-10-413627",
+   "search_date": "2026-12-12",
+   "search_query": "UNGRD SGC terremoto Colombia 12-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+   "publisher": {
+    "name": "La FM",
+    "domain": "lafm.com.co",
+    "channel": "web",
+    "url": "https://www.lafm.com.co/sociedad/terremoto-colombia-dos-menses-ultimo-balance-ungrd-octubre-10-413627"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    }
+   ],
+   "is_liveblog": true,
+   "historical_reliability": "baja",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - búsqueda diaria por fecha",
+   "source_level": "busqueda_web_temporal",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "busqueda_web_temporal",
+   "content_sha256": "68cfe905e0ea362088732d4caa9ade374b18844a560c890fcbe96da9df5dc899",
+   "captured_at": "2026-12-13T04:03:02.295Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a26d8f-4905-77fd-a573-cc4e0f3e0d0d",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:UNGRD SGC balance oficial por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# Víctimas del terremoto en Colombia: balance de la UNGRD confirma 335 fallecidos y 244 mil viviendas dañadas\n\nDos meses después, el registro nacional contabiliza 36.478 casas destruidas, 207.889 con daños y 3.003 animales rescatados en 500 municipios de 16 departamentos en Colombia.\n\n![Comerciantes de Quimbaya buscan reactivar sus negocios y recuperar el turismo tras las pérdidas que dejó el terremoto.](https://files.lafm.com.co/media/news-images/2026/09/10/174227/la-basilica-de-quimbaya-sigue-a-la-espera-de-estudios-que-definan-su-futuro-tras-los-danos-causados-por-el-terremoto-1200x675.jpg?w=1200)**Crédito: La FM Armenia**\n\nLa **Unidad Nacional para la Gestión del Riesgo de Desastres** ( **UNGRD**) entregó una nueva actualización sobre las consecuencias del terremoto de magnitud 7,4 registrado en San José del Palmar (Chocó).\n\nEl reporte, con corte a las 6:30 de la mañana del 10 de octubre de 2026, contabiliza **335 personas fallecidas, 4.516 heridas y 103 desaparecidas**. Además, el **balance nacional** registra cerca de 490.000 personas afectadas por la emergencia.\n\nLas cifras están incluidas en el **Registro Único de Damnificados** (RUD), que reúne información de las familias afectadas, la cantidad de personas damnificadas y las condiciones de sus viviendas.\n\n### Balance de víctimas y personas desaparecidas\n\nEn el apartado relacionado con la población, el documento mantiene el registro de **335 personas fallecidas y 4.516 heridas** como consecuencia del terremoto. A estas cifras se suman **103 personas que continúan reportadas como desaparecidas**, según el consolidado con corte a la mañana del 10 de octubre.\n\nEl informe también incluye cifras relacionadas con las labores de búsqueda y rescate. En la tabla de afectación nacional aparecen **364 personas rescatadas**. Sin embargo, una nota del mismo reporte presenta un dato diferente para las operaciones de búsqueda y rescate: 356 personas rescatadas y 259 cuerpos recuperados.\n\nLa diferencia entre los registros está consignada en el **propio documento de la UNGRD**. Por esta razón, la actualización contiene dos cifras para las personas rescatadas: una en el **balance general de afectación** y otra en el **apartado que describe las operaciones de búsqueda y rescate**. El reporte no precisa en esa nota las razones de la diferencia.\n\n## Casi 490 mil personas registradas como damnificadas\n\nEl **Registro Único de Damnificados** reporta **305.791 familias y 489.862 personas inscritas** en el sistema. Estos datos forman parte del balance nacional de la emergencia y permiten dimensionar la cantidad de hogares incluidos en el registro de afectados.\n\nLa información del RUD se construye a partir de los datos que registran y cargan los municipios, con el acompañamiento de las entidades que integran el **Sistema Nacional de Gestión del Riesgo de Desastres**. El sistema recoge información sobre las personas y familias damnificadas, así como sobre las condiciones de sus viviendas.\n\nSegún la explicación incluida en el reporte, **estos registros sirven para orientar la atención de los hogares afectados**. Las cifras corresponden a la información consolidada hasta el momento de la actualización, por lo que el documento advierte que son preliminares y que continúan en proceso de consolidación.\n\nEl balance nacional identifica afectaciones en **16 departamentos y 500 municipios**. La distribución territorial incluida en el informe reúne los registros de familias y **personas damnificadas incorporados al sistema**, aunque la actualización suministrada no detalla en este apartado las cifras individuales para cada departamento o municipio.\n\n## Daños en viviendas y afectaciones a los animales\n\nLos daños en infraestructura residencial constituyen otro de los componentes del reporte. De acuerdo con las cifras consolidadas, **36.478 viviendas fueron destruidas y 207.889 presentan averías**. Estos registros permiten diferenciar los inmuebles que quedaron destruidos de aquellos que reportan daños, según",
+   "publicado_en": "2026-10-10T17:30:00.0000000+00:00",
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": "2026-10-10",
+   "fecha_corte": "2026-10-10",
+   "departamentos": [
+    "Chocó",
+    "Quindío"
+   ],
+   "municipios": [
+    "Armenia",
+    "San José del Palmar"
+   ],
+   "estado": "oficial_posible_edan_rud",
+   "cifras": {
+    "departamentos_afectados": 16,
+    "municipios_afectados": null,
+    "personas_afectadas": 490000,
+    "familias_afectadas": 305791,
+    "viviendas_averiadas": 207889,
+    "viviendas_destruidas": 36478,
+    "heridos": 4516,
+    "fallecidos": 335,
+    "desaparecidos": 103,
+    "rescatados": 364
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# Víctimas del terremoto en Colombia: balance de la UNGRD confirma 335 fallecidos y 244 mil viviendas dañadas\n\nDos meses después, el registro nacional contabiliza 36.478 casas destruidas, 207.889 con daños y 3.003 animales rescatados en 500 municipios de 16 departamentos en Colom",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
+  },
+  {
    "url": "https://www.vanguardia.com/colombia/2026/10/10/terremoto-en-colombia-estas-son-las-cifras-de-muertos-heridos-y-viviendas-afectadas-tras-dos-meses/",
    "publication_url": "https://www.vanguardia.com/colombia/2026/10/10/terremoto-en-colombia-estas-son-las-cifras-de-muertos-heridos-y-viviendas-afectadas-tras-dos-meses/",
    "title": "Terremoto en Colombia: estas son las cifras de muertos, heridos y ...",
@@ -21287,9 +21366,9 @@
    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
    "publication_url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
    "title": "Decreto 1261 de 2026 Nivel Nacional",
-   "snapshot_id": "2026-12-11:https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
-   "search_date": "2026-12-11",
-   "search_query": "Gobernación Alcaldía terremoto Colombia 11-12-2026 personas familias viviendas municipios departamentos afectados",
+   "snapshot_id": "2026-12-12:https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193990&dt=S",
+   "search_date": "2026-12-12",
+   "search_query": "Gobernación Alcaldía terremoto Colombia 12-12-2026 personas familias viviendas municipios departamentos afectados",
    "publisher": {
     "name": "Decreto  1261 de 2026 Nivel Nacional",
     "domain": "alcaldiabogota.gov.co",
@@ -21325,9 +21404,9 @@
    "temporal_source_policy": "institucion_oficial_no_edan",
    "original_source_level": "oficial_institucional",
    "content_sha256": "8d85d595f5415aa3d6681fe987bf0e34d669227ba54531fb3a07a3dcf14c6e31",
-   "captured_at": "2026-12-12T04:01:42.395Z",
+   "captured_at": "2026-12-13T04:03:02.295Z",
    "extraction_method": "firecrawl_search_then_scrape",
-   "firecrawl_job_id": "01a26868-f70c-7419-952d-2b34ac30f808",
+   "firecrawl_job_id": "01a26d8f-5ba5-74f0-ba6e-0d19666a580f",
    "firecrawl_scrape_status": 200,
    "firecrawl_scrape_error": null,
    "discovered_from": "firecrawl:Gobernacion Alcaldia afectacion por fecha",
@@ -29018,6 +29097,108 @@
    "atribucion_lugares": "limite_palabra_sin_enlaces",
    "cifras_desde": "texto_sin_enlaces_v2",
    "extraccion_version": 2
+  },
+  {
+   "url": "https://colombia.iom.int/es/resources/sitrep8terremoto-colombia",
+   "publication_url": "https://colombia.iom.int/es/resources/sitrep8terremoto-colombia",
+   "title": "RESPUESTA AL TERREMOTO EN COLOMBIA",
+   "snapshot_id": "2026-12-12:https://colombia.iom.int/es/resources/sitrep8terremoto-colombia",
+   "search_date": "2026-12-12",
+   "search_query": "Gobernación Alcaldía terremoto Colombia 12-12-2026 personas familias viviendas municipios departamentos afectados",
+   "publisher": {
+    "name": "colombia.iom.int",
+    "domain": "colombia.iom.int",
+    "channel": "web",
+    "url": "https://colombia.iom.int/es/resources/sitrep8terremoto-colombia"
+   },
+   "reported_data_source": [
+    {
+     "id": "UNGRD",
+     "name": "Unidad Nacional para la Gestión del Riesgo de Desastres",
+     "type": "oficial_nacional",
+     "url": "https://portal.gestiondelriesgo.gov.co/"
+    },
+    {
+     "id": "gobernacion",
+     "name": "Gobernación citada en el texto",
+     "type": "oficial_departamental_por_verificar",
+     "url": null
+    },
+    {
+     "id": "alcaldia",
+     "name": "Alcaldía citada en el texto",
+     "type": "oficial_municipal_por_verificar",
+     "url": null
+    }
+   ],
+   "is_liveblog": false,
+   "historical_reliability": "media",
+   "source_id": "firecrawl-busqueda-diaria",
+   "source_name": "Firecrawl - búsqueda diaria por fecha",
+   "source_level": "busqueda_web_temporal",
+   "official": false,
+   "temporal_source_policy": "fuente_temporal_no_oficial_requiere_verificacion",
+   "original_source_level": "busqueda_web_temporal",
+   "content_sha256": "c1d7cd7634619f8058cda5ccb4ce3a1bf408c536cd9cdc5a9767e57cea5541bc",
+   "captured_at": "2026-12-13T04:03:02.295Z",
+   "extraction_method": "firecrawl_search_then_scrape",
+   "firecrawl_job_id": "01a26d8f-5ba5-74f0-ba6e-0d19666a580f",
+   "firecrawl_scrape_status": 200,
+   "firecrawl_scrape_error": null,
+   "discovered_from": "firecrawl:Gobernacion Alcaldia afectacion por fecha",
+   "discovery_role": "busqueda_diaria_fecha",
+   "text_excerpt": "# RESPUESTA AL TERREMOTO EN COLOMBIA\n\n# REPORTE DE SITUACIÓN # 8 | 3 SEPTIEMBRE 2026\n\nMUNICIPALITY OF CABO DE JANEIRO  \nAlojamiento colectivo temporal el Vergel en Pereira. © OIM Colombia 2026.\n\n## CONTEXTO GENERAL\n\n_El 10 de agosto de 2026 se presentó en Colombia un terremoto de magnitud 7,4, con epicentro en San José del Palmar, Chocó. Ante la gravedad de la emergencia, el Gobierno Nacional declaró la situación de desastre nacional y la Emergencia Económica, Social y Ecológica. Desde entonces, Chocó, Valle del Cauca, Risaralda y Caldas se mantienen como departamentos prioritarios por su nivel de afectación._\n\n_En el país, la respuesta a emergencias es liderada por el Gobierno Nacional, en el marco del Sistema Nacional de Gestión del Riesgo de Desastres (SNGRD) y está bajo la coordinación de la Unidad Nacional para la Gestión de Riesgo de Desastres (UNGRD). Territorialmente, gobernaciones, alcaldías y el personal local de la UNGRD orientan la identificación de necesidades y las prioridades de respuesta._\n\n_La comunidad humanitaria internacional complementa la respuesta liderada por el Gobierno Nacional, articulando sus capacidades a las prioridades identificadas por las autoridades. Esta coordinación se realiza a nivel nacional a través del Equipo Humanitario País (EHP) y, en los departamentos, mediante los Equipos Locales de Coordinación (ELC) en articulación con las autoridades territoriales._\n\n## AFECTACIONES\n\n• 33 personas fallecidas  \n• 122 personas desaparecidas  \n• 4.519 personas heridas  \n• 364 personas rescatadas  \n• 201.010 viviendas averiadas  \n• 36.336 viviendas destruidas  \n• 4.292 instituciones educativas afectadas  \n• 466.606 personas afectadas  \n• 400 establecimientos de salud afectados  \n• 16 departamentos afectados  \n• 5.600 centros comunitarios afectados  \n• 49 municipios afectados\n\n## NECESIDADES PRIORITARIAS GENERALES\n\nDe acuerdo con información de OCHA, la Defensoría del Pueblo, las gobernaciones, los Equipos Locales de Coordinación y los equipos de la OIM en terreno, las necesidades prioritarias se concentran en la recuperación de viviendas afectadas, la evaluación y verificación de la seguridad estructural de edificaciones, y el fortalecimiento de la seguridad alimentaria de los hogares impactados. De manera complementaria, se requieren acciones para la rehabilitación de la infraestructura educativa y vial, fundamentales para garantizar la continuidad de servicios esenciales. Por otra parte, se presentan alertas por condiciones climáticas adversas en diferentes municipios afectados por el terremoto. Estas alertas incluyen eventos como inundaciones y movimientos en masa que pueden incrementar la vulnerabilidad.\n\n## NECESIDADES PRIORITARIAS POR DEPARTAMENTO\n\n**CHOCÓ**  \nDe acuerdo con datos del ELC, las acciones de respuesta humanitaria reportadas por las organizaciones se han concentrado en 17 de los 30 municipios afectados, especialmente en los sectores de WASH, Seguridad Alimentaria y Nutrición (SAN) y Salud. Las necesidades humanitarias en el departamento persisten, especialmente en los sectores de alojamiento, salud y WASH.  \n\nPor otra parte, el Instituto de Hidrología, Meteorología y Ambientales - IDEAM mantiene alertas por probabilidad de crecientes súbitas e inundaciones en varios municipios de Chocó, incluyendo Quibdó, Medio Baudó, Sipí, San José del Palmar, Istmina y otros municipios de las cuencas de los ríos Atrato, Baudó y San Juan, condiciones que pueden agravar las afectaciones.\n\n#### Puede consultar los SitRep anteriores en el siguiente enlace.\n\n• QUIBDÓ: Se requiere especial atención a la recuperación de la red hospitalaria, varios puestos de salud permanecen cerrados o con atención parcial por grietas y caída de material. Además, los alojamientos temporales presentan necesidades de agua, saneamiento, alimentación y atención en salud; se mantienen casos de malaria, enfermedad diarreica e infección respiratoria.\n\n• SAN JOSÉ DEL PALMAR: Municipio del epicentro. La IPS Unidad Médico Espírit",
+   "publicado_en": null,
+   "evidencia_evento_especifico": true,
+   "relacionado_evento": true,
+   "fecha": "2026-08-10",
+   "fecha_corte": null,
+   "departamentos": [
+    "Caldas",
+    "Chocó",
+    "Quindío",
+    "Risaralda",
+    "Valle del Cauca"
+   ],
+   "municipios": [
+    "Buenaventura",
+    "Dagua",
+    "Dosquebradas",
+    "Istmina",
+    "La Tebaida",
+    "Manizales",
+    "Montenegro",
+    "Pereira",
+    "Quibdó",
+    "San José del Palmar"
+   ],
+   "estado": "oficial_posible_edan_rud",
+   "cifras": {
+    "departamentos_afectados": 16,
+    "municipios_afectados": 49,
+    "personas_afectadas": 466606,
+    "familias_afectadas": 22600,
+    "viviendas_averiadas": 201010,
+    "viviendas_destruidas": 36336,
+    "heridos": 4519,
+    "fallecidos": 33,
+    "desaparecidos": 122,
+    "rescatados": 364
+   },
+   "extraccion_intentos": [
+    {
+     "intento": 1,
+     "sobre": "texto_sin_enlaces",
+     "incoherencias": []
+    }
+   ],
+   "extraccion_descartada": null,
+   "requiere_revision_humana": true,
+   "confianza": "media",
+   "cita": "# RESPUESTA AL TERREMOTO EN COLOMBIA\n\n# REPORTE DE SITUACIÓN # 8 | 3 SEPTIEMBRE 2026\n\nMUNICIPALITY OF CABO DE JANEIRO  \nAlojamiento colectivo temporal el Vergel en Pereira.",
+   "atribucion_lugares": "limite_palabra_sin_enlaces",
+   "cifras_desde": "texto_sin_enlaces_v2",
+   "extraccion_version": 2
   }
  ],
  "sources": [
@@ -29197,8 +29378,8 @@
        "label": "UNGRD SGC balance oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a26868-ec19-70df-9ce8-380d548bafb1",
-       "query": "UNGRD SGC terremoto Colombia 11-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
+       "id": "01a26d8f-4905-77fd-a573-cc4e0f3e0d0d",
+       "query": "UNGRD SGC terremoto Colombia 12-12-2026 fallecidos heridos desaparecidos rescatados balance oficial",
        "results": 10,
        "warning": null
       },
@@ -29206,8 +29387,8 @@
        "label": "Gobernacion Alcaldia afectacion por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a26868-f70c-7419-952d-2b34ac30f808",
-       "query": "Gobernación Alcaldía terremoto Colombia 11-12-2026 personas familias viviendas municipios departamentos afectados",
+       "id": "01a26d8f-5ba5-74f0-ba6e-0d19666a580f",
+       "query": "Gobernación Alcaldía terremoto Colombia 12-12-2026 personas familias viviendas municipios departamentos afectados",
        "results": 10,
        "warning": null
       },
@@ -29215,8 +29396,8 @@
        "label": "Presidencia reporte oficial por fecha",
        "ok": true,
        "http_status": 200,
-       "id": "01a26869-0676-77e7-bf9b-54d906d4bae5",
-       "query": "Presidencia Colombia UNGRD SGC terremoto 11-12-2026 reporte oficial afectados",
+       "id": "01a26d8f-6681-73db-9a39-72efcda10f17",
+       "query": "Presidencia Colombia UNGRD SGC terremoto 12-12-2026 reporte oficial afectados",
        "results": 10,
        "warning": null
       }
@@ -29235,22 +29416,18 @@
      "type": "html",
      "url": "https://portal.gestiondelriesgo.gov.co/Paginas/Noticias/",
      "note": "Listado SharePoint de noticias; los datos útiles están en /Paginas/Noticias/2026/*.aspx.",
-     "http_status": 200,
-     "ok": true,
-     "links_found": 189,
-     "candidates": 0,
-     "result": "no_event_specific_links"
+     "http_status": 500,
+     "ok": false,
+     "result": "no_usable"
     },
     {
      "role": "vista_sharepoint",
      "type": "html",
      "url": "https://portal.gestiondelriesgo.gov.co/paginas/forms/allitems.aspx?rootfolder=/paginas/noticias&folderctid=0x0120000d115b77361a2449a3a8cae36d6f2767",
      "note": "Vista de biblioteca SharePoint; puede exponer enlaces aunque el RSS de lista falle.",
-     "http_status": 200,
-     "ok": true,
-     "links_found": 189,
-     "candidates": 0,
-     "result": "no_event_specific_links"
+     "http_status": 500,
+     "ok": false,
+     "result": "no_usable"
     }
    ]
   },
@@ -29391,6 +29568,6 @@
  },
  "archivado_de": {
   "fuente": "worker de extracción de balances (cuenta ajena)",
-  "snapshot": "data/snapshots/2026-12-13/oficiales_feed.json"
+  "snapshot": "data/snapshots/2026-12-14/oficiales_feed.json"
  }
 }
