@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="https://www.lapatria.com/">
+  <channel>
+    <title>La Patria</title>
+    <link>https://www.lapatria.com/</link>
+    <description><![CDATA[]]></description>
+    <language>es</language>
+        <pubDate>Fri, 18 Dec 26 08:44:28 -0500</pubDate>
+<item>
+  <title>VENTA LOTES</title>
+  <link>https://www.lapatria.com/clasificados/venta-lotes-2</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA LOTES&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-04-22T08:27:38-05:00" title="Miércoles, Abril 22, 2026 - 08:27" class="datetime"&gt;Mié, 22/04/2026 - 08:27&lt;/time&gt;
+&lt;/span&gt;
+
+  &lt;div class="field field--name-field-lp-price field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Precio&lt;/div&gt;
+              &lt;div class="field__item"&gt;4.500.000.000&lt;/div&gt;
+          &lt;/div&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=81819&amp;amp;2=bookmark&amp;amp;3=rss" token="Tub1nbbQ8uBXraJbv5OadmdavOhMp2LKhGj_OTW6GX0"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-lp-subtitle field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Subtítulo&lt;/div&gt;
+              &lt;div class="field__item"&gt;A 5 KM DE ZONA FRANCA LA VIRGINIA &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;3122612255&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 22 Apr 2026 13:27:38 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">81819 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>EMPLEO </title>
+  <link>https://www.lapatria.com/clasificados/empleo-139</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EMPLEO &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T08:44:28-05:00" title="Viernes, Diciembre 18, 2026 - 08:44" class="datetime"&gt;Vie, 18/12/2026 - 08:44&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=100114&amp;amp;2=bookmark&amp;amp;3=rss" token="QwzAV-jqwgh1A2XXzGQCuWLKlHGyqQh6MgJ8SkLgbQ8"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3366" hreflang="es"&gt;Empleos&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt; 311-6035075.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;On&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 18 Dec 2026 13:44:28 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">100114 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>VENTA APARTAMENTO</title>
+  <link>https://www.lapatria.com/clasificados/venta-apartamento-41</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA APARTAMENTO&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T08:36:03-05:00" title="Viernes, Diciembre 18, 2026 - 08:36" class="datetime"&gt;Vie, 18/12/2026 - 08:36&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=100113&amp;amp;2=bookmark&amp;amp;3=rss" token="sslDdtTx-IH_FPfVyQuHuP0UFxnP-GLU-L9EB-g4O74"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;302-4777289, 320-9714149.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 18 Dec 2026 13:36:03 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">100113 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 18 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-18-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 18 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4191" typeof="schema:Person" property="schema:name" datatype&gt;Manuela Cortés&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T06:17:08-05:00" title="Viernes, Diciembre 18, 2026 - 06:17" class="datetime"&gt;Vie, 18/12/2026 - 06:17&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=100110&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="LzzLTCMizukA_-FsVJqNGGCAYtweh9-6SONjvnOmeUY"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/LP-01A-18-12-26%20_1_.jpg" width="461" height="600" alt="Portada 18 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 18 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 18 Dec 2026 11:17:08 +0000</pubDate>
+          <dc:creator>Manuela Cortés</dc:creator>
+          <guid isPermaLink="false">100110 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>La Universidad Autónoma de Manizales celebró la edición 14 de su Salón Estudiantil de Moda</title>
+  <link>https://www.lapatria.com/galerias/la-universidad-autonoma-de-manizales-celebro-la-edicion-14-de-su-salon-estudiantil-de-moda</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;La Universidad Autónoma de Manizales celebró la edición 14 de su Salón Estudiantil de Moda&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T00:00:00-05:00" title="Viernes, Diciembre 18, 2026 - 00:00" class="datetime"&gt;Vie, 18/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Fotos | Argemiro Idárraga | LA PATRIA&lt;br&gt;En el Centro Cultural Universitario Rogelio Salmona se realizó la edición 14 del Salón Estudiantil de Moda de la Universidad Autónoma de Manizales.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/la-universidad-autonoma-de-manizales-celebro-la-edicion-14-de-su-salon-estudiantil-de-moda" data-a2a-title="La Universidad Autónoma de Manizales celebró la edición 14 de su Salón Estudiantil de Moda"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fla-universidad-autonoma-de-manizales-celebro-la-edicion-14-de-su-salon-estudiantil-de-moda&amp;amp;title=La%20Universidad%20Aut%C3%B3noma%20de%20Manizales%20celebr%C3%B3%20la%20edici%C3%B3n%2014%20de%20su%20Sal%C3%B3n%20Estudiantil%20de%20Moda"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100087 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Una carta a Gustavito en el aniversario de su partida: la música y el cariño que no se apagan</title>
+  <link>https://www.lapatria.com/galerias/una-carta-gustavito-en-el-aniversario-de-su-partida-la-musica-y-el-carino-que-no-se-apagan</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Una carta a Gustavito en el aniversario de su partida: la música y el cariño que no se apagan&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T00:00:00-05:00" title="Viernes, Diciembre 18, 2026 - 00:00" class="datetime"&gt;Vie, 18/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Foto | Cortesía | LA PATRIA&lt;br&gt;Gustavito amado hermano, un año más para completar diez de tu partida física, pues quienes tuvimos el privilegio de conocer y disfrutar no solo tus extraordinarios dotes como el máximo exponente de la música tropical colombiana, sino de ese caudal arrollador de tu atrayente personalidad y calidad humana, siempre te recordaremos. Te sentimos entre nosotros, particularmente en diciembre mes de la alegría pues eras y sigues siendo el invitado especial e infaltable en las fiestas de los hogares colombianos y quien es recordado no muere.&lt;br&gt;Cuántos hechos suceden en un año y desafortunadamente no todos gratos. Ya tuviste la oportunidad del reencuentro fraterno en la superior dimensión espiritual que Dios, conocedor de tu valía como ser humano, te asignó con nuestro hermano Gilberto, el querido negrito, brillante intérprete de saxofón y clarinete, quien acompañó tu quehacer musical en los reconocidos grupos Los Hispanos y Los Graduados.&lt;br&gt;Fuiste reconocido como El Loko Quintero, pero quien más cuerdo y ubicado, tu locura consistía en contagiar de sana alegría a quienes asistían a los multitudinarios conciertos en estadios y plazas de toros.&lt;br&gt;¿Sabes quienes sí están de atar?, los máximos líderes del mundo, aquellos que disponen de la vida de seres humanos inermes, utilizando la tecnología con fines bélicos, dirigiendo sus armas letales a hospitales y población civil con certera precisión, cuántos niños son víctimas inocentes de tanta barbarie y, dicen llamarse líderes, ¡que exabrupto!.&lt;br&gt;Colombia nuestra amada Patria, no es ajena a ello, desapareció el diálogo civilizado, voces que aporten, no que dividan y polaricen, se añoran y desde hace mucho tiempo los grandes estadistas, lo que impera es la ofensa, el señalamiento, la falta de entendimiento, no existe el consenso en torno a un mejor país donde dirigentes y ciudadanos trabajemos para hacer de Colombia una Patria amable y en paz.&lt;br&gt;‘Navidad, época en que celebramos la venida al mundo del Dios Niño, si que nos sacude el alma al ver como en Colombia la violencia intrafamiliar, las abismales desigualdades sociales y económicas han generado el que muchos niños y niñas abandonen su hogar, viéndose precisados a vender hasta su cuerpo para sobrevivir, no obstante que el Estado debe garantizarles protección, pero como siempre y en muchos otros frentes, lo contemplado en la Constitución y la Ley de Infancia es letra muerta.&lt;br&gt;Siempre en esta carta anual me gusta hacer mención de cuánto amabas a Manizales, admirabas su gente culta y amable, su proverbial hospitalidad, su equipo Once Caldas, los atardeceres eran para ti una inspiración. No te quito más tiempo, empléalo en hablar con Dios, ruégale que este mundo, ese si loco de remate, acate sus enseñanzas de amar al prójimo, de aprender a mirarnos como hermanos. Recibe el abrazo inmenso de quien siempre te mantiene en el corazón y en el recuerdo.&lt;br&gt;&lt;strong&gt;Alba Quintero de Sarasty&lt;/strong&gt;.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/una-carta-gustavito-en-el-aniversario-de-su-partida-la-musica-y-el-carino-que-no-se-apagan" data-a2a-title="Una carta a Gustavito en el aniversario de su partida: la música y el cariño que no se apagan"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Funa-carta-gustavito-en-el-aniversario-de-su-partida-la-musica-y-el-carino-que-no-se-apagan&amp;amp;title=Una%20carta%20a%20Gustavito%20en%20el%20aniversario%20de%20su%20partida%3A%20la%20m%C3%BAsica%20y%20el%20cari%C3%B1o%20que%20no%20se%20apagan"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100086 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>HIPOTECAS</title>
+  <link>https://www.lapatria.com/clasificados/hipotecas-2</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;HIPOTECAS&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-17T11:11:24-05:00" title="Jueves, Diciembre 17, 2026 - 11:11" class="datetime"&gt;Jue, 17/12/2026 - 11:11&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=100052&amp;amp;2=bookmark&amp;amp;3=rss" token="T7bmaHpuuiodhSS97mVvZ1wTMvIY0Yp07SpGAkhuVn8"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3368" hreflang="es"&gt;PRESTAMOS HIPOTECARIOS&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;311-3081638, 315-9262421&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 17 Dec 2026 16:11:24 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">100052 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 17 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-17-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 17 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/65" typeof="schema:Person" property="schema:name" datatype&gt;Luis David Patiño&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-17T09:18:31-05:00" title="Jueves, Diciembre 17, 2026 - 09:18" class="datetime"&gt;Jue, 17/12/2026 - 09:18&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=100041&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="ERpbD8sYZHrlOlBTeiGz4NXcM4WJY1xUNdcpxabt7wo"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/PORTADA%20_2_%20_1_.jpg.jpeg" width="460" height="600" alt="Portada 17 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 17 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 17 Dec 2026 14:18:31 +0000</pubDate>
+          <dc:creator>Luis David Patiño</dc:creator>
+          <guid isPermaLink="false">100041 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Almuerzo de fin de año</title>
+  <link>https://www.lapatria.com/galerias/almuerzo-de-fin-de-ano-0</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Almuerzo de fin de año&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-17T00:00:00-05:00" title="Jueves, Diciembre 17, 2026 - 00:00" class="datetime"&gt;Jue, 17/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Fotos | Argemiro Idárraga | LA PATRIA&lt;br&gt;Confecoop Caldas celebró el fin de año con un almuerzo para sus colaboradores en el Club Manizales, sede Centro. Allí compartieron, agradecieron y festejaron lo vivido en este 2026.&lt;br&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/almuerzo-de-fin-de-ano-0" data-a2a-title="Almuerzo de fin de año"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Falmuerzo-de-fin-de-ano-0&amp;amp;title=Almuerzo%20de%20fin%20de%20a%C3%B1o"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100005 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>15 años de Confuturo Lawyers Group</title>
+  <link>https://www.lapatria.com/galerias/15-anos-de-confuturo-lawyers-group</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;15 años de Confuturo Lawyers Group&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-17T00:00:00-05:00" title="Jueves, Diciembre 17, 2026 - 00:00" class="datetime"&gt;Jue, 17/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Foto | Cortesía | LA PATRIA&lt;br&gt;Confuturo Lawyers Group conmemoró sus 15 años de trayectoria profesional con una cena de celebración en el restaurante Atardeceres del Café. Colaboradores e invitados especiales se reunieron para celebrar una década y media de historia, crecimiento y compromiso con la excelencia en el ejercicio profesional.&lt;br&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/15-anos-de-confuturo-lawyers-group" data-a2a-title="15 años de Confuturo Lawyers Group"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2F15-anos-de-confuturo-lawyers-group&amp;amp;title=15%20a%C3%B1os%20de%20Confuturo%20Lawyers%20Group"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100004 at https://www.lapatria.com</guid>
+          </item>
+</channel>
+</rss>

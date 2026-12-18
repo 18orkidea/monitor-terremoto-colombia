@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17",
- "fecha": "2026-12-17",
+ "generado": "2026-12-18",
+ "fecha": "2026-12-18",
  "evento": {
   "codigo": "EMSR916",
   "usgs_id": "us6000tjl2",
@@ -63,8 +63,8 @@
    ],
    "cruce": {
     "estado": "no_comparable",
-    "n_prensa": 2107,
-    "n_oficial": 117,
+    "n_prensa": 2116,
+    "n_oficial": 118,
     "n_ciudadano": 502,
     "etiqueta": "No comparable 1:1"
    },
@@ -149,8 +149,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2188,
-    "n_oficial": 117,
+    "n_prensa": 2215,
+    "n_oficial": 118,
     "n_ciudadano": 1,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -253,8 +253,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 1014,
-    "n_oficial": 114,
+    "n_prensa": 1021,
+    "n_oficial": 115,
     "n_ciudadano": 417,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -339,8 +339,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2188,
-    "n_oficial": 117,
+    "n_prensa": 2215,
+    "n_oficial": 118,
     "n_ciudadano": 3,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -428,7 +428,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 171,
-    "n_oficial": 117,
+    "n_oficial": 118,
     "n_ciudadano": 51,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -512,8 +512,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 157,
-    "n_oficial": 117,
+    "n_prensa": 159,
+    "n_oficial": 118,
     "n_ciudadano": 0,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -612,8 +612,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 455,
-    "n_oficial": 116,
+    "n_prensa": 458,
+    "n_oficial": 117,
     "n_ciudadano": 5,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -643,7 +643,7 @@
    "gdelt": 1.8642,
    "fuentes": 409,
    "chatmap": 45,
-   "feeds": 1375
+   "feeds": 1384
   },
   {
    "fecha": "2026-08-11",
@@ -651,7 +651,7 @@
    "gdelt": 2.6773,
    "fuentes": 467,
    "chatmap": 93,
-   "feeds": 1063
+   "feeds": 1068
   },
   {
    "fecha": "2026-08-12",
@@ -659,7 +659,7 @@
    "gdelt": 1.5606,
    "fuentes": 344,
    "chatmap": 84,
-   "feeds": 743
+   "feeds": 747
   },
   {
    "fecha": "2026-08-13",
@@ -667,7 +667,7 @@
    "gdelt": 1.08,
    "fuentes": 200,
    "chatmap": 123,
-   "feeds": 726
+   "feeds": 727
   },
   {
    "fecha": "2026-08-14",
@@ -675,7 +675,7 @@
    "gdelt": 0.848,
    "fuentes": 71,
    "chatmap": 77,
-   "feeds": 666
+   "feeds": 669
   },
   {
    "fecha": "2026-08-15",
@@ -683,7 +683,7 @@
    "gdelt": 0.9958,
    "fuentes": null,
    "chatmap": 14,
-   "feeds": 595
+   "feeds": 597
   },
   {
    "fecha": "2026-08-16",
@@ -699,7 +699,7 @@
    "gdelt": 0.4561,
    "fuentes": null,
    "chatmap": 3,
-   "feeds": 369
+   "feeds": 370
   },
   {
    "fecha": "2026-08-18",
@@ -723,7 +723,7 @@
    "gdelt": 0.3937,
    "fuentes": null,
    "chatmap": 55,
-   "feeds": 401
+   "feeds": 403
   },
   {
    "fecha": "2026-08-21",
@@ -731,7 +731,7 @@
    "gdelt": 0.4747,
    "fuentes": null,
    "chatmap": 26,
-   "feeds": 395
+   "feeds": 396
   },
   {
    "fecha": "2026-08-22",
@@ -747,7 +747,7 @@
    "gdelt": 0.2353,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 181
+   "feeds": 182
   },
   {
    "fecha": "2026-08-24",
@@ -755,7 +755,7 @@
    "gdelt": 0.2422,
    "fuentes": null,
    "chatmap": 97,
-   "feeds": 409
+   "feeds": 410
   },
   {
    "fecha": "2026-08-25",
@@ -763,7 +763,7 @@
    "gdelt": 0.2535,
    "fuentes": null,
    "chatmap": 12,
-   "feeds": 334
+   "feeds": 336
   },
   {
    "fecha": "2026-08-26",
@@ -803,7 +803,7 @@
    "gdelt": 0.1727,
    "fuentes": null,
    "chatmap": 45,
-   "feeds": 163
+   "feeds": 165
   },
   {
    "fecha": "2026-08-31",
@@ -819,7 +819,7 @@
    "gdelt": 0.0773,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 219
+   "feeds": 220
   },
   {
    "fecha": "2026-09-02",
@@ -867,7 +867,7 @@
    "gdelt": 0.1067,
    "fuentes": null,
    "chatmap": 22,
-   "feeds": 169
+   "feeds": 170
   },
   {
    "fecha": "2026-09-08",
@@ -883,7 +883,7 @@
    "gdelt": 0.1076,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 172
+   "feeds": 173
   },
   {
    "fecha": "2026-09-10",
@@ -923,7 +923,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 175
+   "feeds": 176
   },
   {
    "fecha": "2026-09-15",
@@ -931,7 +931,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 175
+   "feeds": 177
   },
   {
    "fecha": "2026-09-16",
@@ -963,7 +963,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 110
+   "feeds": 111
   },
   {
    "fecha": "2026-09-20",
@@ -1027,7 +1027,7 @@
    "gdelt": 0.0375,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 79
+   "feeds": 80
   },
   {
    "fecha": "2026-09-28",
@@ -1155,7 +1155,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 81
+   "feeds": 82
   },
   {
    "fecha": "2026-10-14",
@@ -1203,7 +1203,7 @@
    "gdelt": 0.0301,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 36
+   "feeds": 37
   },
   {
    "fecha": "2026-10-20",
@@ -1251,7 +1251,7 @@
    "gdelt": 0.0251,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 23
+   "feeds": 24
   },
   {
    "fecha": "2026-10-26",
@@ -1275,7 +1275,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 82
+   "feeds": 83
   },
   {
    "fecha": "2026-10-29",
@@ -1323,7 +1323,7 @@
    "gdelt": 0.0882,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 376
+   "feeds": 379
   },
   {
    "fecha": "2026-11-04",
@@ -1403,7 +1403,7 @@
    "gdelt": 0.0767,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 110
+   "feeds": 111
   },
   {
    "fecha": "2026-11-14",
@@ -1459,7 +1459,7 @@
    "gdelt": 0.0267,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 99
+   "feeds": 101
   },
   {
    "fecha": "2026-11-21",
@@ -1483,7 +1483,7 @@
    "gdelt": 0.0375,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 82
+   "feeds": 83
   },
   {
    "fecha": "2026-11-24",
@@ -1523,7 +1523,7 @@
    "gdelt": 0.066,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 70
+   "feeds": 72
   },
   {
    "fecha": "2026-11-29",
@@ -1611,7 +1611,7 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 49
+   "feeds": 50
   },
   {
    "fecha": "2026-12-10",
@@ -1627,7 +1627,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 50
+   "feeds": 51
   },
   {
    "fecha": "2026-12-12",
@@ -1643,7 +1643,7 @@
    "gdelt": 0.137,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 33
+   "feeds": 34
   },
   {
    "fecha": "2026-12-14",
@@ -1651,7 +1651,7 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 43
+   "feeds": 47
   },
   {
    "fecha": "2026-12-15",
@@ -1659,23 +1659,31 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 1,
-   "feeds": 49
+   "feeds": 50
   },
   {
    "fecha": "2026-12-16",
    "emm": null,
-   "gdelt": null,
+   "gdelt": 0.0334,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 41
+   "feeds": 42
   },
   {
    "fecha": "2026-12-17",
    "emm": null,
    "gdelt": null,
    "fuentes": null,
+   "chatmap": 0,
+   "feeds": 38
+  },
+  {
+   "fecha": "2026-12-18",
+   "emm": null,
+   "gdelt": null,
+   "fuentes": null,
    "chatmap": null,
-   "feeds": 19
+   "feeds": 12
   }
  ],
  "entregas": [
@@ -7976,7 +7984,7 @@
    }
   },
   "criterio": "Cada edificio se cuenta una vez. Dos puntos de servicios distintos a menos de 20 m son el mismo edificio; dos puntos del mismo servicio, nunca. No se suman las cifras de dos satélites sobre el mismo municipio ni se elige la mayor.",
-  "generado": "2026-12-17"
+  "generado": "2026-12-18"
  },
  "citizen": {
   "chatmap_total": 1056,
