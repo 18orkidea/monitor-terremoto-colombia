@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-18",
- "fecha": "2026-12-18",
+ "generado": "2026-12-19",
+ "fecha": "2026-12-19",
  "alertas": [
   {
    "tipo": "titulares_nuevos",
    "nivel": "info",
-   "texto": "109 titular(es) nuevos sobre el terremoto en los feeds de prensa",
-   "n": 109
+   "texto": "102 titular(es) nuevos sobre el terremoto en los feeds de prensa",
+   "n": 102
   },
   {
    "tipo": "hueco_de_captura_documentado",
@@ -71,12 +71,12 @@
   {
    "tipo": "ops_serie_silenciosa",
    "nivel": "media",
-   "texto": "La OPS lleva 113 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
-   "dias": 113
+   "texto": "La OPS lleva 114 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
+   "dias": 114
   }
  ],
  "balance_consolidado": {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "regla": "serie_consolidada_ui_js",
   "cifras": {
    "departamentos_afectados": 16,
@@ -87,7 +87,7 @@
    "viviendas_destruidas": 36478,
    "heridos": 4611,
    "fallecidos": 335,
-   "desaparecidos": 377,
+   "desaparecidos": 426,
    "rescatados": 496
   },
   "origen": {
@@ -132,9 +132,9 @@
     "url": "https://www.vanguardia.com/colombia/2026/10/10/terremoto-en-colombia-estas-son-las-cifras-de-muertos-heridos-y-viviendas-afectadas-tras-dos-meses/"
    },
    "desaparecidos": {
-    "fecha": "2026-12-17",
-    "medio": "Unionradio.net",
-    "url": "https://unionradio.net/sube-a-273-la-cifra-de-fallecidos-y-hay-377-desaparecidos-por-el-terremoto-en-colombia/"
+    "fecha": "2026-12-18",
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/enlacetelevision/posts/-nuevo-balance-del-terremotola-ungrd-actualiz%C3%B3-el-balance-del-terremoto-en-colom/1482320207092709/"
    },
    "rescatados": {
     "fecha": "2026-08-16",
@@ -142,90 +142,41 @@
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742"
    }
   },
-  "ultimo_balance": "2026-12-17",
+  "ultimo_balance": "2026-12-18",
   "ignoradas_del_balance": [
    {
-    "cifra": "familias_afectadas",
-    "valor": 40753,
+    "cifra": "personas_afectadas",
+    "valor": 287,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "Unionradio.net",
-    "url": "https://unionradio.net/sube-a-273-la-cifra-de-fallecidos-y-hay-377-desaparecidos-por-el-terremoto-en-colombia/"
-   },
-   {
-    "cifra": "viviendas_averiadas",
-    "valor": 74873,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Unionradio.net",
-    "url": "https://unionradio.net/sube-a-273-la-cifra-de-fallecidos-y-hay-377-desaparecidos-por-el-terremoto-en-colombia/"
-   },
-   {
-    "cifra": "viviendas_averiadas",
-    "valor": 1575,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Deracamandaca",
-    "url": "https://deracamandaca.com/terremotoencolombia-111-fallecidos-87-heridos-1-575-viviendas-averiadas-37-viviendas-completamente-destruidas/"
-   },
-   {
-    "cifra": "viviendas_destruidas",
-    "valor": 12584,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Unionradio.net",
-    "url": "https://unionradio.net/sube-a-273-la-cifra-de-fallecidos-y-hay-377-desaparecidos-por-el-terremoto-en-colombia/"
-   },
-   {
-    "cifra": "viviendas_destruidas",
-    "valor": 493,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Gobernantes.com  - Colombia cifra en casi 300 los muertos por terremoto; 320 personas siguen desaparecidas",
-    "url": "https://mail.gobernantes.com/vernota.php?id=525065"
+    "medio": "Post by Ahora Mar del Plata (@ahoramardelplata)",
+    "url": "https://www.instagram.com/p/DcCSEUGCEWB/"
    },
    {
     "cifra": "heridos",
-    "valor": 3824,
+    "valor": 4548,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "Unionradio.net",
-    "url": "https://unionradio.net/sube-a-273-la-cifra-de-fallecidos-y-hay-377-desaparecidos-por-el-terremoto-en-colombia/"
-   },
-   {
-    "cifra": "heridos",
-    "valor": 935,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Gobernantes.com  - Colombia cifra en casi 300 los muertos por terremoto; 320 personas siguen desaparecidas",
-    "url": "https://mail.gobernantes.com/vernota.php?id=525065"
-   },
-   {
-    "cifra": "heridos",
-    "valor": 87,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Deracamandaca",
-    "url": "https://deracamandaca.com/terremotoencolombia-111-fallecidos-87-heridos-1-575-viviendas-averiadas-37-viviendas-completamente-destruidas/"
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/enlacetelevision/posts/-nuevo-balance-del-terremotola-ungrd-actualiz%C3%B3-el-balance-del-terremoto-en-colom/1482320207092709/"
    },
    {
     "cifra": "fallecidos",
-    "valor": 294,
+    "valor": 304,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "Gobernantes.com  - Colombia cifra en casi 300 los muertos por terremoto; 320 personas siguen desaparecidas",
-    "url": "https://mail.gobernantes.com/vernota.php?id=525065"
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/enlacetelevision/posts/-nuevo-balance-del-terremotola-ungrd-actualiz%C3%B3-el-balance-del-terremoto-en-colom/1482320207092709/"
    },
    {
-    "cifra": "fallecidos",
-    "valor": 111,
+    "cifra": "rescatados",
+    "valor": 356,
     "motivo": "retrocede sobre el máximo informado",
-    "medio": "Deracamandaca",
-    "url": "https://deracamandaca.com/terremotoencolombia-111-fallecidos-87-heridos-1-575-viviendas-averiadas-37-viviendas-completamente-destruidas/"
-   },
-   {
-    "cifra": "desaparecidos",
-    "valor": 320,
-    "motivo": "mismo corte que el vigente (17-dic-2026) con otra cifra",
-    "medio": "Gobernantes.com  - Colombia cifra en casi 300 los muertos por terremoto; 320 personas siguen desaparecidas",
-    "url": "https://mail.gobernantes.com/vernota.php?id=525065"
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/enlacetelevision/posts/-nuevo-balance-del-terremotola-ungrd-actualiz%C3%B3-el-balance-del-terremoto-en-colom/1482320207092709/"
    }
   ],
   "derivado_de": {
    "url": "https://monitor-terremoto-colombia-oficiales-ai.inforesidencias.workers.dev/oficiales.json",
-   "snapshot": "data/snapshots/2026-12-18/oficiales_feed.json",
-   "items": 354,
+   "snapshot": "data/snapshots/2026-12-19/oficiales_feed.json",
+   "items": 357,
    "regla_sha256": "b839e452fab2655d4d87ca25d417b846f15724df0bef931d7f299050b085dc1b"
   }
  }
