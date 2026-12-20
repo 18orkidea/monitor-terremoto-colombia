@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-19",
- "fecha": "2026-12-19",
+ "generado": "2026-12-20",
+ "fecha": "2026-12-20",
  "alertas": [
   {
    "tipo": "titulares_nuevos",
    "nivel": "info",
-   "texto": "102 titular(es) nuevos sobre el terremoto en los feeds de prensa",
-   "n": 102
+   "texto": "79 titular(es) nuevos sobre el terremoto en los feeds de prensa",
+   "n": 79
   },
   {
    "tipo": "hueco_de_captura_documentado",
@@ -71,23 +71,23 @@
   {
    "tipo": "ops_serie_silenciosa",
    "nivel": "media",
-   "texto": "La OPS lleva 114 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
-   "dias": 114
+   "texto": "La OPS lleva 115 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
+   "dias": 115
   }
  ],
  "balance_consolidado": {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "regla": "serie_consolidada_ui_js",
   "cifras": {
    "departamentos_afectados": 16,
    "municipios_afectados": 496,
-   "personas_afectadas": 490000,
+   "personas_afectadas": 778281,
    "familias_afectadas": 305791,
-   "viviendas_averiadas": 243000,
+   "viviendas_averiadas": 255000,
    "viviendas_destruidas": 36478,
    "heridos": 4611,
-   "fallecidos": 335,
-   "desaparecidos": 426,
+   "fallecidos": 358,
+   "desaparecidos": 320,
    "rescatados": 496
   },
   "origen": {
@@ -102,9 +102,9 @@
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/terremoto-en-colombia-hoy-martes-25-de-agosto-ultimas-noticias-balance-de-la-emergencia-y-nuevos-temblores-en-el-pais-3581395"
    },
    "personas_afectadas": {
-    "fecha": "2026-10-10",
-    "medio": "La FM",
-    "url": "https://www.lafm.com.co/sociedad/terremoto-colombia-dos-menses-ultimo-balance-ungrd-octubre-10-413627"
+    "fecha": "2026-12-10",
+    "medio": "Semana - Últimas Noticias de Colombia y el Mundo",
+    "url": "https://www.semana.com/nacion/articulo/se-cumplen-4-meses-del-terremoto-que-sacudio-a-colombia-que-ha-pasado-desde-entonces/202636/"
    },
    "familias_afectadas": {
     "fecha": "2026-10-10",
@@ -112,9 +112,9 @@
     "url": "https://www.lafm.com.co/sociedad/terremoto-colombia-dos-menses-ultimo-balance-ungrd-octubre-10-413627"
    },
    "viviendas_averiadas": {
-    "fecha": "2026-10-09",
-    "medio": "www.vanguardia.com",
-    "url": "https://www.vanguardia.com/colombia/2026/10/10/terremoto-en-colombia-estas-son-las-cifras-de-muertos-heridos-y-viviendas-afectadas-tras-dos-meses/"
+    "fecha": "2026-12-10",
+    "medio": "Semana - Últimas Noticias de Colombia y el Mundo",
+    "url": "https://www.semana.com/nacion/articulo/se-cumplen-4-meses-del-terremoto-que-sacudio-a-colombia-que-ha-pasado-desde-entonces/202636/"
    },
    "viviendas_destruidas": {
     "fecha": "2026-10-10",
@@ -127,14 +127,14 @@
     "url": "https://www.agenciapi.co/noticia/regiones/terremoto-en-colombia-ungrd-reporta-312-muertos-4611-heridos-y-290-desaparecidos-en-su-mas-reciente-balance"
    },
    "fallecidos": {
-    "fecha": "2026-10-09",
-    "medio": "www.vanguardia.com",
-    "url": "https://www.vanguardia.com/colombia/2026/10/10/terremoto-en-colombia-estas-son-las-cifras-de-muertos-heridos-y-viviendas-afectadas-tras-dos-meses/"
+    "fecha": "2026-12-10",
+    "medio": "Semana - Últimas Noticias de Colombia y el Mundo",
+    "url": "https://www.semana.com/nacion/articulo/se-cumplen-4-meses-del-terremoto-que-sacudio-a-colombia-que-ha-pasado-desde-entonces/202636/"
    },
    "desaparecidos": {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "medio": "facebook.com",
-    "url": "https://www.facebook.com/enlacetelevision/posts/-nuevo-balance-del-terremotola-ungrd-actualiz%C3%B3-el-balance-del-terremoto-en-colom/1482320207092709/"
+    "url": "https://www.facebook.com/infobaecolombia/posts/el-reporte-de-las-autoridades-nacionales-hasta-el-momento-indica-un-total-de-188/1506119361530821/"
    },
    "rescatados": {
     "fecha": "2026-08-16",
@@ -142,41 +142,20 @@
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742"
    }
   },
-  "ultimo_balance": "2026-12-18",
+  "ultimo_balance": "2026-12-19",
   "ignoradas_del_balance": [
    {
-    "cifra": "personas_afectadas",
-    "valor": 287,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "Post by Ahora Mar del Plata (@ahoramardelplata)",
-    "url": "https://www.instagram.com/p/DcCSEUGCEWB/"
-   },
-   {
-    "cifra": "heridos",
-    "valor": 4548,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "facebook.com",
-    "url": "https://www.facebook.com/enlacetelevision/posts/-nuevo-balance-del-terremotola-ungrd-actualiz%C3%B3-el-balance-del-terremoto-en-colom/1482320207092709/"
-   },
-   {
     "cifra": "fallecidos",
-    "valor": 304,
+    "valor": 319,
     "motivo": "retrocede sobre el máximo informado",
     "medio": "facebook.com",
-    "url": "https://www.facebook.com/enlacetelevision/posts/-nuevo-balance-del-terremotola-ungrd-actualiz%C3%B3-el-balance-del-terremoto-en-colom/1482320207092709/"
-   },
-   {
-    "cifra": "rescatados",
-    "valor": 356,
-    "motivo": "retrocede sobre el máximo informado",
-    "medio": "facebook.com",
-    "url": "https://www.facebook.com/enlacetelevision/posts/-nuevo-balance-del-terremotola-ungrd-actualiz%C3%B3-el-balance-del-terremoto-en-colom/1482320207092709/"
+    "url": "https://www.facebook.com/infobaecolombia/posts/el-reporte-de-las-autoridades-nacionales-hasta-el-momento-indica-un-total-de-188/1506119361530821/"
    }
   ],
   "derivado_de": {
    "url": "https://monitor-terremoto-colombia-oficiales-ai.inforesidencias.workers.dev/oficiales.json",
-   "snapshot": "data/snapshots/2026-12-19/oficiales_feed.json",
-   "items": 357,
+   "snapshot": "data/snapshots/2026-12-20/oficiales_feed.json",
+   "items": 360,
    "regla_sha256": "b839e452fab2655d4d87ca25d417b846f15724df0bef931d7f299050b085dc1b"
   }
  }

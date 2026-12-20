@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="https://www.lapatria.com/">
+  <channel>
+    <title>La Patria</title>
+    <link>https://www.lapatria.com/</link>
+    <description><![CDATA[]]></description>
+    <language>es</language>
+        <pubDate>Sun, 20 Dec 26 06:27:18 -0500</pubDate>
+<item>
+  <title>VENTA LOTES</title>
+  <link>https://www.lapatria.com/clasificados/venta-lotes-2</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA LOTES&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-04-22T08:27:38-05:00" title="Miércoles, Abril 22, 2026 - 08:27" class="datetime"&gt;Mié, 22/04/2026 - 08:27&lt;/time&gt;
+&lt;/span&gt;
+
+  &lt;div class="field field--name-field-lp-price field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Precio&lt;/div&gt;
+              &lt;div class="field__item"&gt;4.500.000.000&lt;/div&gt;
+          &lt;/div&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=81819&amp;amp;2=bookmark&amp;amp;3=rss" token="Tub1nbbQ8uBXraJbv5OadmdavOhMp2LKhGj_OTW6GX0"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-lp-subtitle field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Subtítulo&lt;/div&gt;
+              &lt;div class="field__item"&gt;A 5 KM DE ZONA FRANCA LA VIRGINIA &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;3122612255&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 22 Apr 2026 13:27:38 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">81819 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 20 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-20-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 20 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4191" typeof="schema:Person" property="schema:name" datatype&gt;Manuela Cortés&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-20T06:27:18-05:00" title="Domingo, Diciembre 20, 2026 - 06:27" class="datetime"&gt;Dom, 20/12/2026 - 06:27&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=100248&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="VKQx8skdC-yDsNJ8aWilHWn3I1if9yO03bdp2hTCyJQ"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/LP-01A-20-12-26OK%20_1_.jpg" width="600" height="782" alt="Portada 20 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 20 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sun, 20 Dec 2026 11:27:18 +0000</pubDate>
+          <dc:creator>Manuela Cortés</dc:creator>
+          <guid isPermaLink="false">100248 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Nueve años celebrando su cumpleaños en el cielo: el mensaje de un padre para su hijo</title>
+  <link>https://www.lapatria.com/galerias/nueve-anos-celebrando-su-cumpleanos-en-el-cielo-el-mensaje-de-un-padre-para-su-hijo</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Nueve años celebrando su cumpleaños en el cielo: el mensaje de un padre para su hijo&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-20T00:00:00-05:00" title="Domingo, Diciembre 20, 2026 - 00:00" class="datetime"&gt;Dom, 20/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;MI CAMI, HIJO ADORADO, hoy, en tu cumpleaños número 38, contamos el noveno, que tú celebras en el cielo y que nosotros, conmemoramos sin abrazarte físicamente, en la tierra. &amp;nbsp;Quiero recordar, que fuiste un ser, cercano a Dios, que entregaste siempre lo mejor, a todos los que disfrutamos de tu presencia. La vida, te puso retos difíciles, que siempre superaste con éxito y &amp;nbsp;por eso, lograste cosas, que a tu edad, pocos alcanzan. &amp;nbsp;Pero sin duda, hijito del alma, todos te recordamos en tu mejor versión, porque no tuviste otra, "un hombre integro y bueno", que todos amamos y recordamos.&lt;br&gt;TE AMO, MI ANGEL. Tú papá.&lt;br&gt;Eucaristía de cumpleaños, hoy, Parroquia de Nuestra Señora de Chiquinquirá a las 6:30 pm.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/nueve-anos-celebrando-su-cumpleanos-en-el-cielo-el-mensaje-de-un-padre-para-su-hijo" data-a2a-title="Nueve años celebrando su cumpleaños en el cielo: el mensaje de un padre para su hijo"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fnueve-anos-celebrando-su-cumpleanos-en-el-cielo-el-mensaje-de-un-padre-para-su-hijo&amp;amp;title=Nueve%20a%C3%B1os%20celebrando%20su%20cumplea%C3%B1os%20en%20el%20cielo%3A%20el%20mensaje%20de%20un%20padre%20para%20su%20hijo"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100182 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Laura Gómez y Carlos José Castro Ruiz sellaron su historia de amor en la parroquia San Pío X</title>
+  <link>https://www.lapatria.com/galerias/laura-gomez-y-carlos-jose-castro-ruiz-sellaron-su-historia-de-amor-en-la-parroquia-san-pio</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Laura Gómez y Carlos José Castro Ruiz sellaron su historia de amor en la parroquia San Pío X&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-20T00:00:00-05:00" title="Domingo, Diciembre 20, 2026 - 00:00" class="datetime"&gt;Dom, 20/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Fotos | Argemiro Idárraga | LA PATRIA&lt;br&gt;Laura Gómez y Carlos José Castro Ruiz contrageron matrimonio en la parroquia San Pio X. Posteriormente compartieron la recepción con familiares y amigos en Termales El Otoño.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/laura-gomez-y-carlos-jose-castro-ruiz-sellaron-su-historia-de-amor-en-la-parroquia-san-pio" data-a2a-title="Laura Gómez y Carlos José Castro Ruiz sellaron su historia de amor en la parroquia San Pío X"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Flaura-gomez-y-carlos-jose-castro-ruiz-sellaron-su-historia-de-amor-en-la-parroquia-san-pio&amp;amp;title=Laura%20G%C3%B3mez%20y%20Carlos%20Jos%C3%A9%20Castro%20Ruiz%20sellaron%20su%20historia%20de%20amor%20en%20la%20parroquia%20San%20P%C3%ADo%20X"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100178 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 19 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-19-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 19 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4191" typeof="schema:Person" property="schema:name" datatype&gt;Manuela Cortés&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-19T06:24:24-05:00" title="Sábado, Diciembre 19, 2026 - 06:24" class="datetime"&gt;Sáb, 19/12/2026 - 06:24&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=100200&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="tTdkUKVK-0QsVw9UVfNco5L9XVES6qTZmTrt10PZ-NU"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/LP-01A-19-12-26%20_1_.jpg" width="460" height="600" alt="Portada 19 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 19 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sat, 19 Dec 2026 11:24:24 +0000</pubDate>
+          <dc:creator>Manuela Cortés</dc:creator>
+          <guid isPermaLink="false">100200 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Premiación del concurso de Fotografía Ambiental</title>
+  <link>https://www.lapatria.com/galerias/premiacion-del-concurso-de-fotografia-ambiental</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Premiación del concurso de Fotografía Ambiental&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang typeof="schema:Person" property="schema:name" datatype&gt;Anónimo (no verificado)&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-19T00:00:00-05:00" title="Sábado, Diciembre 19, 2026 - 00:00" class="datetime"&gt;Sáb, 19/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Corpocaldas y Chec realizaron la premiación del XIX del concurso de fotografía ambiental. La iniciativa reunió 1.530 fotografías de 183 participantes.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/premiacion-del-concurso-de-fotografia-ambiental" data-a2a-title="Premiación del concurso de Fotografía Ambiental"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fpremiacion-del-concurso-de-fotografia-ambiental&amp;amp;title=Premiaci%C3%B3n%20del%20concurso%20de%20Fotograf%C3%ADa%20Ambiental"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>Anónimo</dc:creator>
+          <guid isPermaLink="false">100158 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>EMPLEO </title>
+  <link>https://www.lapatria.com/clasificados/empleo-139</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EMPLEO &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T08:44:28-05:00" title="Viernes, Diciembre 18, 2026 - 08:44" class="datetime"&gt;Vie, 18/12/2026 - 08:44&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=100114&amp;amp;2=bookmark&amp;amp;3=rss" token="QwzAV-jqwgh1A2XXzGQCuWLKlHGyqQh6MgJ8SkLgbQ8"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3366" hreflang="es"&gt;Empleos&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt; 311-6035075.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;On&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 18 Dec 2026 13:44:28 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">100114 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>VENTA APARTAMENTO</title>
+  <link>https://www.lapatria.com/clasificados/venta-apartamento-41</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA APARTAMENTO&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T08:36:03-05:00" title="Viernes, Diciembre 18, 2026 - 08:36" class="datetime"&gt;Vie, 18/12/2026 - 08:36&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=100113&amp;amp;2=bookmark&amp;amp;3=rss" token="sslDdtTx-IH_FPfVyQuHuP0UFxnP-GLU-L9EB-g4O74"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;302-4777289, 320-9714149.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 18 Dec 2026 13:36:03 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">100113 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 18 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-18-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 18 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4191" typeof="schema:Person" property="schema:name" datatype&gt;Manuela Cortés&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T06:17:08-05:00" title="Viernes, Diciembre 18, 2026 - 06:17" class="datetime"&gt;Vie, 18/12/2026 - 06:17&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=100110&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="LzzLTCMizukA_-FsVJqNGGCAYtweh9-6SONjvnOmeUY"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/LP-01A-18-12-26%20_1_.jpg" width="461" height="600" alt="Portada 18 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 18 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 18 Dec 2026 11:17:08 +0000</pubDate>
+          <dc:creator>Manuela Cortés</dc:creator>
+          <guid isPermaLink="false">100110 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>La Universidad Autónoma de Manizales celebró la edición 14 de su Salón Estudiantil de Moda</title>
+  <link>https://www.lapatria.com/galerias/la-universidad-autonoma-de-manizales-celebro-la-edicion-14-de-su-salon-estudiantil-de-moda</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;La Universidad Autónoma de Manizales celebró la edición 14 de su Salón Estudiantil de Moda&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T00:00:00-05:00" title="Viernes, Diciembre 18, 2026 - 00:00" class="datetime"&gt;Vie, 18/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Fotos | Argemiro Idárraga | LA PATRIA&lt;br&gt;En el Centro Cultural Universitario Rogelio Salmona se realizó la edición 14 del Salón Estudiantil de Moda de la Universidad Autónoma de Manizales.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/la-universidad-autonoma-de-manizales-celebro-la-edicion-14-de-su-salon-estudiantil-de-moda" data-a2a-title="La Universidad Autónoma de Manizales celebró la edición 14 de su Salón Estudiantil de Moda"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fla-universidad-autonoma-de-manizales-celebro-la-edicion-14-de-su-salon-estudiantil-de-moda&amp;amp;title=La%20Universidad%20Aut%C3%B3noma%20de%20Manizales%20celebr%C3%B3%20la%20edici%C3%B3n%2014%20de%20su%20Sal%C3%B3n%20Estudiantil%20de%20Moda"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100087 at https://www.lapatria.com</guid>
+          </item>
+</channel>
+</rss>
