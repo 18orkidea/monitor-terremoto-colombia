@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-20",
- "fecha": "2026-12-20",
+ "generado": "2026-12-21",
+ "fecha": "2026-12-21",
  "alertas": [
   {
    "tipo": "titulares_nuevos",
    "nivel": "info",
-   "texto": "79 titular(es) nuevos sobre el terremoto en los feeds de prensa",
-   "n": 79
+   "texto": "81 titular(es) nuevos sobre el terremoto en los feeds de prensa",
+   "n": 81
   },
   {
    "tipo": "hueco_de_captura_documentado",
@@ -71,12 +71,12 @@
   {
    "tipo": "ops_serie_silenciosa",
    "nivel": "media",
-   "texto": "La OPS lleva 115 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
-   "dias": 115
+   "texto": "La OPS lleva 116 día(s) sin publicar un sitrep nuevo del terremoto. Puede haber cerrado la serie sin anunciarlo — si se confirma, marcar ops_salud.SERIE_CERRADA con la fecha y el porqué.",
+   "dias": 116
   }
  ],
  "balance_consolidado": {
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-20",
   "regla": "serie_consolidada_ui_js",
   "cifras": {
    "departamentos_afectados": 16,
@@ -87,7 +87,7 @@
    "viviendas_destruidas": 36478,
    "heridos": 4611,
    "fallecidos": 358,
-   "desaparecidos": 320,
+   "desaparecidos": 287,
    "rescatados": 496
   },
   "origen": {
@@ -132,9 +132,9 @@
     "url": "https://www.semana.com/nacion/articulo/se-cumplen-4-meses-del-terremoto-que-sacudio-a-colombia-que-ha-pasado-desde-entonces/202636/"
    },
    "desaparecidos": {
-    "fecha": "2026-12-19",
+    "fecha": "2026-12-20",
     "medio": "facebook.com",
-    "url": "https://www.facebook.com/infobaecolombia/posts/el-reporte-de-las-autoridades-nacionales-hasta-el-momento-indica-un-total-de-188/1506119361530821/"
+    "url": "https://www.facebook.com/larepublica.co/posts/atento-la-ungrd-present%C3%B3-su-m%C3%A1s-reciente-informe-acerca-del-impacto-del-terremot/1494936965997432/"
    },
    "rescatados": {
     "fecha": "2026-08-16",
@@ -142,20 +142,41 @@
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/balance-oficial-de-la-ungrd-este-16-de-agosto-tras-terremoto-de-7-4-en-colombia-289-fallecidos-4-187-heridos-y-143-desaparecidos-3578742"
    }
   },
-  "ultimo_balance": "2026-12-19",
+  "ultimo_balance": "2026-12-20",
   "ignoradas_del_balance": [
    {
-    "cifra": "fallecidos",
-    "valor": 319,
+    "cifra": "personas_afectadas",
+    "valor": 329,
     "motivo": "retrocede sobre el máximo informado",
     "medio": "facebook.com",
-    "url": "https://www.facebook.com/infobaecolombia/posts/el-reporte-de-las-autoridades-nacionales-hasta-el-momento-indica-un-total-de-188/1506119361530821/"
+    "url": "https://www.facebook.com/ElDiarioNY/posts/el-%C3%BAltimo-balance-del-terremoto-en-colombia-reporta-181-muertos-2595-heridos-y-1/1473398148150847/"
+   },
+   {
+    "cifra": "personas_afectadas",
+    "valor": 49214,
+    "motivo": "retrocede sobre el máximo informado",
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/larepublica.co/posts/atento-la-ungrd-present%C3%B3-su-m%C3%A1s-reciente-informe-acerca-del-impacto-del-terremot/1494936965997432/"
+   },
+   {
+    "cifra": "heridos",
+    "valor": 3900,
+    "motivo": "retrocede sobre el máximo informado",
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/larepublica.co/posts/atento-la-ungrd-present%C3%B3-su-m%C3%A1s-reciente-informe-acerca-del-impacto-del-terremot/1494936965997432/"
+   },
+   {
+    "cifra": "fallecidos",
+    "valor": 287,
+    "motivo": "retrocede sobre el máximo informado",
+    "medio": "facebook.com",
+    "url": "https://www.facebook.com/larepublica.co/posts/atento-la-ungrd-present%C3%B3-su-m%C3%A1s-reciente-informe-acerca-del-impacto-del-terremot/1494936965997432/"
    }
   ],
   "derivado_de": {
    "url": "https://monitor-terremoto-colombia-oficiales-ai.inforesidencias.workers.dev/oficiales.json",
-   "snapshot": "data/snapshots/2026-12-20/oficiales_feed.json",
-   "items": 360,
+   "snapshot": "data/snapshots/2026-12-21/oficiales_feed.json",
+   "items": 363,
    "regla_sha256": "b839e452fab2655d4d87ca25d417b846f15724df0bef931d7f299050b085dc1b"
   }
  }
