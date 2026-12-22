@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21",
- "fecha": "2026-12-21",
+ "generado": "2026-12-22",
+ "fecha": "2026-12-22",
  "evento": {
   "codigo": "EMSR916",
   "usgs_id": "us6000tjl2",
@@ -37,34 +37,34 @@
    "detecciones": {},
    "prensa_ejemplos": [
     {
-     "titular": "Earthquake Today: Colombia keeps searching as 4.2 aftershock hits Chocó",
-     "medio": "mogazmasr",
-     "fecha": "2026-08-13T16:27:00",
-     "url": "https://www.mogazmasr.com/140139",
-     "medio_canonico": "mogazmasr",
-     "medio_dominio": "mogazmasr.com"
+     "titular": "Colombia Earthquake Leaves Communities Facing Loss, Damage and Uncertainty",
+     "medio": "fundsforngos",
+     "fecha": "2026-08-14T06:47:00",
+     "url": "https://news.fundsforngos.org/2026/08/14/colombia-earthquake-leaves-communities-facing-loss-damage-and-uncertainty/",
+     "medio_canonico": "fundsforngos",
+     "medio_dominio": "news.fundsforngos.org"
     },
     {
-     "titular": "AZIONE CONTRO LA FAME HA ATTIVATO LA RISPOSTA AL TERREMOTO IN COLOMBIA NEL DIPARTIMENTO DI CHOCÓ",
-     "medio": "notiziegeopolitiche",
-     "fecha": "2026-08-13T18:44:00",
-     "url": "https://www.notiziegeopolitiche.net/azione-contro-la-fame-ha-attivato-la-risposta-al-terremoto-in-colombia-nel-dipartimento-di-choco/",
-     "medio_canonico": "notiziegeopolitiche",
-     "medio_dominio": "notiziegeopolitiche.net"
+     "titular": "VIDEO | Death toll in Colombia earthquake rises to 281, 379 people missing",
+     "medio": "slobodenpecat-en",
+     "fecha": "2026-08-14T08:47:00",
+     "url": "https://www.slobodenpecat.mk/en/video-brojot-na-zaginati-vo-zemjotresot-vo-kolumbija-se-zgolemi-na-281-kako-ischeznati-se-vodat-379-lugje/",
+     "medio_canonico": "slobodenpecat-en",
+     "medio_dominio": "slobodenpecat.mk"
     },
     {
-     "titular": "UNICEF support children and families affected by the earthquake in Chocó and Buenaventura, Colombia",
-     "medio": "unicef",
-     "fecha": "2026-08-13T21:00:00",
-     "url": "https://www.unicef.org/press-releases/unicef-support-children-and-families-affected-earthquake-choc%C3%B3-and-buenaventura",
-     "medio_canonico": "unicef",
-     "medio_dominio": "unicef.org"
+     "titular": "Zoomlion Mobilizes Emergency Equipment and Personnel for Colombia Earthquake Relief",
+     "medio": "themalaysianreserve",
+     "fecha": "2026-08-14T09:27:00",
+     "url": "https://themalaysianreserve.com/2026/08/14/zoomlion-mobilizes-emergency-equipment-and-personnel-for-colombia-earthquake-relief/",
+     "medio_canonico": "themalaysianreserve",
+     "medio_dominio": "themalaysianreserve.com"
     }
    ],
    "cruce": {
     "estado": "no_comparable",
-    "n_prensa": 2132,
-    "n_oficial": 121,
+    "n_prensa": 2594,
+    "n_oficial": 122,
     "n_ciudadano": 502,
     "etiqueta": "No comparable 1:1"
    },
@@ -123,34 +123,34 @@
    },
    "prensa_ejemplos": [
     {
-     "titular": "A Cali colpita dal sisma, la postazione “abbracci qui” porta conforto tra le macerie",
-     "medio": "euronews-it",
-     "fecha": "2026-08-14T10:14:00",
-     "url": "https://it.euronews.com/video/2026/08/14/a-cali-colpita-dal-sisma-la-postazione-abbracci-qui-porta-conforto-tra-le-macerie",
-     "medio_canonico": "euronews-it",
-     "medio_dominio": "it.euronews.com"
+     "titular": "Terremoto Colombia, volontari in campo per l''aiuto agli sfollati",
+     "medio": "ilmattino",
+     "fecha": "2026-08-14T12:04:00",
+     "url": "https://www.ilmattino.it/video/primopiano/terremoto_colombia_volontari_in_campo_per_l_aiuto_agli_sfollati-9707808.html",
+     "medio_canonico": "ilmattino",
+     "medio_dominio": "ilmattino.it"
     },
     {
-     "titular": "In quake-hit Cali, ‘hugs here’ station brings comfort amid rubble",
-     "medio": "euronews-en",
-     "fecha": "2026-08-14T10:18:00",
-     "url": "https://www.euronews.com/video/2026/08/14/in-quake-hit-cali-hugs-here-station-brings-comfort-amid-rubble",
-     "medio_canonico": "euronews-en",
-     "medio_dominio": "euronews.com"
+     "titular": "Terremoto Colombia, volontari in campo per l’aiuto agli sfollati",
+     "medio": "ladiscussione",
+     "fecha": "2026-08-14T12:05:00",
+     "url": "https://ladiscussione.com/456711/video-pillole/terremoto-colombia-volontari-in-campo-per-laiuto-agli-sfollati/",
+     "medio_canonico": "ladiscussione",
+     "medio_dominio": "ladiscussione.com"
     },
     {
-     "titular": "In quake-hit Cali, ‘hugs here’ station brings comfort amid rubble",
-     "medio": "en-africanews",
-     "fecha": "2026-08-14T10:47:00",
-     "url": "https://www.africanews.com/2026/08/14/in-quake-hit-cali-hugs-here-station-brings-comfort-amid-rubble/",
-     "medio_canonico": "en-africanews",
-     "medio_dominio": "africanews.com"
+     "titular": "Terremoto Colombia, volontari in campo per l’aiuto agli sfollati",
+     "medio": "livemag",
+     "fecha": "2026-08-14T12:14:00",
+     "url": "https://www.livemag.it/index.php/2026/08/14/terremoto-colombia-volontari-in-campo-per-laiuto-agli-sfollati/",
+     "medio_canonico": "livemag",
+     "medio_dominio": "livemag.it"
     }
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2248,
-    "n_oficial": 121,
+    "n_prensa": 2619,
+    "n_oficial": 122,
     "n_ciudadano": 1,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -227,34 +227,34 @@
    },
    "prensa_ejemplos": [
     {
-     "titular": "Colombia Earthquake: Satellite Images Show Dramatic Before and After Destruction in Pereira",
-     "medio": "HindustanTimes",
-     "fecha": "2026-08-13T08:55:00",
-     "url": "https://www.hindustantimes.com/videos/colombia-earthquake-satellite-images-show-dramatic-before-and-after-destruction-in-pereira-101786611201164.html",
-     "medio_canonico": "HindustanTimes",
-     "medio_dominio": "hindustantimes.com"
-    },
-    {
-     "titular": "Latest CBS News Videos Latest updates on Colombia earthquake efforts Rescue and relief efforts are underway in Colombia in the aftermath of a horrific 7.4-magnitude earthquake. CBS News'' Lilia Lucian",
-     "medio": "CBSnews",
-     "fecha": "2026-08-13T14:36:00",
-     "url": "https://www.cbsnews.com/video/colombia-earthquake-death-toll-rises-as-rescuers-race-against-time-to-find-survivors/",
-     "medio_canonico": "CBSnews",
-     "medio_dominio": "cbsnews.com"
-    },
-    {
      "titular": "Veteran volunteer digs for survivors after Colombia quake By Nelson Bocanegra PEREIRA, Colombia, Aug 13 (Reuters) - With his lean, sinewy frame, and standing just over 5 feet (1.6 meters) tall, Julio ",
      "medio": "kelo",
      "fecha": "2026-08-13T20:56:00",
      "url": "https://kelo.com/2026/08/13/veteran-volunteer-digs-for-survivors-after-colombia-quake/",
      "medio_canonico": "kelo",
      "medio_dominio": "kelo.com"
+    },
+    {
+     "titular": "Hopes fade in Colombia as window to find quake survivors shuts",
+     "medio": "freemalaysiatoday",
+     "fecha": "2026-08-14T01:23:00",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/08/14/hopes-fade-in-colombia-as-window-to-find-quake-survivors-shuts",
+     "medio_canonico": "freemalaysiatoday",
+     "medio_dominio": "freemalaysiatoday.com"
+    },
+    {
+     "titular": "Colombia Earthquake Leaves Communities Facing Loss, Damage and Uncertainty",
+     "medio": "fundsforngos",
+     "fecha": "2026-08-14T06:47:00",
+     "url": "https://news.fundsforngos.org/2026/08/14/colombia-earthquake-leaves-communities-facing-loss-damage-and-uncertainty/",
+     "medio_canonico": "fundsforngos",
+     "medio_dominio": "news.fundsforngos.org"
     }
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 1030,
-    "n_oficial": 118,
+    "n_prensa": 1333,
+    "n_oficial": 119,
     "n_ciudadano": 417,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -313,34 +313,34 @@
    },
    "prensa_ejemplos": [
     {
-     "titular": "A Cali colpita dal sisma, la postazione “abbracci qui” porta conforto tra le macerie",
-     "medio": "euronews-it",
-     "fecha": "2026-08-14T10:14:00",
-     "url": "https://it.euronews.com/video/2026/08/14/a-cali-colpita-dal-sisma-la-postazione-abbracci-qui-porta-conforto-tra-le-macerie",
-     "medio_canonico": "euronews-it",
-     "medio_dominio": "it.euronews.com"
+     "titular": "Terremoto Colombia, volontari in campo per l''aiuto agli sfollati",
+     "medio": "ilmattino",
+     "fecha": "2026-08-14T12:04:00",
+     "url": "https://www.ilmattino.it/video/primopiano/terremoto_colombia_volontari_in_campo_per_l_aiuto_agli_sfollati-9707808.html",
+     "medio_canonico": "ilmattino",
+     "medio_dominio": "ilmattino.it"
     },
     {
-     "titular": "In quake-hit Cali, ‘hugs here’ station brings comfort amid rubble",
-     "medio": "euronews-en",
-     "fecha": "2026-08-14T10:18:00",
-     "url": "https://www.euronews.com/video/2026/08/14/in-quake-hit-cali-hugs-here-station-brings-comfort-amid-rubble",
-     "medio_canonico": "euronews-en",
-     "medio_dominio": "euronews.com"
+     "titular": "Terremoto Colombia, volontari in campo per l’aiuto agli sfollati",
+     "medio": "ladiscussione",
+     "fecha": "2026-08-14T12:05:00",
+     "url": "https://ladiscussione.com/456711/video-pillole/terremoto-colombia-volontari-in-campo-per-laiuto-agli-sfollati/",
+     "medio_canonico": "ladiscussione",
+     "medio_dominio": "ladiscussione.com"
     },
     {
-     "titular": "In quake-hit Cali, ‘hugs here’ station brings comfort amid rubble",
-     "medio": "en-africanews",
-     "fecha": "2026-08-14T10:47:00",
-     "url": "https://www.africanews.com/2026/08/14/in-quake-hit-cali-hugs-here-station-brings-comfort-amid-rubble/",
-     "medio_canonico": "en-africanews",
-     "medio_dominio": "africanews.com"
+     "titular": "Terremoto Colombia, volontari in campo per l’aiuto agli sfollati",
+     "medio": "livemag",
+     "fecha": "2026-08-14T12:14:00",
+     "url": "https://www.livemag.it/index.php/2026/08/14/terremoto-colombia-volontari-in-campo-per-laiuto-agli-sfollati/",
+     "medio_canonico": "livemag",
+     "medio_dominio": "livemag.it"
     }
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2248,
-    "n_oficial": 121,
+    "n_prensa": 2619,
+    "n_oficial": 122,
     "n_ciudadano": 3,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -401,34 +401,34 @@
    },
    "prensa_ejemplos": [
     {
-     "titular": "Terremoto di magnitudo 7.4 in Colombia, morti e feriti: gravi danni a Quibdó e sei aeroporti chiusi",
-     "medio": "laprimapagina",
-     "fecha": "2026-08-10T15:55:00",
-     "url": "https://www.laprimapagina.it/2026/08/10/terremoto-di-magnitudo-7-4-in-colombia-morti-e-feriti-gravi-danni-a-quibdo-e-sei-aeroporti-chiusi/",
-     "medio_canonico": "laprimapagina",
-     "medio_dominio": "laprimapagina.it"
+     "titular": "Colombia Earthquake Death Toll Climbs As Rescue Efforts Enter Final Phase",
+     "medio": "abcnepal",
+     "fecha": "2026-08-13T17:00:00",
+     "url": "https://abcnepal.tv/posts/318985",
+     "medio_canonico": "abcnepal",
+     "medio_dominio": "abcnepal.tv"
     },
     {
-     "titular": "Death toll from Colombia quake rises to 169: Mayors Cali, Pereira, Manizales and Quibdo bear brunt of deadly 7.4 tremor Just now 2m read",
-     "medio": "gulfnews",
-     "fecha": "2026-08-12T06:53:00",
-     "url": "https://gulfnews.com/world/americas/death-toll-from-colombia-earthquake-rises-to-169-mayors-association-1.500637464",
-     "medio_canonico": "gulfnews",
-     "medio_dominio": "gulfnews.com"
+     "titular": "AZIONE CONTRO LA FAME HA ATTIVATO LA RISPOSTA AL TERREMOTO IN COLOMBIA NEL DIPARTIMENTO DI CHOCÓ",
+     "medio": "notiziegeopolitiche",
+     "fecha": "2026-08-13T18:44:00",
+     "url": "https://www.notiziegeopolitiche.net/azione-contro-la-fame-ha-attivato-la-risposta-al-terremoto-in-colombia-nel-dipartimento-di-choco/",
+     "medio_canonico": "notiziegeopolitiche",
+     "medio_dominio": "notiziegeopolitiche.net"
     },
     {
-     "titular": "A 84 días del terremoto, 908 viviendas de Quibdó siguen pendientes de evaluación",
-     "medio": "Chocó 7 días",
-     "fecha": "2026-11-01T19:09:51",
-     "url": "https://choco7dias.com/a-84-dias-del-terremoto-908-viviendas-de-quibdo-siguen-pendientes-de-evaluacion/",
-     "medio_canonico": null,
-     "medio_dominio": null
+     "titular": "Colombia Earthquake Leaves Communities Facing Loss, Damage and Uncertainty",
+     "medio": "fundsforngos",
+     "fecha": "2026-08-14T06:47:00",
+     "url": "https://news.fundsforngos.org/2026/08/14/colombia-earthquake-leaves-communities-facing-loss-damage-and-uncertainty/",
+     "medio_canonico": "fundsforngos",
+     "medio_dominio": "news.fundsforngos.org"
     }
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 171,
-    "n_oficial": 121,
+    "n_prensa": 238,
+    "n_oficial": 122,
     "n_ciudadano": 51,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -512,8 +512,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 160,
-    "n_oficial": 121,
+    "n_prensa": 161,
+    "n_oficial": 122,
     "n_ciudadano": 0,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -586,20 +586,20 @@
    },
    "prensa_ejemplos": [
     {
-     "titular": "Maersk halts operations at Colombia’s Buenaventura after earthquake",
-     "medio": "hellenicshippingnews",
-     "fecha": "2026-08-12T21:01:00",
-     "url": "https://www.hellenicshippingnews.com/maersk-halts-operations-at-colombias-buenaventura-after-earthquake/",
-     "medio_canonico": "hellenicshippingnews",
-     "medio_dominio": "hellenicshippingnews.com"
-    },
-    {
      "titular": "Terremoto in Colombia: l’Unicef in campo per aiutare le famiglie a Chocò e Buenaventura",
      "medio": "aise",
      "fecha": "2026-08-13T10:27:00",
      "url": "https://www.aise.it/migrazioni-diritti-umani/terremoto-in-colombia-lunicef-in-campo-per-aiutare-le-famiglie-a-choc%C3%B2-e-buenaventura/236037/126",
      "medio_canonico": "aise",
      "medio_dominio": "aise.it"
+    },
+    {
+     "titular": "Colombia, Unicef dal campo: «Bambini in pericolo tra scuole crollate, famiglie divise e gruppi armati»",
+     "medio": "vita",
+     "fecha": "2026-08-13T10:52:00",
+     "url": "https://www.vita.it/colombia-unicef-dal-campo-bambini-in-pericolo-tra-scuole-crollate-famiglie-divise-e-gruppi-armati/",
+     "medio_canonico": "vita",
+     "medio_dominio": "vita.it"
     },
     {
      "titular": "UNICEF support children and families affected by the earthquake in Chocó and Buenaventura, Colombia",
@@ -612,8 +612,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 462,
-    "n_oficial": 120,
+    "n_prensa": 481,
+    "n_oficial": 121,
     "n_ciudadano": 5,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -643,7 +643,7 @@
    "gdelt": 1.8642,
    "fuentes": 409,
    "chatmap": 45,
-   "feeds": 1393
+   "feeds": 1394
   },
   {
    "fecha": "2026-08-11",
@@ -651,7 +651,7 @@
    "gdelt": 2.6773,
    "fuentes": 467,
    "chatmap": 93,
-   "feeds": 1071
+   "feeds": 1072
   },
   {
    "fecha": "2026-08-12",
@@ -659,7 +659,7 @@
    "gdelt": 1.5606,
    "fuentes": 344,
    "chatmap": 84,
-   "feeds": 751
+   "feeds": 754
   },
   {
    "fecha": "2026-08-13",
@@ -667,7 +667,7 @@
    "gdelt": 1.08,
    "fuentes": 200,
    "chatmap": 123,
-   "feeds": 730
+   "feeds": 732
   },
   {
    "fecha": "2026-08-14",
@@ -675,7 +675,7 @@
    "gdelt": 0.848,
    "fuentes": 71,
    "chatmap": 77,
-   "feeds": 675
+   "feeds": 677
   },
   {
    "fecha": "2026-08-15",
@@ -683,7 +683,7 @@
    "gdelt": 0.9958,
    "fuentes": null,
    "chatmap": 14,
-   "feeds": 601
+   "feeds": 603
   },
   {
    "fecha": "2026-08-16",
@@ -715,7 +715,7 @@
    "gdelt": 0.5095,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 391
+   "feeds": 393
   },
   {
    "fecha": "2026-08-20",
@@ -739,7 +739,7 @@
    "gdelt": 0.2718,
    "fuentes": null,
    "chatmap": 80,
-   "feeds": 242
+   "feeds": 243
   },
   {
    "fecha": "2026-08-23",
@@ -763,7 +763,7 @@
    "gdelt": 0.2535,
    "fuentes": null,
    "chatmap": 12,
-   "feeds": 338
+   "feeds": 339
   },
   {
    "fecha": "2026-08-26",
@@ -779,7 +779,7 @@
    "gdelt": 0.2597,
    "fuentes": null,
    "chatmap": 18,
-   "feeds": 330
+   "feeds": 331
   },
   {
    "fecha": "2026-08-28",
@@ -827,7 +827,7 @@
    "gdelt": 0.0798,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 188
+   "feeds": 189
   },
   {
    "fecha": "2026-09-03",
@@ -907,7 +907,7 @@
    "gdelt": 0.0687,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 107
+   "feeds": 108
   },
   {
    "fecha": "2026-09-13",
@@ -947,7 +947,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 76,
-   "feeds": 160
+   "feeds": 161
   },
   {
    "fecha": "2026-09-18",
@@ -1155,7 +1155,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 83
+   "feeds": 84
   },
   {
    "fecha": "2026-10-14",
@@ -1259,7 +1259,7 @@
    "gdelt": 0.0892,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 59
+   "feeds": 60
   },
   {
    "fecha": "2026-10-27",
@@ -1275,7 +1275,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 85
+   "feeds": 86
   },
   {
    "fecha": "2026-10-29",
@@ -1323,7 +1323,7 @@
    "gdelt": 0.0882,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 382
+   "feeds": 383
   },
   {
    "fecha": "2026-11-04",
@@ -1379,7 +1379,7 @@
    "gdelt": 0.0516,
    "fuentes": null,
    "chatmap": 15,
-   "feeds": 147
+   "feeds": 148
   },
   {
    "fecha": "2026-11-11",
@@ -1499,7 +1499,7 @@
    "gdelt": 0.0472,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 82
+   "feeds": 83
   },
   {
    "fecha": "2026-11-26",
@@ -1611,7 +1611,7 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 50
+   "feeds": 51
   },
   {
    "fecha": "2026-12-10",
@@ -1651,7 +1651,7 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 48
+   "feeds": 49
   },
   {
    "fecha": "2026-12-15",
@@ -1691,7 +1691,7 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 33
+   "feeds": 36
   },
   {
    "fecha": "2026-12-20",
@@ -1699,15 +1699,23 @@
    "gdelt": 0.1137,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 29
+   "feeds": 30
   },
   {
    "fecha": "2026-12-21",
    "emm": null,
    "gdelt": null,
    "fuentes": null,
+   "chatmap": 0,
+   "feeds": 32
+  },
+  {
+   "fecha": "2026-12-22",
+   "emm": null,
+   "gdelt": null,
+   "fuentes": null,
    "chatmap": null,
-   "feeds": 18
+   "feeds": 22
   }
  ],
  "entregas": [
@@ -8008,7 +8016,7 @@
    }
   },
   "criterio": "Cada edificio se cuenta una vez. Dos puntos de servicios distintos a menos de 20 m son el mismo edificio; dos puntos del mismo servicio, nunca. No se suman las cifras de dos satélites sobre el mismo municipio ni se elige la mayor.",
-  "generado": "2026-12-21"
+  "generado": "2026-12-22"
  },
  "citizen": {
   "chatmap_total": 1056,
