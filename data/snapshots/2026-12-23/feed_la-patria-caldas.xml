@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="https://www.lapatria.com/">
+  <channel>
+    <title>La Patria</title>
+    <link>https://www.lapatria.com/</link>
+    <description><![CDATA[]]></description>
+    <language>es</language>
+        <pubDate>Wed, 23 Dec 26 06:00:00 -0500</pubDate>
+<item>
+  <title>VENTA LOTES</title>
+  <link>https://www.lapatria.com/clasificados/venta-lotes-2</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;VENTA LOTES&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-04-22T08:27:38-05:00" title="Miércoles, Abril 22, 2026 - 08:27" class="datetime"&gt;Mié, 22/04/2026 - 08:27&lt;/time&gt;
+&lt;/span&gt;
+
+  &lt;div class="field field--name-field-lp-price field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Precio&lt;/div&gt;
+              &lt;div class="field__item"&gt;4.500.000.000&lt;/div&gt;
+          &lt;/div&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=81819&amp;amp;2=bookmark&amp;amp;3=rss" token="Tub1nbbQ8uBXraJbv5OadmdavOhMp2LKhGj_OTW6GX0"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3363" hreflang="es"&gt;Inmuebles&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-lp-subtitle field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Subtítulo&lt;/div&gt;
+              &lt;div class="field__item"&gt;A 5 KM DE ZONA FRANCA LA VIRGINIA &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;3122612255&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 22 Apr 2026 13:27:38 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">81819 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Portada 23 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/portada-23-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Portada 23 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/4553" typeof="schema:Person" property="schema:name" datatype&gt;Mariana Marín&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-23T06:00:00-05:00" title="Miércoles, Diciembre 23, 2026 - 06:00" class="datetime"&gt;Mié, 23/12/2026 - 06:00&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=100444&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="TVpB2wsiVWtW7-VX7O_eKfeBgx-WRiMlRE0xkrg6GMw"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/Portada%2023%20de%20diciembre%20del%202026.jpg" width="600" height="782" alt="Portada 23 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Portada 23 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+          <dc:creator>Mariana Marín</dc:creator>
+          <guid isPermaLink="false">100444 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Lucía Quintero celebró su Primera Comunión: sus padres le expresaron su amor y felicitaciones</title>
+  <link>https://www.lapatria.com/galerias/lucia-quintero-celebro-su-primera-comunion-sus-padres-le-expresaron-su-amor-y</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Lucía Quintero celebró su Primera Comunión: sus padres le expresaron su amor y felicitaciones&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-23T00:00:00-05:00" title="Miércoles, Diciembre 23, 2026 - 00:00" class="datetime"&gt;Mié, 23/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Foto | Cortesía | LA PATRIA&lt;br&gt;Lucía Quintero Rodríguez recibió su Primera Comunión el pasado 13 de diciembre. Sus padres la felicitan por este logro en su vida.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/lucia-quintero-celebro-su-primera-comunion-sus-padres-le-expresaron-su-amor-y" data-a2a-title="Lucía Quintero celebró su Primera Comunión: sus padres le expresaron su amor y felicitaciones"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Flucia-quintero-celebro-su-primera-comunion-sus-padres-le-expresaron-su-amor-y&amp;amp;title=Luc%C3%ADa%20Quintero%20celebr%C3%B3%20su%20Primera%20Comuni%C3%B3n%3A%20sus%20padres%20le%20expresaron%20su%20amor%20y%20felicitaciones"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100423 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Daniel Betancur se graduó como técnico en diseño gráfico digital en Manizales y recibió reconocimiento a la mejor práctica empresarial de su programa</title>
+  <link>https://www.lapatria.com/galerias/daniel-betancur-se-graduo-como-tecnico-en-diseno-grafico-digital-en-manizales-y-recibio</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Daniel Betancur se graduó como técnico en diseño gráfico digital en Manizales y recibió reconocimiento a la mejor práctica empresarial de su programa&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-23T00:00:00-05:00" title="Miércoles, Diciembre 23, 2026 - 00:00" class="datetime"&gt;Mié, 23/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Foto | Cortesía | LA PATRIA&lt;br&gt;Daniel Fernando Betancur Castañeda recibió su título como técnico laboral en diseño gráfico digital de Unitécnica. También recibió el reconocimiento el mérito a la mejor práctica empresarial de su programa en el 2026-2.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/daniel-betancur-se-graduo-como-tecnico-en-diseno-grafico-digital-en-manizales-y-recibio" data-a2a-title="Daniel Betancur se graduó como técnico en diseño gráfico digital en Manizales y recibió reconocimiento a la mejor práctica empresarial de su programa"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fdaniel-betancur-se-graduo-como-tecnico-en-diseno-grafico-digital-en-manizales-y-recibio&amp;amp;title=Daniel%20Betancur%20se%20gradu%C3%B3%20como%20t%C3%A9cnico%20en%20dise%C3%B1o%20gr%C3%A1fico%20digital%20en%20Manizales%20y%20recibi%C3%B3%20reconocimiento%20a%20la%20mejor%20pr%C3%A1ctica%20empresarial%20de%20su%20programa"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100421 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Un almuerzo en La Florida reunió a excompañeras de la promoción de 1986 del colegio Nuestra Señora de Los Ángeles</title>
+  <link>https://www.lapatria.com/galerias/un-almuerzo-en-la-florida-reunio-excompaneras-de-la-promocion-de-1986-del-colegio-nuestra</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Un almuerzo en La Florida reunió a excompañeras de la promoción de 1986 del colegio Nuestra Señora de Los Ángeles&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-23T00:00:00-05:00" title="Miércoles, Diciembre 23, 2026 - 00:00" class="datetime"&gt;Mié, 23/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Foto | Argemiro Idárraga | LA PATRIA&lt;br&gt;Adriana Cárdenas, Claudia Pineda, Nora Elena Giraldo,Patricia Orrego, Clara Matilde Naranjo,Margarita Valencia, Ángela María Ruiz ,Lina M. Lopez, Janet Márquez, Patricia Gallego y Luz Estela Paipilla.&lt;/p&gt;&lt;p&gt;En el restaurante El Patio, en La Florida, excompañeras de la promoción de 1986 del colegio Nuestra Señora de Los Ángeles se reunieron para compartir una comida.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/un-almuerzo-en-la-florida-reunio-excompaneras-de-la-promocion-de-1986-del-colegio-nuestra" data-a2a-title="Un almuerzo en La Florida reunió a excompañeras de la promoción de 1986 del colegio Nuestra Señora de Los Ángeles"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Fun-almuerzo-en-la-florida-reunio-excompaneras-de-la-promocion-de-1986-del-colegio-nuestra&amp;amp;title=Un%20almuerzo%20en%20La%20Florida%20reuni%C3%B3%20a%20excompa%C3%B1eras%20de%20la%20promoci%C3%B3n%20de%201986%20del%20colegio%20Nuestra%20Se%C3%B1ora%20de%20Los%20%C3%81ngeles"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100420 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Falleció Rogelio Ramírez Cárdenas, un hombre que sirvió a la comunidad de San Bartolomé, en Pácora</title>
+  <link>https://www.lapatria.com/galerias/fallecio-rogelio-ramirez-cardenas-un-hombre-que-sirvio-la-comunidad-de-san-bartolome-en</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Falleció Rogelio Ramírez Cárdenas, un hombre que sirvió a la comunidad de San Bartolomé, en Pácora&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/26" typeof="schema:Person" property="schema:name" datatype&gt;wilson.gonzalez&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-23T00:00:00-05:00" title="Miércoles, Diciembre 23, 2026 - 00:00" class="datetime"&gt;Mié, 23/12/2026 - 00:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Foto | LA PATRIA&lt;br&gt;Rogelio Ramírez Cárdenas falleció esta semana en Manizales. En el corregimiento de San Bartolomé, Pácora, lamentaron su partida y destacaron su servicio a la comunidad. Sus exequias se hicieron el pasado lunes en la capital caldense.&lt;/p&gt;&lt;/div&gt;
+      &lt;span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.lapatria.com/galerias/fallecio-rogelio-ramirez-cardenas-un-hombre-que-sirvio-la-comunidad-de-san-bartolome-en" data-a2a-title="Falleció Rogelio Ramírez Cárdenas, un hombre que sirvió a la comunidad de San Bartolomé, en Pácora"&gt;&lt;a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Fwww.lapatria.com%2Fgalerias%2Ffallecio-rogelio-ramirez-cardenas-un-hombre-que-sirvio-la-comunidad-de-san-bartolome-en&amp;amp;title=Falleci%C3%B3%20Rogelio%20Ram%C3%ADrez%20C%C3%A1rdenas%2C%20un%20hombre%20que%20sirvi%C3%B3%20a%20la%20comunidad%20de%20San%20Bartolom%C3%A9%2C%20en%20P%C3%A1cora"&gt;&lt;/a&gt;&lt;a class="a2a_button_facebook"&gt;&lt;/a&gt;&lt;a class="a2a_button_whatsapp"&gt;&lt;/a&gt;&lt;a class="a2a_button_x"&gt;&lt;/a&gt;&lt;a class="a2a_button_linkedin"&gt;&lt;/a&gt;&lt;a class="a2a_button_email"&gt;&lt;/a&gt;&lt;/span&gt;
+</description>
+  <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+          <dc:creator>wilson.gonzalez</dc:creator>
+          <guid isPermaLink="false">100418 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>Papel Salmón 19 de diciembre del 2026</title>
+  <link>https://www.lapatria.com/publicacion/papel-salmon-19-de-diciembre-del-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Papel Salmón 19 de diciembre del 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/65" typeof="schema:Person" property="schema:name" datatype&gt;Luis David Patiño&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-22T11:24:59-05:00" title="Martes, Diciembre 22, 2026 - 11:24" class="datetime"&gt;Mar, 22/12/2026 - 11:24&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="Drupal\node\NodeViewBuilder::renderLinks" arguments="0=100382&amp;amp;1=rss&amp;amp;2=es&amp;amp;3=&amp;amp;4" token="LdQPvUf8kWqyNxXjPjmQDoWSUSSVMT5GFpAim_JDXdY"&gt;&lt;/drupal-render-placeholder&gt;
+            &lt;div class="field field--name-field-imagen-principal field--type-image field--label-hidden field__item"&gt;  &lt;img loading="lazy" src="https://www.lapatria.com/sites/default/files/portadas/2026-12/Portada%20PAPEL%20SALMON%20DICIEMBRE%2019%20-%202026.jpg" width="450" height="586" alt="Papel Salmón 19 de diciembre del 2026" typeof="foaf:Image" class="img-fluid"&gt;
+
+&lt;/div&gt;
+      
+  &lt;div class="clearfix text-formatted field field--name-field-metadescripcion field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Metadescripción&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Papel Salmón 19 de diciembre del 2026&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 16:24:59 +0000</pubDate>
+          <dc:creator>Luis David Patiño</dc:creator>
+          <guid isPermaLink="false">100382 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>animales</title>
+  <link>https://www.lapatria.com/clasificados/animales</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;animales&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-22T09:52:00-05:00" title="Martes, Diciembre 22, 2026 - 09:52" class="datetime"&gt;Mar, 22/12/2026 - 09:52&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=100376&amp;amp;2=bookmark&amp;amp;3=rss" token="DH6iQK0L0Hk-7224E2iNImxzKgkqXXMBJt7qKtFGVDk"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3454" hreflang="es"&gt;animales&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;318-3517677&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 14:52:00 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">100376 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>EMPLEO </title>
+  <link>https://www.lapatria.com/clasificados/empleo-141</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EMPLEO &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-22T09:50:54-05:00" title="Martes, Diciembre 22, 2026 - 09:50" class="datetime"&gt;Mar, 22/12/2026 - 09:50&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=100375&amp;amp;2=bookmark&amp;amp;3=rss" token="IZuiDMulUDkpOJLAEwK3dRCWmgixPRMRglWhczh6cXQ"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3366" hreflang="es"&gt;Empleos&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;321-7692425&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 14:50:54 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">100375 at https://www.lapatria.com</guid>
+          </item>
+<item>
+  <title>EMPLEO </title>
+  <link>https://www.lapatria.com/clasificados/empleo-140</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EMPLEO &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang about="https://www.lapatria.com/user/64" typeof="schema:Person" property="schema:name" datatype&gt;clasificadoslp&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-22T09:46:09-05:00" title="Martes, Diciembre 22, 2026 - 09:46" class="datetime"&gt;Mar, 22/12/2026 - 09:46&lt;/time&gt;
+&lt;/span&gt;
+&lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=node&amp;amp;1=100374&amp;amp;2=bookmark&amp;amp;3=rss" token="SlMAJtrqXy6dZHohDToGHpLMVF_x_cs74JQw89cm8J4"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;div class="field field--name-field-categoria-clasificados field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoría de clasificados&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="https://www.lapatria.com/taxonomy/term/3366" hreflang="es"&gt;Empleos&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-phone-contact field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Celular de contacto&lt;/div&gt;
+              &lt;div class="field__item"&gt;310-4974993&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-activar-whatsapp field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Activar Whatsapp&lt;/div&gt;
+              &lt;div class="field__item"&gt;Off&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 14:46:09 +0000</pubDate>
+          <dc:creator>clasificadoslp</dc:creator>
+          <guid isPermaLink="false">100374 at https://www.lapatria.com</guid>
+          </item>
+</channel>
+</rss>
