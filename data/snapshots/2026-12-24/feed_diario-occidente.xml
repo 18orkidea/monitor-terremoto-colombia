@@ -1,0 +1,567 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Diario Occidente</title>
+	<atom:link href="https://occidente.co/feed/" rel="self" type="application/rss+xml" />
+	<link>https://occidente.co/</link>
+	<description>Noticias de Cali, Valle y Colombia.</description>
+	<lastBuildDate>Thu, 24 Dec 2026 13:00:00 +0000</lastBuildDate>
+	<language>es-CO</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1</generator>
+
+<image>
+	<url>https://occidente.co/wp-content/uploads/2024/06/cropped-ico-occide-32x32.png</url>
+	<title>Diario Occidente</title>
+	<link>https://occidente.co/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>GPT-Ada videojuegos: OpenAI crea juegos en dos semanas</title>
+		<link>https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/</link>
+					<comments>https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Tecnología]]></category>
+		<category><![CDATA[Inteligencia Artificial]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447639</guid>
+
+					<description><![CDATA[<p>Un equipo pequeño puede pasar de una idea a un prototipo jugable en días, en lugar de dedicar semanas a desarrollar una sola opción. Esa es la capacidad que OpenAI mostró con GPT-Ada videojuegos, un modelo de inteligencia artificial usado para crear dos experiencias en apenas dos semanas. La compañía presentó un juego basado en...</p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/">GPT-Ada videojuegos: OpenAI crea juegos en dos semanas</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Un equipo pequeño puede pasar de una idea a un prototipo jugable en días, en lugar de dedicar semanas a desarrollar una sola opción. Esa es la capacidad que OpenAI mostró con <strong>GPT-Ada videojuegos</strong>, un modelo de inteligencia artificial usado para crear dos experiencias en apenas dos semanas.</p>
+</p>
+<p>La compañía presentó un juego basado en la próxima película animada CRITTERZ y otro título original, Bite Size Town. La demostración busca mostrar cómo la IA puede apoyar tareas que normalmente requieren trabajo especializado en diseño, animación, escenarios y física dentro de un videojuego.</p>
+</p>
+<h2>GPT-Ada videojuegos: qué anunció OpenAI</h2>
+</p>
+<p>OpenAI anunció el 21 de diciembre de 2026 que ofrecerá acceso anticipado a GPT-Ada mediante su programa Voyager, dirigido a empresas y organizaciones de investigación seleccionadas. Según la compañía, el modelo puede crear mundos tridimensionales editables y apoyar parte del trabajo técnico, mientras los artistas mantienen control sobre personajes, movimientos, iluminación y apariencia.</p>
+</p>
+<p>Para probar sus posibilidades, OpenAI colaboró con Native Foreign y Amersia, responsables de CRITTERZ. A partir de escenas y arte conceptual de la producción, el equipo recreó la isla de la historia en Unreal Engine, un programa para desarrollar videojuegos en tres dimensiones. También convirtió a Skye, la protagonista, en un personaje controlable.</p>
+</p>
+<p>El modelo generó elementos como geometría, texturas, materiales y animaciones. Además, ayudó a construir el paisaje, la respuesta de la vegetación al paso del personaje y la física de un planeador. El prototipo de CRITTERZ se completó en cerca de dos semanas con participación de los realizadores.</p>
+</p>
+<p>En paralelo, OpenAI creó Bite Size Town desde cero en Unreal Engine 5.9. El juego propone comenzar como una engrapadora pequeña que puede morder objetos y crecer hasta partir una casa. El equipo probó decenas de prototipos antes de elegir esa idea.</p>
+</p>
+<h2>Cambios prácticos para creadores y jugadores</h2>
+</p>
+<h3>Más ideas pueden probarse antes de decidir</h3>
+</p>
+<p>Los equipos pueden construir versiones tempranas de varias mecánicas durante una misma tarde y comparar cuál resulta más divertida. Esto reduce el tiempo invertido en desarrollar una sola propuesta antes de saber si funciona. Para los jugadores, el resultado podría ser una mayor variedad de conceptos probados durante la producción.</p>
+</p>
+<h3>Películas y juegos pueden avanzar a la vez</h3>
+</p>
+<p>La experiencia con CRITTERZ plantea la posibilidad de desarrollar un juego mientras una película todavía está en producción. Así, personajes, escenarios e historias podrían aportar ideas a ambos proyectos. Los cineastas también pueden observar cómo se comporta su mundo cuando una persona lo explora desde la perspectiva de un jugador.</p>
+</p>
+<h3>Entornos con más objetos interactivos</h3>
+</p>
+<p>En Bite Size Town, GPT-Ada ayudó a crear objetos que se rompen en piezas con texturas y propiedades propias. OpenAI indicó que un pato de madera, con fragmentos y animación, tomó cuatro horas de trabajo junto al modelo, y que aplicaron ese nivel de detalle a cerca de 600 objetos distintos. Esto puede facilitar mundos donde más elementos respondan a las acciones del jugador.</p>
+</p>
+<p>Un modelo tridimensional es la representación digital de un objeto con volumen. Para que un elemento se rompa de forma creíble, no basta con mostrar su exterior: también deben existir piezas internas, superficies, materiales y reglas para que reaccionen al movimiento. Ese trabajo suele demandar tiempo de artistas y especialistas.</p>
+</p>
+<h2>Lo que aún falta por confirmar</h2>
+</p>
+<p>Los dos juegos presentados son avances de investigación. OpenAI advierte que el rendimiento puede variar y que CRITTERZ podría no ejecutarse en todos los dispositivos. Su archivo tiene un tamaño aproximado de 1,8 GB.</p>
+</p>
+<p>Bite Size Town todavía no está disponible para Mac ni Windows. La compañía prevé que funcione en Windows 11 y macOS 14 o posteriores, pero no informó una fecha de lanzamiento. Tampoco detalló cuándo GPT-Ada llegará a un público más amplio, pues Voyager ofrece acceso inicial solo a entidades seleccionadas.</p>
+</p>
+<p>La demostración no elimina la participación humana: artistas y desarrolladores siguen definiendo referencias, instrucciones, correcciones y decisiones creativas. La utilidad del sistema dependerá de cómo se integre en los procesos de cada estudio.</p>
+</p>
+<p>El anuncio refleja una tendencia hacia herramientas que acortan la distancia entre una idea visual y una experiencia interactiva. Para estudios de juegos y animación, el reto será aprovechar esa rapidez sin perder el control creativo sobre sus obras.</p>
+</p>
+<h3>Por qué importa</h3>
+</p>
+<p><strong>Usuarios:</strong> Podrían encontrar juegos con más ideas y entornos interactivos.</p>
+</p>
+<p><strong>Negocio:</strong> Los estudios pueden probar prototipos y reutilizar recursos entre películas y juegos.</p>
+</p>
+<p><strong>Industria:</strong> La IA acelera tareas de diseño, animación y creación de escenarios tridimensionales.</p>
+</p>
+<h3>Nota de Transparencia</h3>
+</p>
+<p>Esta nota fue generada 100% con IA. La fuente fue aprobada por <span style="color: #00bfa5;"><strong><a style="color: #00bfa5;" href="https://occidente.co/" target="_blank" rel="noopener">Diario Occidente</a></strong></span> y el contenido final fue revisado por un miembro del equipo de redacción.</p>
+</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2025/08/Sello-IA.jpg" alt="Sello IA"></p>
+</p>
+<p></p>
+</p>
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750"></a></p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/">GPT-Ada videojuegos: OpenAI crea juegos en dos semanas</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Tenga en cuenta los horarios de los bancos en fin de año</title>
+		<link>https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/</link>
+					<comments>https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 03:22:29 +0000</pubDate>
+				<category><![CDATA[Empresario]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447705</guid>
+
+					<description><![CDATA[<p>Las principales entidades financieras del país anunciaron cambios en sus horarios de atención presencial durante Navidad y Año Nuevo. En Cali, algunas sucursales tendrán jornadas reducidas los días 28, 29 y 30 de diciembre. Quienes tengan pendientes diligencias bancarias, pagos de créditos, consignaciones, retiros de dinero o trámites que requieran atención presencial deberán programarlos con...</p>
+<p>The post <a href="https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/">Tenga en cuenta los horarios de los bancos en fin de año</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Las principales entidades financieras del país anunciaron cambios en sus horarios de atención presencial durante Navidad y Año Nuevo.</p>
+<p>En Cali, algunas sucursales tendrán jornadas reducidas los días 28, 29 y 30 de diciembre.</p>
+<p>Quienes tengan pendientes diligencias bancarias, pagos de créditos, consignaciones, retiros de dinero o trámites que requieran atención presencial deberán programarlos con anticipación, debido a las modificaciones en los horarios de funcionamiento de las entidades financieras durante los últimos días de 2026.</p>
+<p>La mayoría de los bancos tendrá jornadas reducidas el jueves 24 de diciembre y suspenderá la atención presencial durante los festivos del 25 de diciembre y el 1 de enero de 2027.</p>
+<p>Asimismo, varias entidades anunciaron el cierre de sus oficinas el jueves 31 de diciembre.</p>
+<p>En Cali, la celebración de la Feria también tendrá incidencia sobre los horarios de atención de algunas entidades bancarias.</p>
+<h3>Bancolombia</h3>
+<p>24 de diciembre: de 8:30 a. m. a 2:00 p. m.</p>
+<p>25 de diciembre: no habrá servicio.</p>
+<p>26 de diciembre: atención en las sucursales que habitualmente abren los sábados.</p>
+<p>28, 29 y 30 de diciembre: horario habitual en el país, excepto en Cali, donde la atención será de 8:30 a. m. a 1:00 p. m.</p>
+<p>31 de diciembre y 1 de enero: oficinas cerradas.</p>
+<p>2 de enero: atención en las sucursales con jornada sabatina.</p>
+<h3>Davivienda</h3>
+<p>El 24 de diciembre, las oficinas de jornada continua atenderán de 9:00 a. m. a 1:00 p. m., mientras que las de doble jornada funcionarán de 8:00 a. m. a 12:00 m.</p>
+<p>En Cali, las sucursales cobijadas por la programación especial de la Feria atenderán de 8:00 a. m. a 1:00 p. m. los días 24, 28, 29 y 30 de diciembre.</p>
+<p>No habrá servicio presencial el 25 y 31 de diciembre ni el 1 de enero.</p>
+<h3>Banco de Bogotá</h3>
+<p>El 24 de diciembre prestará servicio hasta la 1:00 p. m. El 30 de diciembre no habrá jornada extendida y las oficinas permanecerán cerradas el 25 y 31 de diciembre y el 1 de enero.</p>
+<h3>BBVA</h3>
+<p>El 24 de diciembre atenderá hasta la 1:00 p. m. El 30 de diciembre funcionará en su horario habitual, mientras que el 25 y 31 de diciembre y el 1 de enero no habrá atención presencial.</p>
+<h3>Banco de Occidente</h3>
+<p>El 24 de diciembre tendrá jornada continua hasta la 1:00 p. m. No habrá atención presencial el 25 y 31 de diciembre ni el 1 de enero. Las oficinas con jornada sabatina prestarán servicio el 26 de diciembre y el 2 de enero.</p>
+<h3>Banco Agrario</h3>
+<p>El 24 de diciembre atenderá de 8:00 a. m. a 12:00 m. Las oficinas que habitualmente funcionan de martes a sábado no abrirán el 26 de diciembre y compensarán esta jornada el lunes 28.</p>
+<p>El 30 de diciembre será el último día de atención presencial del año, en los horarios habituales.</p>
+<h3>Banco Caja Social y AV Villas</h3>
+<p>Ambas entidades anunciaron atención hasta la 1:00 p. m. el 24 de diciembre.</p>
+<p>En el caso de AV Villas, también se ha reportado el cierre de la jornada a esa hora el 30 de diciembre.</p>
+<p>Respecto al 31 de diciembre, existen diferencias entre los horarios publicados por algunos medios de comunicación, por lo que se recomienda consultar directamente con estas entidades antes de desplazarse.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/">Tenga en cuenta los horarios de los bancos en fin de año</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Feria de Cali: diez recomendaciones para disfrutar la fiesta sin gastar de más</title>
+		<link>https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/</link>
+					<comments>https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 03:19:04 +0000</pubDate>
+				<category><![CDATA[Empresario]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447702</guid>
+
+					<description><![CDATA[<p>La alimentación, el transporte, las entradas a eventos y el consumo de licor pueden terminar desequilibrando las finanzas personales. Planificar los gastos permitirá disfrutar de la celebración sin comenzar enero con problemas económicos. La Feria de Cali es una de las temporadas más esperadas del año, pero también una de las que puede generar mayores...</p>
+<p>The post <a href="https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/">Feria de Cali: diez recomendaciones para disfrutar la fiesta sin gastar de más</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>La alimentación, el transporte, las entradas a eventos y el consumo de licor pueden terminar desequilibrando las finanzas personales.</p>
+<p>Planificar los gastos permitirá disfrutar de la celebración sin comenzar enero con problemas económicos.</p>
+<p>La Feria de Cali es una de las temporadas más esperadas del año, pero también una de las que puede generar mayores gastos para los hogares.</p>
+<p>Las reuniones con amigos, los conciertos, las fiestas, las salidas a restaurantes y las compras de última hora pueden convertirse en un dolor de cabeza financiero si no se establecen límites.</p>
+<p>Disfrutar de la Feria no necesariamente implica gastar grandes cantidades de dinero.</p>
+<p>La clave está en organizar los recursos disponibles, identificar las prioridades y evitar que la emoción del momento termine imponiéndose sobre las decisiones económicas.</p>
+<p>Estas son diez recomendaciones para disfrutar de las festividades sin comprometer las finanzas personales.</p>
+<h3>1. Establezca un presupuesto para toda la Feria</h3>
+<p>Antes de comenzar las celebraciones, determine cuánto dinero puede destinar a entretenimiento sin afectar el pago de las obligaciones de enero. Divida ese presupuesto entre los días que planea salir e incluya gastos de alimentación, transporte, entradas y bebidas.</p>
+<p>No considere la totalidad de la prima de diciembre como dinero disponible para las festividades.</p>
+<h3>2. Aproveche los eventos gratuitos</h3>
+<p>La programación de la Feria de Cali suele incluir actividades culturales, encuentros musicales y espectáculos de acceso gratuito.</p>
+<p>Consulte la agenda oficial y combine estas alternativas con los eventos pagos que realmente le interesan.</p>
+<p>No es necesario asistir a todas las fiestas para disfrutar de la celebración.</p>
+<h3>3. Compare los precios antes de consumir</h3>
+<p>Durante la temporada ferial, algunos establecimientos pueden manejar precios diferentes a los habituales.</p>
+<p>Consulte las cartas, pregunte por los valores de las bebidas y verifique si existen consumos mínimos, cobros por ingreso o servicios adicionales.</p>
+<p>Evite ordenar productos sin conocer previamente su precio.</p>
+<h3>4. Controle el gasto en licor</h3>
+<p>El consumo de bebidas alcohólicas puede representar uno de los mayores gastos durante la Feria. Establezca un límite antes de salir, alterne las bebidas alcohólicas con agua y evite comprar rondas por compromiso social.</p>
+<p>Además de proteger su bolsillo, moderar el consumo contribuye a reducir los riesgos asociados a las celebraciones.</p>
+<h3>5. Organice el transporte con anticipación</h3>
+<p>La alta demanda de transporte durante los eventos masivos puede incrementar las tarifas de las plataformas de movilidad. Compartir los costos con amigos, consultar alternativas de transporte público y planificar los desplazamientos puede generar ahorros importantes.</p>
+<p>Reserve siempre dinero suficiente para regresar a casa de manera segura.</p>
+<p>6. Evite endeudarse para celebrar<br />
+Financiar conciertos, comidas y fiestas con tarjetas de crédito a varias cuotas significa seguir pagando durante meses por experiencias que duran unas pocas horas.</p>
+<p>Si utiliza una tarjeta de crédito, procure hacerlo dentro de su presupuesto y pagar el saldo completo oportunamente para evitar intereses.</p>
+<h3>7. No se deje llevar por la presión social</h3>
+<p>Uno de los principales enemigos del presupuesto durante las festividades es la necesidad de seguir el ritmo de gasto de otras personas.</p>
+<p>No todos tienen los mismos ingresos ni las mismas responsabilidades económicas.</p>
+<p>Aprender a rechazar un plan que supera sus posibilidades también es una forma de cuidar sus finanzas.</p>
+<h3>8. Compre las entradas por canales autorizados</h3>
+<p>Además de exponerse a posibles estafas, adquirir entradas a través de revendedores puede significar pagar valores considerablemente superiores a los oficiales.</p>
+<p>Verifique la autenticidad de las plataformas de venta y desconfíe de las ofertas sospechosamente económicas.</p>
+<h3>9. Revise diariamente cuánto ha gastado</h3>
+<p>Los pequeños gastos acumulados pueden terminar representando una suma considerable.</p>
+<p>Una bebida, un refrigerio, un desplazamiento adicional o una compra impulsiva pueden desequilibrar el presupuesto.</p>
+<p>Revise diariamente sus movimientos bancarios y ajuste los planes siguientes si ha superado el monto previsto.</p>
+<h3>10. Recuerde que después de la Feria llega enero</h3>
+<p>El inicio del año trae consigo obligaciones como matrículas escolares, arriendos, servicios públicos, créditos, impuestos y gastos familiares.</p>
+<p>Separar anticipadamente el dinero destinado a estas responsabilidades evitará que unos días de celebración se conviertan en varias semanas de dificultades económicas.</p>
+<p>La mejor manera de disfrutar la Feria de Cali es hacerlo con tranquilidad, sin que cada salida represente una preocupación financiera.</p>
+<p>La fiesta termina en diciembre, pero las consecuencias de gastar por encima de las posibilidades pueden acompañar a los hogares durante buena parte del año siguiente.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/">Feria de Cali: diez recomendaciones para disfrutar la fiesta sin gastar de más</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Fortalecen estrategias para prevenir el reclutamiento de niños y adolescentes en Cali</title>
+		<link>https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/</link>
+					<comments>https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 02:09:06 +0000</pubDate>
+				<category><![CDATA[Cali]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447698</guid>
+
+					<description><![CDATA[<p>Más de 12.000 personas participaron entre 2024 y 2026 en las actividades de la estrategia ‘Mambrú no va a la guerra’, una de las iniciativas de la Alcaldía de Cali para prevenir el reclutamiento, uso y utilización de niños y adolescentes por parte de grupos armados y estructuras delincuenciales. Los resultados fueron presentados durante la...</p>
+<p>The post <a href="https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/">Fortalecen estrategias para prevenir el reclutamiento de niños y adolescentes en Cali</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Más de 12.000 personas participaron entre 2024 y 2026 en las actividades de la estrategia ‘Mambrú no va a la guerra’, una de las iniciativas de la Alcaldía de Cali para prevenir el reclutamiento, uso y utilización de niños y adolescentes por parte de grupos armados y estructuras delincuenciales</strong>.</p>
+<p>Los resultados fueron presentados durante la cuarta sesión del Consejo Municipal de Política Social (Compos), liderada por el alcalde Alejandro Eder y coordinada por la Secretaría de Bienestar Social.</p>
+<p>El encuentro contó con la participación de representantes de los Consejos Consultivos de Niños, Niñas y Adolescentes, quienes conocieron las acciones institucionales y expusieron sus inquietudes sobre los riesgos que enfrentan en sus comunidades.</p>
+<p><strong>La secretaria de Bienestar Social, Nigeria Rentería Lozano, destacó</strong> la importancia de incorporar las perspectivas de esta población en la formulación de políticas públicas.</p>
+<p>“<em>Esa mirada nos ayuda a orientar acciones y políticas públicas que respondan a sus realidades</em>”,<strong> señaló la funcionaria</strong>.</p>
+<h2>Prevención del reclutamiento en instituciones educativas</h2>
+<p>La estrategia ‘Mambrú no va a la guerra’, liderada por la Subsecretaría de Atención Integral a Víctimas, llegó a 12.008 personas entre 2024 y 2026.</p>
+<p>Durante este último año desarrolló actividades en 16 instituciones educativas de Cali, donde sensibilizó a 4.680 estudiantes.</p>
+<p>Mediante actividades pedagógicas, deportivas y comunitarias, la iniciativa busca prevenir el reclutamiento forzado y promover la construcción de proyectos de vida alejados de la violencia.</p>
+<p>El programa también contempla la socialización de las rutas de atención y los servicios institucionales disponibles para la protección de esta población.</p>
+<p>Por otra parte, el programa Familia y Niñez desarrolló la campaña ‘Siempre de la Mano’, cuyos talleres de sensibilización sobre autoprotección, identificación de riesgos y fortalecimiento de entornos seguros llegaron a más de 370 personas.</p>
+<h3>Prevención de la trata de personas y otras vulneraciones</h3>
+<p>La Secretaría de Paz y Cultura Ciudadana reportó la formación de 942 jóvenes y adolescentes en prevención de vulneraciones a los derechos humanos, entre ellas el reclutamiento, la trata de personas y la desaparición.</p>
+<p>A estas actividades se suman las jornadas de sensibilización de la campaña ‘Si sabes contar, no cuentes conmigo’ y los ejercicios pedagógicos realizados en diferentes territorios de Cali.</p>
+<p>Durante la sesión también se revisó el funcionamiento de la Ruta de Prevención en Protección y del Equipo de Acción Inmediata (EAI), instancia encargada de articular la respuesta institucional cuando se identifican amenazas concretas contra niños y adolescentes.</p>
+<h4>Niños y adolescentes plantean sus preocupaciones</h4>
+<p>Los representantes de los Consejos Consultivos también expusieron otras problemáticas que afectan a esta población, entre ellas la salud mental.</p>
+<p><strong>Jeffrey Carvajal, integrante de estos consejos, señaló</strong> la necesidad de prestar mayor atención al bienestar emocional de los niños y adolescentes.</p>
+<p>“<em>La salud mental, por ejemplo, es un tema al que debemos prestarle mucha atención, porque cualquier señal de riesgo debe ser escuchada</em>”, <strong>manifestó</strong>.</p>
+<p>Por su parte, Harold Santiago Gómez, representante del Consejo Consultivo de Niños, Niñas y Adolescentes de Pance, destacó la posibilidad de conocer los avances institucionales y participar en las discusiones sobre las necesidades de sus comunidades.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/">Fortalecen estrategias para prevenir el reclutamiento de niños y adolescentes en Cali</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>El Jaragual, un viaje por la memoria, las voces y el legado de la salsa</title>
+		<link>https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/</link>
+					<comments>https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 01:27:03 +0000</pubDate>
+				<category><![CDATA[Tendencias]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447695</guid>
+
+					<description><![CDATA[<p>Todo está listo para una nueva edición de El Jaragual, el escenario íntimo y temático del Encuentro de Melómanos y Coleccionistas 2026. Del 26 al 30 de diciembre, amantes de la música, investigadores, escritores, periodistas, músicos, productores y comunicadores se reunirán en una programación que incluye charlas musicalizadas, lanzamientos de libros y conversatorios. Serán cinco...</p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/">El Jaragual, un viaje por la memoria, las voces y el legado de la salsa</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Todo está listo para una nueva edición de El Jaragual, el escenario íntimo y temático del Encuentro de Melómanos y Coleccionistas 2026.</p>
+<p>Del 26 al 30 de diciembre, amantes de la música, investigadores, escritores, periodistas, músicos, productores y comunicadores se reunirán en una programación que incluye charlas musicalizadas, lanzamientos de libros y conversatorios.</p>
+<p>Serán cinco días para recorrer distintas épocas y expresiones de nuestra cultura musical, acercarse a sus protagonistas y descubrir las historias que siguen alimentando la memoria salsera de Cali y el mundo.</p>
+<h2>Una historia que comenzó en 2013</h2>
+<p>El nombre El Jaragual proviene de una palabra puertorriqueña que designa un espacio rural o campesino, una parcela o granja donde el jíbaro boricua cultiva la tierra, cría sus animales y levanta su familia.</p>
+<p>La expresión también fue recreada en la canción popular de Felipe Rosario Goyco, «<strong><em>Don Felo</em></strong>», e inmortalizada por el sonero mayor Ismael Rivera.</p>
+<p>El espacio académico nació en 2023 dentro de la Institución Universitaria Escuela Nacional del Deporte, como evolución de las charlas musicalizadas y los conversatorios que desde 2013 hacían parte de la programación del Encuentro de Melómanos y Coleccionistas.</p>
+<p>Aquellas conversaciones con escritores, músicos y otros protagonistas de la cultura salsera se realizaban durante una hora en el mismo espacio del Encuentro.</p>
+<p>El interés del público por conocer más sobre la música y sus historias impulsó la creación de un escenario propio, cubierto e íntimo, donde fuera posible escuchar y conversar con mayor tranquilidad, más allá de la rumba y la audición musical.</p>
+<p>María Claudia Giraldo, presentadora de El Jaragual, recuerda cómo se fue gestando esta iniciativa y la acogida que ha tenido desde su primera edición.</p>
+<p>«<strong><em>E</em><em>l mismo público empezó a pedir que ampliáramos ese espacio. También necesitábamos un lugar donde pudiéramos escuchar y conversar de una manera más íntima. Así nació El Jaragual y se convirtió rápidamente en un encuentro muy querido. La gente asiste todos los días porque quiere saber más de música, de los escritores, de las producciones que se están haciendo, de los libros que salen, de los coleccionistas, los invitados y los músicos. Quienes quieren profundizar en la música encuentran aquí ese lugar</em></strong>».</p>
+<p><strong>Para Paola Gómez, coordinadora de El Jaragual, esta edición también representa una oportunidad para reconocer el camino recorrido y a quienes han hecho posible la historia del Encuentro</strong>.</p>
+<p>«<em>Quienes amamos esta ciudad y su relación entrañable con la música reconocemos en Gary Domínguez, director del Encuentro de Melómanos, el empeño por mantener viva esta cultura, así como el de tantas y tantos que han aportado desde distintas orillas. Esta edición del evento será un viaje por la melomanía, el guaguancó, las letras de Tite Curet Alonso, Andrés Caicedo, las mujeres melómanas, entre tantos personajes, libros y tesoros musicales que nos recuerdan cuánto hemos construido alrededor de la salsa</em>», <strong>expresa</strong>.</p>
+<p>Gerardo Quintero, director del noticiero 90 Minutos y miembro del comité de Melómanos y Coleccionistas, destaca los temas que harán parte de esta edición y extiende la invitación a los asistentes.</p>
+<p>«<em>Este año tendremos conversaciones alrededor de la musicalidad caleña, nuevos libros, lanzamientos y también sobre lo que viene para la salsa de Cali. Los invito a participar y acompañarnos del 26 al 30 de diciembre, todas las tardes, en la Escuela Nacional del Deporte, justo detrás del escenario mayor del Encuentro</em>».</p>
+<h3>Cinco días para encontrarnos con nuestra cultura musical</h3>
+<p><strong>Sábado 26 de diciembre | SON 35: celebración del Encuentro</strong></p>
+<p>3:00 p. m. Bienvenida institucional y apertura del evento.</p>
+<p>3:10 p. m. El origen y crecimiento del Encuentro de Melómanos. Invitados: Luz Adriana Latorre y Luis Guillermo Restrepo. Modera: Paola Gómez.</p>
+<p>4:00 p. m. Periodismo caleño y melomanía. Invitados: Fabio Larrahondo y Ossiel Villada. Modera: Nhora Alejandra Tovar.</p>
+<p>5:00 p. m. Guaguancó: versos y vida. Invitado: Junior Pantoja. Modera: Laura Sotelo.<br />
+Domingo 27 de diciembre | Cien años de Tite Curet Alonso</p>
+<p>3:00 p. m. El Tite que yo conocí. Invitados: Gary Domínguez y Medardo Arias. Modera: María Claudia Giraldo.</p>
+<p>4:00 p. m. Tite Curet y Brasil: letras comunes, canciones exitosas. Invitado: Elliam García. Modera: Wilmer Zambrano.</p>
+<p>5:00 p. m. Tite, el poeta de la salsa, la conciencia y la verdad. Invitado: Wilson Eberto Mina. Modera: Libardo Córdoba.</p>
+<h3>Lunes 28 de diciembre</h3>
+<p>3:00 p. m. Homenaje a la salsa en Cali: Recordando la obra de Andrés Caicedo ¡Que viva la música!. Invitada: Ángela Rosa Giraldo. Modera: Luis Carlos Bermeo.</p>
+<p>4:00 p. m. La Palabra de Univalle: homenaje a Umberto Valverde. Música, Literatura y Periodismo. Invitado: Darío Henao. Modera: Gustavo Bueno.</p>
+<p>5:00 p. m. Con alma y nombre de mujer: Melómanas ellas en su salsa, memorias de un recorrido musical.</p>
+<p><strong>Invitada:</strong> Francy Elena Molina. Modera: Nancy Faride Arias.</p>
+<h2>Martes 29 de diciembre</h2>
+<p>3:00 p. m. Vieja Guardia: La vieja guardia, una salsa bien bailada. Invitado: Alfredo Caicedo. Modera: Alberto Narváez Rebellón.</p>
+<p>4:00 p. m. Homenaje a Edgar Hernán Arce. Invitado: Edgar Hernán Arce. Modera: Mario Lozada.</p>
+<p>5:00 p. m. La primera revista de salsa en Colombia y los libros de Rafa Quintero. Invitado: Rafael Quintero. Modera: Jhonatan Zambrano.</p>
+<h3>Miércoles 30 de diciembre</h3>
+<p>3:00 p. m. Salsa del barrio: Las letras salseras de la San Buenaventura. Invitados: Jaime Villafañe y Harold Viafara. Modera: Kike Escobar.</p>
+<p>4:00 p. m. Antología de la literatura salsera en Cali. Invitado: Pablo Emilio del Valle. Modera: Orlando Montenegro.</p>
+<p>5:00 p. m. De Lavoe, Ecuajey y otros tesoros de la crónica salsera. Conversan: Alejandro Aguirre y Gerardo Quintero. Modera: Paola Gómez.</p>
+<p>La Carpa Académica El Jaragual cuenta con la producción de Jorge Marmolejo, la presentación estará a cargo de Nhora Alejandra Tovar el 26 de diciembre y de María Claudia Giraldo del 27 al 30 de diciembre.</p>
+<p>Los dj David Sánchez y Einar Criollo comparten el equipo. La invitación está abierta a todas las personas que quieran acercarse a la salsa desde sus historias, sus protagonistas y sus múltiples expresiones.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/">El Jaragual, un viaje por la memoria, las voces y el legado de la salsa</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Polémica por promoción de licores de otros departamento en buses del MIO</title>
+		<link>https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/</link>
+					<comments>https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 01:20:25 +0000</pubDate>
+				<category><![CDATA[Cali]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447692</guid>
+
+					<description><![CDATA[<p>La publicidad del Aguardiente Antioqueño y Aguardiente Amarillo en los buses del MIO generó una controversia entre concejales de Cali, quienes cuestionaron el respaldo de la Administración Distrital a la Industria de Licores del Valle durante la temporada decembrina. A la discusión se sumó la gobernadora Dilian Francisca Toro, quien solicitó a los alcaldes del...</p>
+<p>The post <a href="https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/">Polémica por promoción de licores de otros departamento en buses del MIO</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>La publicidad del Aguardiente Antioqueño y Aguardiente Amarillo en los buses del MIO generó una controversia entre concejales de Cali, quienes cuestionaron el respaldo de la Administración Distrital a la Industria de Licores del Valle durante la temporada decembrina.</p>
+<p>A la discusión se sumó la gobernadora Dilian Francisca Toro, quien solicitó a los alcaldes del departamento promover los productos de la empresa vallecaucana durante sus ferias y festividades.</p>
+<p><strong>El debate surgió durante la plenaria del Concejo de Cali del 22 de diciembre, cuando los cabildantes Sergio Mauricio Zamora Betancur, Alexandra Hernández Cedeño y María del Carmen Londoño Sanna manifestaron su preocupación por la presencia de marcas de otros departamentos en diferentes espacios de la ciudad, especialmente en vísperas de la Feria de Cali</strong>.</p>
+<p>Zamora Betancur anunció que solicitó formalmente al presidente de Metrocali información detallada sobre los contratos que permiten la publicidad de estos aguardientes en los vehículos del sistema de transporte masivo, con el propósito de exigir su suspensión.</p>
+<p>Además, cuestionó la responsabilidad del alcalde como integrante de la junta directiva de la entidad.</p>
+<p>“<em>No es en contra del aguardiente Antioqueño o del Amarillo, es en contra de nuestros gobernantes</em>”, <strong>manifestó el concejal, quien también señaló la instalación de carpas de otras marcas en sectores como el Parque de las Piedras, junto al CAM, y el barrio Obrero</strong>.</p>
+<p><strong>Por su parte, Alexandra Hernández Cedeño pidió</strong> seguir el ejemplo de otras regiones que promueven su producción local e invitó a los organizadores de eventos privados a priorizar la oferta de la empresa departamental.</p>
+<p>Los concejales también relacionaron la importancia de estas rentas con las necesidades de recuperación del territorio tras el terremoto del 10 de agosto.</p>
+<h3>Gobernadora se pronunció</h3>
+<p><strong>Frente a la controversia, la gobernadora del Valle del Cauca, Dilian Francisca Toro, manifestó a través de su cuenta de X que la defensa de la Industria de Licores del Valle debe involucrar tanto a la ciudadanía como a las administraciones municipales</strong>.</p>
+<p>“<em>Cali, como capital del departamento, no puede ni debe ser la excepción. Aquí cabemos todos, todas las marcas y todos los productos de Colombia, pero también tenemos que tener claro algo: el dueño de casa es el aguardiente Blanco del Valle</em>”,<strong> expresó la mandataria</strong>.</p>
+<p>Toro recordó que en 2024 lideró la defensa del monopolio rentístico de los departamentos sobre los licores, durante una discusión ante la Corte Constitucional.</p>
+<p>En ese momento, según indicó, advirtió sobre las posibles repercusiones para las finanzas territoriales y las industrias departamentales.</p>
+<p>La gobernadora sostuvo que el respaldo a la licorera no responde únicamente a un interés comercial, sino también a la generación de recursos para la salud y la educación, así como a la conservación de las tradiciones y la identidad vallecaucana.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/">Polémica por promoción de licores de otros departamento en buses del MIO</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Reinstalan escultura de Celia Cruz en Cali y se reabre el debate por su parecido con la cantante</title>
+		<link>https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/</link>
+					<comments>https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 01:09:02 +0000</pubDate>
+				<category><![CDATA[Cali]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447689</guid>
+
+					<description><![CDATA[<p>La escultura de Celia Cruz regresó al barrio Obrero de Cali después de someterse a varios ajustes en sus rasgos faciales. Su reinstalación abrió nuevamente el debate sobre el parecido de la obra con la cantante cubana y si las modificaciones lograron mejorar su apariencia. El pasado 29 de octubre, la Alcaldía de Cali anunció...</p>
+<p>The post <a href="https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/">Reinstalan escultura de Celia Cruz en Cali y se reabre el debate por su parecido con la cantante</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>La escultura de Celia Cruz regresó al barrio Obrero de Cali después de someterse a varios ajustes en sus rasgos faciales.</p>
+<p>Su reinstalación abrió nuevamente el debate sobre el parecido de la obra con la cantante cubana y si las modificaciones lograron mejorar su apariencia.</p>
+<p>El pasado 29 de octubre, la Alcaldía de Cali anunció el retiro temporal de la figura tras la polémica que generó su presentación el 24 de octubre.</p>
+<p>En ese momento, ciudadanos cuestionaron la similitud de las esculturas con los artistas homenajeados, situación que llevó a su autora, Rosana Lombana, a realizar modificaciones en la representación de la artista.</p>
+<p>La escultura de Celia Cruz forma parte del proyecto integral de transformación urbana y cultural del barrio Obrero, que comprende 13 figuras de referentes musicales de la salsa, más de 3.000 metros cuadrados de murales y cerca de 2.000 metros cuadrados de fachadas intervenidas.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/">Reinstalan escultura de Celia Cruz en Cali y se reabre el debate por su parecido con la cantante</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Nuevo Salsódromo, Día de la Solidaridad y regreso del Festival de Orquestas: así será la Feria del canto a la vida</title>
+		<link>https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/</link>
+					<comments>https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 00:52:02 +0000</pubDate>
+				<category><![CDATA[Cali]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447686</guid>
+
+					<description><![CDATA[<p>Cali llega a su Feria 69 con el sentimiento de una ciudad que se levanta. Bajo el concepto ‘Un canto a la vida’, la edición de este año es un homenaje a lo que somos como caleños, a la música como forma de encontrarnos y de contar quiénes somos. Ese canto a la vida se...</p>
+<p>The post <a href="https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/">Nuevo Salsódromo, Día de la Solidaridad y regreso del Festival de Orquestas: así será la Feria del canto a la vida</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Cali llega a su Feria 69 con el sentimiento de una ciudad que se levanta.</p>
+<p>Bajo el concepto ‘Un canto a la vida’, la edición de este año es un homenaje a lo que somos como caleños, a la música como forma de encontrarnos y de contar quiénes somos.</p>
+<p>Ese canto a la vida se vive en toda Cali del 25 al 30 de diciembre, más de 54 eventos gratuitos llegarán a las 22 comunas y los 15 corregimientos, en una Feria descentralizada que saca la fiesta de los escenarios de siempre y la lleva a las calles, a los barrios y a la gente.</p>
+<p>Las novedades de esta edición responden a esa apuesta.</p>
+<p><strong>Así lo explicó Felipe Salcedo Vacca, gerente de Corfecali:</strong> “<em>vamos a tener una feria descentralizada que llega a las 22 comunas y a los 15 corregimientos. Importante que nos acompañen en estos eventos novedosos</em>”.</p>
+<h2>Salsódromo con nuevo formato</h2>
+<p>El 25 de diciembre la Feria abrirá en dos momentos. De 2:00 p. m. a 6:00 p. m., el desfile gratuito recorrerá 800 metros de la calle 5, entre las carreras 24 y 36, con 61 escuelas nuevas y más de 2.500 artistas, y capacidad para 14.400 espectadores de pie.</p>
+<p>De 7:00 p. m. a 10:00 p. m., el estadio Pascual Guerrero recibirá un espectáculo con las escuelas de baile y artistas musicales, con capacidad de aforo de 30.000 personas y boletería entre $35.000 y $150.000, más el costo del servicio.</p>
+<h3>Día de la Solidaridad</h3>
+<p>Será un día para encontrarse, reafirmar la identidad y el sentido de pertenencia, y también para darle vitrina y mercado a los emprendedores locales.</p>
+<p>El 26 de diciembre, de 10:00 a. m. a 10:00 p. m., el Monumento a la Solidaridad acogerá una jornada gratuita. Se estima la asistencia de 1.500 personas fluctuantes.</p>
+<h4>Aguelulos en el barrio Obrero</h4>
+<p><strong>Antes de los grandes escenarios, la fiesta caleña se armaba en la esquina:</strong> un equipo de sonido, una nevera con hielo, los vecinos con sus sillas en el andén y la música haciendo de pregonero.</p>
+<p>Eso eran los aguelulos de antes, y eso volverá a ser el Obrero durante dos días, el barrio donde se presentó esta Feria.</p>
+<p>Quien llegue encontrará baile, charla larga y abuelos enseñándoles a los nietos cómo se goza de verdad.</p>
+<h4>Carnaval de Cali Viejo</h4>
+<p>El 28 de diciembre, de 2:00 p. m. a 6:00 p. m., 2.300 artistas y 40 comparsas locales recorrerán un kilómetro de la calle 25, entre la Autopista Suroriental y la carrera 10, bajo el concepto “<em>Cali, ciudad eterna donde la naturaleza escribe, la cultura recuerda y la gente continúa la historia</em>”. <strong>La entrada es gratuita</strong>.</p>
+<h3>Regresa el Festival de Orquestas</h3>
+<p>El 29 y 30 de diciembre, desde las 6:00 p. m., la calle 25 volverá a sonar con orquestas emergentes y consolidadas, escogidas entre 542 postulaciones.</p>
+<p>La entrada es gratuita y se esperan 30.000 personas fluctuantes.</p>
+<p>La programación se complementa con el Festival de Melómanos y Coleccionistas, del 26 al 30 de diciembre en las Canchas Panamericanas, la programación de Borondos y otras sorpresas.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/">Nuevo Salsódromo, Día de la Solidaridad y regreso del Festival de Orquestas: así será la Feria del canto a la vida</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Lina Segura entregó regalos de Navidad a 500 niños de Tuluá</title>
+		<link>https://occidente.co/regionales/valle-del-cauca/la-navidad-que-nos-une-en-tulua-500-ninos-lina-segura/</link>
+					<comments>https://occidente.co/regionales/valle-del-cauca/la-navidad-que-nos-une-en-tulua-500-ninos-lina-segura/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 00:47:18 +0000</pubDate>
+				<category><![CDATA[Valle del Cauca]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447683</guid>
+
+					<description><![CDATA[<p>Un total de 500 niños de diferentes barrios de Tuluá recibieron regalos durante ‘La Navidad que nos Une’, una actividad que desde hace 15 años organiza la diputada del Valle del Cauca, Lina Segura, junto a su familia Equidad Segura. Los participantes fueron inscritos mediante un proceso digital que permitió conocer los regalos que deseaban...</p>
+<p>The post <a href="https://occidente.co/regionales/valle-del-cauca/la-navidad-que-nos-une-en-tulua-500-ninos-lina-segura/">Lina Segura entregó regalos de Navidad a 500 niños de Tuluá</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Un total de 500 niños de diferentes barrios de Tuluá recibieron regalos durante ‘La Navidad que nos Une’, una actividad que desde hace 15 años organiza la diputada del Valle del Cauca, Lina Segura, junto a su familia Equidad Segura</strong>.</p>
+<p>Los participantes fueron inscritos mediante un proceso digital que permitió conocer los regalos que deseaban recibir en esta Navidad.</p>
+<p>Bicicletas, muñecas, patines y patinetas hicieron parte de los obsequios entregados durante el encuentro, que también contó con la participación de las familias de los menores.</p>
+<p>Además de la entrega de regalos, la programación incluyó espacios de oración, presentaciones musicales, actividades recreativas y jornadas de integración entre los asistentes.<br />
+La celebración reunió a niños de diferentes sectores de Tuluá en torno a una programación diseñada para compartir en familia durante la temporada decembrina.</p>
+<h2>Quince años de tradición navideña</h2>
+<p>‘La Navidad que nos Une’ completó 15 años de realización en Tuluá.</p>
+<p>La iniciativa, liderada por Lina Segura y su familia, está orientada a la entrega de regalos y la realización de actividades recreativas para la población infantil del municipio durante la Navidad.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/regionales/valle-del-cauca/la-navidad-que-nos-une-en-tulua-500-ninos-lina-segura/">Lina Segura entregó regalos de Navidad a 500 niños de Tuluá</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/regionales/valle-del-cauca/la-navidad-que-nos-une-en-tulua-500-ninos-lina-segura/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Así está prevista la cabalgata privada del 25 de diciembre en el oriente de Cali</title>
+		<link>https://occidente.co/cali/cabalgata-en-el-oriente-de-cali-25-diciembre-jarillon-navarro/</link>
+					<comments>https://occidente.co/cali/cabalgata-en-el-oriente-de-cali-25-diciembre-jarillon-navarro/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 00:37:49 +0000</pubDate>
+				<category><![CDATA[Cali]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447681</guid>
+
+					<description><![CDATA[<p>Los organizadores de la cabalgata prevista para el próximo 25 de diciembre en el oriente de Cali aclararon que la actividad tendrá carácter privado y estará dirigida exclusivamente a integrantes de su comunidad caballista. El encuentro, promovido por La Herradura Real y Rancho Imperio, no forma parte de la programación oficial de la Feria de...</p>
+<p>The post <a href="https://occidente.co/cali/cabalgata-en-el-oriente-de-cali-25-diciembre-jarillon-navarro/">Así está prevista la cabalgata privada del 25 de diciembre en el oriente de Cali</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Los organizadores de la cabalgata prevista para el próximo 25 de diciembre en el oriente de Cali aclararon que la actividad tendrá carácter privado y estará dirigida exclusivamente a integrantes de su comunidad caballista.</p>
+<p><strong>El encuentro, promovido por La Herradura Real y Rancho Imperio, no forma parte de la programación oficial de la Feria de Cali ni pretende convertirse en una convocatoria multitudinaria, eplicó uno de los propietarios en diálogo con el <span style="color: #03bfa5;"><a style="color: #03bfa5;" href="http://occidente.co" target="_blank" rel="noopener">Diario Occidente</a></span></strong>.</p>
+<p>De acuerdo con el representante de La Herradura Real, esta iniciativa se desarrolla desde hace aproximadamente cinco años como una tradición navideña entre personas que comparten su afición por los equinos.</p>
+<p>Su propósito, señaló, es fortalecer la integración familiar y los lazos de amistad entre propietarios, copropietarios y allegados.</p>
+<p>“<em>Esto se trata de una salida solamente de propietarios y copropietarios equinos de La Herradura Real</em>”, <strong>explicó</strong>.</p>
+<p>El entrevistado manifestó que los responsables del encuentro no buscan generar controversias ni desconocer las disposiciones de las autoridades distritales.</p>
+<p>Por el contrario, indicó que su intención es conservar una costumbre en la que participan esposos, hijos, hermanos y amigos.</p>
+<p>“<em>Aquí el único compromiso que tenemos es pasar un día 25 de diciembre en familia y en familia caballista</em>”, <strong>expresó</strong>.</p>
+<p>Respecto a la promoción de bebidas alcohólicas, el organizador explicó que las instalaciones cuentan con una fonda cuyo uso del suelo, según aseguró, permite la comercialización y el consumo de licor.</p>
+<p>También señaló que existen normas internas para el desarrollo de la jornada y reiteró que esta no corresponde a un evento abierto a toda la ciudadanía.</p>
+<h3>Recorrido y participación</h3>
+<p>La salida ecuestre está prevista para las 2:00 p. m. del 25 de diciembre.</p>
+<p>Los participantes partirán desde las instalaciones del establecimiento, recorrerán el sector del jarillón de Navarro y regresarán al mismo punto.</p>
+<p>El representante aseguró que el desplazamiento no contempla restricciones de movilidad ni busca intervenir las principales vías de la comuna 21 de Cali.</p>
+<p>“<em>Nuestra intención no es generar obstáculos en la vía ni afectar la movilidad de los ciudadanos ni realizar cierres viales</em>”, <strong>manifestó el organizador, quien reconoció que los organizadores no tienen competencia para ordenar este tipo de restricciones</strong>.</p>
+<p>Además, sostuvo que atenderán las disposiciones que establezcan las autoridades correspondientes.</p>
+<p><strong>Sobre las condiciones de participación, explicó</strong> que los asistentes deberán actuar con responsabilidad, respetar las normas de convivencia y evitar comportamientos que comprometan su seguridad, la de terceros o la integridad de los animales.</p>
+<p>“<em>No estamos realizando una convocatoria a toda la ciudadanía</em>”, puntualizó.</p>
+<p>El empresario también aseguró que su establecimiento cuenta con la documentación comercial y de funcionamiento al día, entre ella el registro ante la Cámara de Comercio y el uso del suelo.</p>
+<p>No obstante, durante la entrevista no precisó si existe una autorización específica para realizar el recorrido ecuestre.</p>
+<h4>Bienestar de los caballos</h4>
+<p>En materia de protección animal, el representante de La Herradura Real sostuvo que la responsabilidad de los propietarios comprende aspectos como la alimentación, el alojamiento, la atención médica y el descanso de los ejemplares.</p>
+<p>“<em>Nuestro amor por los caballos no se limita solamente a montarlos</em>”, <strong>afirmó, al explicar los cuidados que requieren los equinos</strong>.</p>
+<p>Entre las medidas previstas para el 25 de diciembre mencionó la revisión de las condiciones físicas y de hidratación de cada ejemplar antes de la salida.</p>
+<p>Durante el desplazamiento, indicó que deberán garantizarse pausas de descanso, acceso a agua y acciones encaminadas a evitar esfuerzos físicos excesivos.</p>
+<p>Al finalizar el recorrido, los responsables deberán proporcionar alimentación, hidratación y reposo a los animales, así como verificar su estado de salud y gestionar una valoración veterinaria cuando presenten síntomas de agotamiento o alguna afectación.</p>
+<p>“<em>No toleramos ninguna manifestación de maltrato animal</em>”, <strong>aseguró el entrevistado</strong>.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/cali/cabalgata-en-el-oriente-de-cali-25-diciembre-jarillon-navarro/">Así está prevista la cabalgata privada del 25 de diciembre en el oriente de Cali</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/cali/cabalgata-en-el-oriente-de-cali-25-diciembre-jarillon-navarro/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Henry Fiol, el Jibarito de Nueva York, llega a Cali con la esencia de la música antillana</title>
+		<link>https://occidente.co/secciones/tendencias/henry-fiol-en-cali-feria-de-cali-2026-tienda-vieja-cantina/</link>
+					<comments>https://occidente.co/secciones/tendencias/henry-fiol-en-cali-feria-de-cali-2026-tienda-vieja-cantina/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 00:33:58 +0000</pubDate>
+				<category><![CDATA[Tendencias]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447677</guid>
+
+					<description><![CDATA[<p>Hay artistas que no necesitan estar de moda para permanecer vigentes, porque su música ha logrado trascender generaciones y convertirse en parte de la identidad cultural de ciudades que, como Cali, han hecho de la salsa una manera de entender y disfrutar la vida. Henry Fiol pertenece a esa categoría de músicos. Su voz, su...</p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/henry-fiol-en-cali-feria-de-cali-2026-tienda-vieja-cantina/">Henry Fiol, el Jibarito de Nueva York, llega a Cali con la esencia de la música antillana</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Hay artistas que no necesitan estar de moda para permanecer vigentes, porque su música ha logrado trascender generaciones y convertirse en parte de la identidad cultural de ciudades que, como Cali, han hecho de la salsa una manera de entender y disfrutar la vida</strong>.</p>
+<p>Henry Fiol pertenece a esa categoría de músicos. Su voz, su particular estilo interpretativo y su profunda conexión con el son cubano lo han convertido en uno de los referentes de la salsa de vieja guardia, esa que los melómanos escuchan con especial atención y los bailadores reconocen desde los primeros acordes.</p>
+<p>El próximo martes 29 de diciembre, el artista se presentará en la Casa de la Cerveza, como parte de la programación de Tienda Vieja Cantina durante la edición número 69 de la Feria de Cali.</p>
+<h2>Un neoyorquino con alma antillana</h2>
+<p>Nacido en Nueva York, Henry Fiol encontró en la música cubana una fuente de inspiración que terminaría definiendo su identidad artística.</p>
+<p>Su propuesta musical conserva la influencia del son, la importancia de la percusión y esa particular manera de interpretar las canciones en la que el sabor tiene tanto protagonismo como la voz.</p>
+<p>Conocido como el Jibarito de Nueva York, Fiol ha construido una trayectoria que refleja el encuentro cultural entre los sonidos del Caribe y la escena musical neoyorquina.</p>
+<p>Su paso por la agrupación Saoco y su posterior carrera como solista le permitieron desarrollar un estilo propio, alejado de las fórmulas comerciales y profundamente conectado con las raíces de la música afrolatina.</p>
+<p>Además de cantante y compositor, Fiol ha cultivado su faceta como artista plástico, una sensibilidad que también se ha visto reflejada en el diseño de algunas de sus portadas discográficas.</p>
+<h3>Las canciones que conquistaron a Cali</h3>
+<p>«<em>La juma de ayer»</em>, «<em>Oriente</em>», «<em>Ahora me da pena</em>», «<em>Mala suerte</em>» y «<em>Zúmbale</em>» son algunos de los títulos que han encontrado un lugar privilegiado entre los coleccionistas y melómanos caleños.</p>
+<p>Son canciones que han acompañado encuentros de amigos, jornadas de baile, tertulias musicales y largas conversaciones alrededor de los acetatos, en una ciudad donde la salsa no solamente se escucha, sino que se estudia, se colecciona y se comparte.</p>
+<p>La conexión de Henry Fiol con el público caleño también tiene mucho que ver con esa capacidad que tiene la ciudad para reconocer propuestas musicales que conservan la autenticidad de los sonidos antillanos.</p>
+<h4>Una noche para los verdaderos amantes de la salsa</h4>
+<p>En medio de una Feria de Cali que reúne diferentes géneros y propuestas musicales, la presentación de Henry Fiol representa una oportunidad para reencontrarse con los sonidos que contribuyeron a construir la identidad salsera de la ciudad.</p>
+<p>Será una cita para quienes disfrutan apreciando la riqueza de los instrumentos, reconociendo los coros, siguiendo el ritmo de las congas y descubriendo los detalles musicales que hacen de cada interpretación una experiencia diferente.</p>
+<p>También será una oportunidad para que las nuevas generaciones conozcan en directo a uno de esos artistas cuyo legado ayuda a comprender por qué Cali desarrolló una relación tan especial con la música antillana.</p>
+<p><strong>Porque escuchar a Henry Fiol es mucho más que asistir a un concierto:</strong> es reencontrarse con una época, con una manera de bailar y con una tradición musical que continúa viva en la capital vallecaucana.</p>
+<p><em><strong>Lugar:</strong> Tienda Vieja Cantina. Información: 315 984 5839.</em></p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/henry-fiol-en-cali-feria-de-cali-2026-tienda-vieja-cantina/">Henry Fiol, el Jibarito de Nueva York, llega a Cali con la esencia de la música antillana</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tendencias/henry-fiol-en-cali-feria-de-cali-2026-tienda-vieja-cantina/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
