@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Diario Occidente</title>
+	<atom:link href="https://occidente.co/feed/" rel="self" type="application/rss+xml" />
+	<link>https://occidente.co/</link>
+	<description>Noticias de Cali, Valle y Colombia.</description>
+	<lastBuildDate>Sat, 26 Dec 2026 02:30:00 +0000</lastBuildDate>
+	<language>es-CO</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1</generator>
+
+<image>
+	<url>https://occidente.co/wp-content/uploads/2024/06/cropped-ico-occide-32x32.png</url>
+	<title>Diario Occidente</title>
+	<link>https://occidente.co/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Alexa para compras se integra con Instinct en EE. UU.</title>
+		<link>https://occidente.co/secciones/tecnologia/alexa-para-compras/</link>
+					<comments>https://occidente.co/secciones/tecnologia/alexa-para-compras/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 02:30:00 +0000</pubDate>
+				<category><![CDATA[Tecnología]]></category>
+		<category><![CDATA[Inteligencia Artificial]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447643</guid>
+
+					<description><![CDATA[<p>Una persona que busca zapatillas para correr o ingredientes para una receta podrá recibir sugerencias de productos de Amazon sin salir de su conversación con Instinct. La nueva función conecta a este asistente personal de inteligencia artificial con Alexa para compras, el servicio de Amazon orientado a recomendar y evaluar artículos. La experiencia ya está...</p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/alexa-para-compras/">Alexa para compras se integra con Instinct en EE. UU.</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Una persona que busca zapatillas para correr o ingredientes para una receta podrá recibir sugerencias de productos de Amazon sin salir de su conversación con Instinct. La nueva función conecta a este asistente personal de inteligencia artificial con <strong>Alexa para compras</strong>, el servicio de Amazon orientado a recomendar y evaluar artículos.</p>
+</p>
+<p>La experiencia ya está disponible para los usuarios de Instinct en Estados Unidos a través de iMessage y mensajes RCS. No exige configurar el servicio ni vincular una cuenta de Amazon para recibir recomendaciones, aunque la compra final se realiza en la aplicación o el sitio web de Amazon.</p>
+</p>
+<h2>Alexa para compras se integra con Instinct</h2>
+</p>
+<p>Amazon e Instinct anunciaron el 21 de diciembre de 2026 una alianza para facilitar las búsquedas de productos mediante conversaciones con inteligencia artificial. Instinct es un asistente personal para tareas cotidianas que puede considerar las necesidades y preferencias de cada usuario al momento de sugerir artículos.</p>
+</p>
+<p>Cuando una conversación pasa al terreno de las compras, Instinct podrá mostrar recomendaciones obtenidas de la tienda de Amazon mediante las capacidades de Alexa para compras. Amazon señala que su catálogo reúne cientos de millones de productos, con precios cotidianos y opciones de entrega rápida.</p>
+</p>
+<p>La conexión funciona mediante una conversación entre agentes, es decir, un intercambio de información entre los sistemas de inteligencia artificial de ambas compañías. Para hacerlo posible usan el Protocolo de Contexto de Modelo para Compras de Amazon, una tecnología que permite a Instinct solicitar resultados de la tienda sin que la persona deba iniciar sesión en Amazon para recibir sugerencias.</p>
+</p>
+<p>La relevancia del anuncio está en que une una conversación personal con un proceso de compra. Así, las recomendaciones pueden responder no solo a una búsqueda puntual, sino al contexto compartido por el usuario con Instinct, como su presupuesto, preferencias o actividad que está organizando.</p>
+</p>
+<h2>Cambios prácticos para quienes usan Instinct</h2>
+</p>
+<h3>Recomendaciones según necesidades personales</h3>
+</p>
+<p>La herramienta puede ayudar a encontrar productos de Amazon a partir de datos compartidos durante la conversación. Por ejemplo, ante la preparación de una primera maratón, Instinct puede considerar el calendario de entrenamiento, el presupuesto, compras previas y preferencias para orientar la búsqueda de calzado deportivo.</p>
+</p>
+<h3>Menos pasos para explorar el catálogo</h3>
+</p>
+<p>Los usuarios de iMessage y RCS pueden indicar a Instinct dónde prefieren comprar, y el asistente recordará esa preferencia en conversaciones actuales y futuras. No necesitan enlazar una cuenta de Amazon. También podrán pedir que se sustituyan o eliminen productos mientras organizan su búsqueda.</p>
+</p>
+<h3>Compra segura dentro de Amazon</h3>
+</p>
+<p>La recomendación no completa automáticamente una compra. Desde la conversación, la persona puede pasar a la aplicación o al sitio web de Amazon para revisar detalles, precios y productos complementarios. Quienes hayan iniciado sesión en su cuenta podrán finalizar el pago directamente en Amazon.</p>
+</p>
+<p>El funcionamiento puede aplicarse también a compras ligadas a una tarea cotidiana. Amazon plantea el caso de alguien que solicita recetas de tarta de manzana: Instinct puede ofrecer opciones y ayudar a encontrar ingredientes disponibles en Amazon según el código postal del usuario.</p>
+</p>
+<h2>Lo que aún queda por confirmar</h2>
+</p>
+<p>El anuncio limita esta experiencia a los usuarios de Instinct en Estados Unidos y a las conversaciones por iMessage y RCS. Amazon no informó una fecha de llegada a otros países, idiomas o plataformas de mensajería.</p>
+</p>
+<p>Tampoco se detallaron las categorías de productos que estarán disponibles en cada recomendación ni las condiciones de entrega para cada artículo. La disponibilidad de ingredientes, productos y opciones de compra dependerá de lo que Amazon pueda ofrecer en la ubicación del usuario.</p>
+</p>
+<p>Las personas sin cuenta de Amazon pueden descubrir productos mediante Instinct, pero la información divulgada indica que la compra segura y directa dentro de Amazon corresponde a los clientes que están conectados a su cuenta. La empresa no precisó alternativas de pago para quienes no la tengan.</p>
+</p>
+<p>La alianza refleja el avance de los asistentes de inteligencia artificial desde la búsqueda de información hacia tareas concretas, como comparar productos y preparar una compra. En este caso, la conversación se convierte en la puerta de entrada al catálogo de Amazon, mientras la decisión final y el pago permanecen en su plataforma.</p>
+</p>
+<h3>Por qué importa</h3>
+</p>
+<p><strong>Usuarios:</strong> Reciben recomendaciones de Amazon desde Instinct sin configurar cuentas.</p>
+</p>
+<p><strong>Negocio:</strong> Amazon acerca su catálogo a conversaciones de compra personalizadas.</p>
+</p>
+<p><strong>Industria:</strong> La alianza impulsa asistentes de IA conectados para orientar decisiones de compra.</p>
+</p>
+<h3>Nota de Transparencia</h3>
+</p>
+<p>Esta nota fue generada 100% con IA. La fuente fue aprobada por <span style="color: #00bfa5;"><strong><a style="color: #00bfa5;" href="https://occidente.co/" target="_blank" rel="noopener">Diario Occidente</a></strong></span> y el contenido final fue revisado por un miembro del equipo de redacción.</p>
+</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2025/08/Sello-IA.jpg" alt="Sello IA"></p>
+</p>
+<p></p>
+</p>
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750"></a></p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/alexa-para-compras/">Alexa para compras se integra con Instinct en EE. UU.</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tecnologia/alexa-para-compras/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>GPT-Ada en física: avances sobre el universo</title>
+		<link>https://occidente.co/secciones/tecnologia/gpt-ada-en-fisica/</link>
+					<comments>https://occidente.co/secciones/tecnologia/gpt-ada-en-fisica/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
+				<category><![CDATA[Tecnología]]></category>
+		<category><![CDATA[Inteligencia Artificial]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447637</guid>
+
+					<description><![CDATA[<p>Entender por qué el universo se expande cada vez más rápido o cómo interactúan las partículas de la materia podría requerir cálculos que hoy siguen siendo muy difíciles. Dos nuevos trabajos científicos muestran que GPT-Ada en física ayudó a investigadores a avanzar en esos retos, aunque sus resultados todavía están en etapa de prepublicación. OpenAI...</p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/gpt-ada-en-fisica/">GPT-Ada en física: avances sobre el universo</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Entender por qué el universo se expande cada vez más rápido o cómo interactúan las partículas de la materia podría requerir cálculos que hoy siguen siendo muy difíciles. Dos nuevos trabajos científicos muestran que <strong>GPT-Ada en física</strong> ayudó a investigadores a avanzar en esos retos, aunque sus resultados todavía están en etapa de prepublicación.</p>
+</p>
+<p>OpenAI informó el 21 de diciembre de 2026 que físicos usaron este modelo de inteligencia artificial para desarrollar un modelo más simple de expansión acelerada del universo y una propuesta para simular partículas fundamentales en tiempo real. Los estudios fueron elaborados por equipos de investigación independientes.</p>
+</p>
+<h2>GPT-Ada en física abre nuevas rutas de cálculo</h2>
+</p>
+<p>El primer trabajo fue desarrollado por G. Bruno De Luca, Eva Silverstein y Gonzalo Torroba. Su objetivo fue construir el modelo más simple hasta ahora de un universo con expansión acelerada dentro de la teoría M, una propuesta que busca unir la gravedad con la mecánica cuántica.</p>
+</p>
+<p>La expansión acelerada fue detectada en 1998 mediante el estudio de estrellas lejanas que explotaban. Desde entonces, los físicos han buscado explicar ese fenómeno sin perder la estabilidad de dimensiones adicionales que plantea la teoría M. Estas dimensiones serían espacios tan pequeños y enrollados que no pueden observarse directamente.</p>
+</p>
+<p>El nuevo modelo incorpora la fuerza de Casimir, un efecto asociado con fluctuaciones cuánticas en el vacío. Esta fuerza ayudaría a mantener estables esas dimensiones adicionales mientras las tres dimensiones conocidas se expanden. La simplicidad del planteamiento permite hacer cálculos numéricos más precisos y comprobar si el sistema volvería a equilibrarse ante pequeños cambios.</p>
+</p>
+<p>El segundo estudio, presentado por el físico Nathaniel Craig, aborda la simulación del Modelo Estándar. Esta teoría reúne las partículas fundamentales de la materia y tres de las cuatro fuerzas que actúan sobre ellas. El reto consiste en representarlas en una cuadrícula matemática sin que aparezcan partículas no deseadas que alteren el resultado.</p>
+</p>
+<h2>Qué puede cambiar para las personas</h2>
+</p>
+<h3>Investigaciones más precisas sobre el universo</h3>
+</p>
+<p>El modelo cosmológico no modifica la vida cotidiana de forma inmediata, pero ofrece una herramienta para estudiar con mayor detalle la expansión del universo. Una explicación más sólida de este fenómeno puede orientar futuras investigaciones sobre la gravedad, el espacio y el origen de las leyes físicas.</p>
+</p>
+<h3>Simulaciones que se acercan al tiempo real</h3>
+</p>
+<p>La propuesta sobre partículas busca conservar el tiempo como un parámetro continuo, como ocurre en una película y no en una imagen fija. Esto podría acercar a los científicos a simulaciones del comportamiento real de las partículas y fuerzas del Modelo Estándar.</p>
+</p>
+<h3>Apoyo de IA para tareas científicas complejas</h3>
+</p>
+<p>En ambos casos, la inteligencia artificial sirvió como apoyo para elaborar pruebas, organizar métodos y realizar cálculos. El trabajo final siguió involucrando a físicos, quienes diseñaron verificaciones y llevaron las ideas a una aplicación concreta.</p>
+</p>
+<p>Una cuadrícula o red, llamada retícula en física, permite dividir el espacio en pequeñas partes para calcular qué ocurriría en cada una. El problema aparece con partículas que tienen una propiedad llamada lateralidad o “mano”: al representar una partícula de un tipo, las reglas más simples pueden crear un acompañante no deseado.</p>
+</p>
+<p>La nueva propuesta plantea interacciones diseñadas para evitar esos acompañantes a bajas energías sin romper las leyes de fuerza requeridas. Este punto es clave porque la fuerza débil, relacionada con algunos tipos de radiactividad, distingue entre partículas de distinta lateralidad.</p>
+</p>
+<h2>Lo que aún falta por resolver</h2>
+</p>
+<p>Los dos resultados son prepublicaciones, por lo que aún deben pasar por los procesos habituales de evaluación y discusión científica. El modelo cosmológico es una vía para estudiar la expansión acelerada, pero su meta sigue siendo acercarse a una explicación del comportamiento del universo observado.</p>
+</p>
+<p>En el caso de las partículas, el estudio presenta una prueba de principio. Falta confirmar su aplicación para estudiar toda la dinámica del Modelo Estándar en tiempo real, tanto en computadores clásicos como cuánticos.</p>
+</p>
+<p>Estos trabajos reflejan una tendencia en la que los modelos de IA se usan para acelerar etapas de investigación compleja. Su aporte, según los estudios, está en ampliar la capacidad de explorar y comprobar ideas que demandan cálculos extensos.</p>
+</p>
+<h3>Por qué importa</h3>
+</p>
+<p><strong>Usuarios:</strong> Puede impulsar conocimientos científicos que expliquen mejor el universo y la materia.</p>
+</p>
+<p><strong>Negocio:</strong> Centros de investigación pueden acelerar tareas de cálculo y verificación.</p>
+</p>
+<p><strong>Industria:</strong> La física computacional gana nuevas herramientas para simulaciones avanzadas.</p>
+</p>
+<h3>Nota de Transparencia</h3>
+</p>
+<p>Esta nota fue generada 100% con IA. La fuente fue aprobada por <span style="color: #00bfa5;"><strong><a style="color: #00bfa5;" href="https://occidente.co/" target="_blank" rel="noopener">Diario Occidente</a></strong></span> y el contenido final fue revisado por un miembro del equipo de redacción.</p>
+</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2025/08/Sello-IA.jpg" alt="Sello IA"></p>
+</p>
+<p></p>
+</p>
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750"></a></p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/gpt-ada-en-fisica/">GPT-Ada en física: avances sobre el universo</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tecnologia/gpt-ada-en-fisica/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>IA en Prime Video: así cambia la experiencia</title>
+		<link>https://occidente.co/secciones/tecnologia/ia-en-prime-video/</link>
+					<comments>https://occidente.co/secciones/tecnologia/ia-en-prime-video/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 19:30:00 +0000</pubDate>
+				<category><![CDATA[Tecnología]]></category>
+		<category><![CDATA[Inteligencia Artificial]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447641</guid>
+
+					<description><![CDATA[<p>Ver una repetición deportiva desde nuevos ángulos, encontrar un producto que aparece en pantalla o recuperar una película antigua con mayor definición son algunas de las funciones que Amazon está incorporando a su plataforma. La IA en Prime Video se está usando tanto durante la reproducción como en procesos de producción audiovisual. La compañía detalló...</p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/ia-en-prime-video/">IA en Prime Video: así cambia la experiencia</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Ver una repetición deportiva desde nuevos ángulos, encontrar un producto que aparece en pantalla o recuperar una película antigua con mayor definición son algunas de las funciones que Amazon está incorporando a su plataforma. La <strong>IA en Prime Video</strong> se está usando tanto durante la reproducción como en procesos de producción audiovisual.</p>
+<p>La compañía detalló estas herramientas el 21 de diciembre de 2026. Su propuesta combina inteligencia artificial, es decir, sistemas capaces de procesar grandes volúmenes de datos para generar resultados, con revisión humana en áreas como la restauración de imagen y el desarrollo creativo.</p>
+<h2>IA en Prime Video: qué anunció Amazon y por qué es relevante</h2>
+<p>Amazon explicó que Prime Video y Amazon MGM Studios emplean inteligencia artificial desde la creación de contenidos hasta la forma en que el público los descubre y consume. El anuncio reúne funciones ya aplicadas en transmisiones deportivas, opciones de compra vinculadas a escenas y herramientas para mejorar títulos de catálogo.</p>
+<p>En deportes en vivo, la tecnología procesa imágenes y datos para ofrecer análisis visuales que antes eran difíciles de mostrar durante una emisión. En la NBA, Prime 360 utiliza varias cámaras alrededor de la cancha para crear repeticiones inmersivas. En fútbol americano, KickTrack sigue la trayectoria de los intentos de gol de campo y otra función muestra hacia dónde observa el mariscal de campo.</p>
+<p>También hay recursos para NASCAR y la Liga de Campeones. La barra Burn Bar analiza datos de cada automóvil, como consumo de combustible y posición en pista. Por su parte, Progressive Actions identifica pases y conducciones que hacen avanzar a un equipo en el campo.</p>
+<h2>Cambios prácticos para quienes usan la plataforma</h2>
+<h3>Las transmisiones deportivas muestran datos con mayor contexto</h3>
+<p>Los aficionados pueden entender mejor una jugada sin depender solo de la narración. Las gráficas explican trayectorias, posiciones o decisiones de juego. En NASCAR, por ejemplo, el sistema evalúa miles de datos por segundo para mostrar el gasto de combustible y las estrategias que pueden influir en una carrera.</p>
+<h3>Las escenas pueden convertirse en una guía de compras</h3>
+<p>Las funciones Shop the Show y Shop the Scene permiten explorar productos relacionados con series, películas y eventos deportivos. Shop the Show se consulta desde la aplicación de compras de Amazon o desde la pestaña Shop de X-Ray. Shop the Scene se sincroniza con lo que aparece en pantalla y puede activarse con el control remoto.</p>
+<h3>Películas antiguas llegan con una imagen más nítida</h3>
+<p>Más de 60 películas y series de MGM que solo estaban disponibles en definición estándar ya pueden verse en alta definición. Amazon indicó que la IA realiza el trabajo técnico y que especialistas de video revisan la precisión, consistencia y fidelidad frente al material original. Entre los títulos mencionados están la película <strong>Stolen Hours</strong>, de 1963, y episodios de <strong>Highway Patrol</strong>.</p>
+<h2>Herramientas para descubrir y producir contenidos</h2>
+<p>Prime Video también desarrolla Clips, un formato de videos cortos y personalizados para descubrir películas, series y deportes. Desde cada fragmento se puede acceder al título completo, alquilarlo o comprarlo, suscribirse, guardarlo en una lista, marcarlo o compartirlo. La experiencia continúa desplegándose para clientes móviles en Estados Unidos.</p>
+<p>En la producción, Amazon MGM Studios cuenta con una suite creativa asistida por IA construida sobre AWS. El espacio permite a equipos generar video, editar, dejar comentarios y seguir avances en tiempo real para proyectos animados y de acción real. Amazon sostiene que la creatividad humana lidera este proceso y la tecnología funciona como apoyo.</p>
+<p>Otra aplicación busca mejorar el doblaje. La tecnología de sincronización labial ajusta el movimiento de los labios de los actores al audio doblado por personas, bajo supervisión creativa. El objetivo es reducir la desconexión que puede producirse cuando imagen y diálogo no coinciden.</p>
+<h2>Lo que aún falta por confirmar</h2>
+<p>Amazon no precisó la disponibilidad por países de varias de estas funciones ni señaló en qué títulos, dispositivos o transmisiones estarán activas de forma general. Prime 360, por ejemplo, está disponible para retransmisiones seleccionadas, mientras que Clips sigue en despliegue para usuarios móviles de Estados Unidos.</p>
+<p>La compañía anticipó que más películas y series pasarán de definición estándar a alta definición en 2027, pero no divulgó una lista completa ni fechas para cada título. Tampoco detalló el alcance futuro de Shop the Scene o de las herramientas creativas fuera de los programas mencionados.</p>
+<p>La integración de IA en el entretenimiento se concentra así en tareas visibles para el público, como analizar una jugada o mejorar una imagen, y en labores internas de producción. Su alcance final dependerá de los lanzamientos y la disponibilidad que Amazon confirme para cada mercado.</p>
+<h3>Por qué importa</h3>
+<p><strong>Usuarios:</strong> Tendrán más herramientas para entender deportes, descubrir contenidos y explorar productos en pantalla.</p>
+<p><strong>Negocio:</strong> Amazon conecta reproducción, compras y producción en un mismo ecosistema.</p>
+<p><strong>Industria:</strong> Las plataformas incorporan IA como apoyo técnico bajo revisión humana.</p>
+<h3>Nota de Transparencia</h3>
+<p>Esta nota fue generada 100% con IA. La fuente fue aprobada por <span style="color: #00bfa5;"><strong><a style="color: #00bfa5;" href="https://occidente.co/" target="_blank" rel="noopener">Diario Occidente</a></strong></span> y el contenido final fue revisado por un miembro del equipo de redacción.</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2025/08/Sello-IA.jpg" alt="Sello IA"></p>
+<p></p>
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750"></a></p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/ia-en-prime-video/">IA en Prime Video: así cambia la experiencia</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tecnologia/ia-en-prime-video/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>GPT-Ada videojuegos: OpenAI crea juegos en dos semanas</title>
+		<link>https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/</link>
+					<comments>https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Tecnología]]></category>
+		<category><![CDATA[Inteligencia Artificial]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447639</guid>
+
+					<description><![CDATA[<p>Un equipo pequeño puede pasar de una idea a un prototipo jugable en días, en lugar de dedicar semanas a desarrollar una sola opción. Esa es la capacidad que OpenAI mostró con GPT-Ada videojuegos, un modelo de inteligencia artificial usado para crear dos experiencias en apenas dos semanas. La compañía presentó un juego basado en...</p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/">GPT-Ada videojuegos: OpenAI crea juegos en dos semanas</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Un equipo pequeño puede pasar de una idea a un prototipo jugable en días, en lugar de dedicar semanas a desarrollar una sola opción. Esa es la capacidad que OpenAI mostró con <strong>GPT-Ada videojuegos</strong>, un modelo de inteligencia artificial usado para crear dos experiencias en apenas dos semanas.</p>
+</p>
+<p>La compañía presentó un juego basado en la próxima película animada CRITTERZ y otro título original, Bite Size Town. La demostración busca mostrar cómo la IA puede apoyar tareas que normalmente requieren trabajo especializado en diseño, animación, escenarios y física dentro de un videojuego.</p>
+</p>
+<h2>GPT-Ada videojuegos: qué anunció OpenAI</h2>
+</p>
+<p>OpenAI anunció el 21 de diciembre de 2026 que ofrecerá acceso anticipado a GPT-Ada mediante su programa Voyager, dirigido a empresas y organizaciones de investigación seleccionadas. Según la compañía, el modelo puede crear mundos tridimensionales editables y apoyar parte del trabajo técnico, mientras los artistas mantienen control sobre personajes, movimientos, iluminación y apariencia.</p>
+</p>
+<p>Para probar sus posibilidades, OpenAI colaboró con Native Foreign y Amersia, responsables de CRITTERZ. A partir de escenas y arte conceptual de la producción, el equipo recreó la isla de la historia en Unreal Engine, un programa para desarrollar videojuegos en tres dimensiones. También convirtió a Skye, la protagonista, en un personaje controlable.</p>
+</p>
+<p>El modelo generó elementos como geometría, texturas, materiales y animaciones. Además, ayudó a construir el paisaje, la respuesta de la vegetación al paso del personaje y la física de un planeador. El prototipo de CRITTERZ se completó en cerca de dos semanas con participación de los realizadores.</p>
+</p>
+<p>En paralelo, OpenAI creó Bite Size Town desde cero en Unreal Engine 5.9. El juego propone comenzar como una engrapadora pequeña que puede morder objetos y crecer hasta partir una casa. El equipo probó decenas de prototipos antes de elegir esa idea.</p>
+</p>
+<h2>Cambios prácticos para creadores y jugadores</h2>
+</p>
+<h3>Más ideas pueden probarse antes de decidir</h3>
+</p>
+<p>Los equipos pueden construir versiones tempranas de varias mecánicas durante una misma tarde y comparar cuál resulta más divertida. Esto reduce el tiempo invertido en desarrollar una sola propuesta antes de saber si funciona. Para los jugadores, el resultado podría ser una mayor variedad de conceptos probados durante la producción.</p>
+</p>
+<h3>Películas y juegos pueden avanzar a la vez</h3>
+</p>
+<p>La experiencia con CRITTERZ plantea la posibilidad de desarrollar un juego mientras una película todavía está en producción. Así, personajes, escenarios e historias podrían aportar ideas a ambos proyectos. Los cineastas también pueden observar cómo se comporta su mundo cuando una persona lo explora desde la perspectiva de un jugador.</p>
+</p>
+<h3>Entornos con más objetos interactivos</h3>
+</p>
+<p>En Bite Size Town, GPT-Ada ayudó a crear objetos que se rompen en piezas con texturas y propiedades propias. OpenAI indicó que un pato de madera, con fragmentos y animación, tomó cuatro horas de trabajo junto al modelo, y que aplicaron ese nivel de detalle a cerca de 600 objetos distintos. Esto puede facilitar mundos donde más elementos respondan a las acciones del jugador.</p>
+</p>
+<p>Un modelo tridimensional es la representación digital de un objeto con volumen. Para que un elemento se rompa de forma creíble, no basta con mostrar su exterior: también deben existir piezas internas, superficies, materiales y reglas para que reaccionen al movimiento. Ese trabajo suele demandar tiempo de artistas y especialistas.</p>
+</p>
+<h2>Lo que aún falta por confirmar</h2>
+</p>
+<p>Los dos juegos presentados son avances de investigación. OpenAI advierte que el rendimiento puede variar y que CRITTERZ podría no ejecutarse en todos los dispositivos. Su archivo tiene un tamaño aproximado de 1,8 GB.</p>
+</p>
+<p>Bite Size Town todavía no está disponible para Mac ni Windows. La compañía prevé que funcione en Windows 11 y macOS 14 o posteriores, pero no informó una fecha de lanzamiento. Tampoco detalló cuándo GPT-Ada llegará a un público más amplio, pues Voyager ofrece acceso inicial solo a entidades seleccionadas.</p>
+</p>
+<p>La demostración no elimina la participación humana: artistas y desarrolladores siguen definiendo referencias, instrucciones, correcciones y decisiones creativas. La utilidad del sistema dependerá de cómo se integre en los procesos de cada estudio.</p>
+</p>
+<p>El anuncio refleja una tendencia hacia herramientas que acortan la distancia entre una idea visual y una experiencia interactiva. Para estudios de juegos y animación, el reto será aprovechar esa rapidez sin perder el control creativo sobre sus obras.</p>
+</p>
+<h3>Por qué importa</h3>
+</p>
+<p><strong>Usuarios:</strong> Podrían encontrar juegos con más ideas y entornos interactivos.</p>
+</p>
+<p><strong>Negocio:</strong> Los estudios pueden probar prototipos y reutilizar recursos entre películas y juegos.</p>
+</p>
+<p><strong>Industria:</strong> La IA acelera tareas de diseño, animación y creación de escenarios tridimensionales.</p>
+</p>
+<h3>Nota de Transparencia</h3>
+</p>
+<p>Esta nota fue generada 100% con IA. La fuente fue aprobada por <span style="color: #00bfa5;"><strong><a style="color: #00bfa5;" href="https://occidente.co/" target="_blank" rel="noopener">Diario Occidente</a></strong></span> y el contenido final fue revisado por un miembro del equipo de redacción.</p>
+</p>
+<p><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2025/08/Sello-IA.jpg" alt="Sello IA"></p>
+</p>
+<p></p>
+</p>
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750"></a></p>
+<p>The post <a href="https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/">GPT-Ada videojuegos: OpenAI crea juegos en dos semanas</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tecnologia/gpt-ada-videojuegos/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Tenga en cuenta los horarios de los bancos en fin de año</title>
+		<link>https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/</link>
+					<comments>https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 03:22:29 +0000</pubDate>
+				<category><![CDATA[Empresario]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447705</guid>
+
+					<description><![CDATA[<p>Las principales entidades financieras del país anunciaron cambios en sus horarios de atención presencial durante Navidad y Año Nuevo. En Cali, algunas sucursales tendrán jornadas reducidas los días 28, 29 y 30 de diciembre. Quienes tengan pendientes diligencias bancarias, pagos de créditos, consignaciones, retiros de dinero o trámites que requieran atención presencial deberán programarlos con...</p>
+<p>The post <a href="https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/">Tenga en cuenta los horarios de los bancos en fin de año</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Las principales entidades financieras del país anunciaron cambios en sus horarios de atención presencial durante Navidad y Año Nuevo.</p>
+<p>En Cali, algunas sucursales tendrán jornadas reducidas los días 28, 29 y 30 de diciembre.</p>
+<p>Quienes tengan pendientes diligencias bancarias, pagos de créditos, consignaciones, retiros de dinero o trámites que requieran atención presencial deberán programarlos con anticipación, debido a las modificaciones en los horarios de funcionamiento de las entidades financieras durante los últimos días de 2026.</p>
+<p>La mayoría de los bancos tendrá jornadas reducidas el jueves 24 de diciembre y suspenderá la atención presencial durante los festivos del 25 de diciembre y el 1 de enero de 2027.</p>
+<p>Asimismo, varias entidades anunciaron el cierre de sus oficinas el jueves 31 de diciembre.</p>
+<p>En Cali, la celebración de la Feria también tendrá incidencia sobre los horarios de atención de algunas entidades bancarias.</p>
+<h3>Bancolombia</h3>
+<p>24 de diciembre: de 8:30 a. m. a 2:00 p. m.</p>
+<p>25 de diciembre: no habrá servicio.</p>
+<p>26 de diciembre: atención en las sucursales que habitualmente abren los sábados.</p>
+<p>28, 29 y 30 de diciembre: horario habitual en el país, excepto en Cali, donde la atención será de 8:30 a. m. a 1:00 p. m.</p>
+<p>31 de diciembre y 1 de enero: oficinas cerradas.</p>
+<p>2 de enero: atención en las sucursales con jornada sabatina.</p>
+<h3>Davivienda</h3>
+<p>El 24 de diciembre, las oficinas de jornada continua atenderán de 9:00 a. m. a 1:00 p. m., mientras que las de doble jornada funcionarán de 8:00 a. m. a 12:00 m.</p>
+<p>En Cali, las sucursales cobijadas por la programación especial de la Feria atenderán de 8:00 a. m. a 1:00 p. m. los días 24, 28, 29 y 30 de diciembre.</p>
+<p>No habrá servicio presencial el 25 y 31 de diciembre ni el 1 de enero.</p>
+<h3>Banco de Bogotá</h3>
+<p>El 24 de diciembre prestará servicio hasta la 1:00 p. m. El 30 de diciembre no habrá jornada extendida y las oficinas permanecerán cerradas el 25 y 31 de diciembre y el 1 de enero.</p>
+<h3>BBVA</h3>
+<p>El 24 de diciembre atenderá hasta la 1:00 p. m. El 30 de diciembre funcionará en su horario habitual, mientras que el 25 y 31 de diciembre y el 1 de enero no habrá atención presencial.</p>
+<h3>Banco de Occidente</h3>
+<p>El 24 de diciembre tendrá jornada continua hasta la 1:00 p. m. No habrá atención presencial el 25 y 31 de diciembre ni el 1 de enero. Las oficinas con jornada sabatina prestarán servicio el 26 de diciembre y el 2 de enero.</p>
+<h3>Banco Agrario</h3>
+<p>El 24 de diciembre atenderá de 8:00 a. m. a 12:00 m. Las oficinas que habitualmente funcionan de martes a sábado no abrirán el 26 de diciembre y compensarán esta jornada el lunes 28.</p>
+<p>El 30 de diciembre será el último día de atención presencial del año, en los horarios habituales.</p>
+<h3>Banco Caja Social y AV Villas</h3>
+<p>Ambas entidades anunciaron atención hasta la 1:00 p. m. el 24 de diciembre.</p>
+<p>En el caso de AV Villas, también se ha reportado el cierre de la jornada a esa hora el 30 de diciembre.</p>
+<p>Respecto al 31 de diciembre, existen diferencias entre los horarios publicados por algunos medios de comunicación, por lo que se recomienda consultar directamente con estas entidades antes de desplazarse.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/">Tenga en cuenta los horarios de los bancos en fin de año</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/empresario/horarios-de-bancos-en-cali-navidad-ano-nuevo-2026-2027/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Feria de Cali: diez recomendaciones para disfrutar la fiesta sin gastar de más</title>
+		<link>https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/</link>
+					<comments>https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 03:19:04 +0000</pubDate>
+				<category><![CDATA[Empresario]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447702</guid>
+
+					<description><![CDATA[<p>La alimentación, el transporte, las entradas a eventos y el consumo de licor pueden terminar desequilibrando las finanzas personales. Planificar los gastos permitirá disfrutar de la celebración sin comenzar enero con problemas económicos. La Feria de Cali es una de las temporadas más esperadas del año, pero también una de las que puede generar mayores...</p>
+<p>The post <a href="https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/">Feria de Cali: diez recomendaciones para disfrutar la fiesta sin gastar de más</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>La alimentación, el transporte, las entradas a eventos y el consumo de licor pueden terminar desequilibrando las finanzas personales.</p>
+<p>Planificar los gastos permitirá disfrutar de la celebración sin comenzar enero con problemas económicos.</p>
+<p>La Feria de Cali es una de las temporadas más esperadas del año, pero también una de las que puede generar mayores gastos para los hogares.</p>
+<p>Las reuniones con amigos, los conciertos, las fiestas, las salidas a restaurantes y las compras de última hora pueden convertirse en un dolor de cabeza financiero si no se establecen límites.</p>
+<p>Disfrutar de la Feria no necesariamente implica gastar grandes cantidades de dinero.</p>
+<p>La clave está en organizar los recursos disponibles, identificar las prioridades y evitar que la emoción del momento termine imponiéndose sobre las decisiones económicas.</p>
+<p>Estas son diez recomendaciones para disfrutar de las festividades sin comprometer las finanzas personales.</p>
+<h3>1. Establezca un presupuesto para toda la Feria</h3>
+<p>Antes de comenzar las celebraciones, determine cuánto dinero puede destinar a entretenimiento sin afectar el pago de las obligaciones de enero. Divida ese presupuesto entre los días que planea salir e incluya gastos de alimentación, transporte, entradas y bebidas.</p>
+<p>No considere la totalidad de la prima de diciembre como dinero disponible para las festividades.</p>
+<h3>2. Aproveche los eventos gratuitos</h3>
+<p>La programación de la Feria de Cali suele incluir actividades culturales, encuentros musicales y espectáculos de acceso gratuito.</p>
+<p>Consulte la agenda oficial y combine estas alternativas con los eventos pagos que realmente le interesan.</p>
+<p>No es necesario asistir a todas las fiestas para disfrutar de la celebración.</p>
+<h3>3. Compare los precios antes de consumir</h3>
+<p>Durante la temporada ferial, algunos establecimientos pueden manejar precios diferentes a los habituales.</p>
+<p>Consulte las cartas, pregunte por los valores de las bebidas y verifique si existen consumos mínimos, cobros por ingreso o servicios adicionales.</p>
+<p>Evite ordenar productos sin conocer previamente su precio.</p>
+<h3>4. Controle el gasto en licor</h3>
+<p>El consumo de bebidas alcohólicas puede representar uno de los mayores gastos durante la Feria. Establezca un límite antes de salir, alterne las bebidas alcohólicas con agua y evite comprar rondas por compromiso social.</p>
+<p>Además de proteger su bolsillo, moderar el consumo contribuye a reducir los riesgos asociados a las celebraciones.</p>
+<h3>5. Organice el transporte con anticipación</h3>
+<p>La alta demanda de transporte durante los eventos masivos puede incrementar las tarifas de las plataformas de movilidad. Compartir los costos con amigos, consultar alternativas de transporte público y planificar los desplazamientos puede generar ahorros importantes.</p>
+<p>Reserve siempre dinero suficiente para regresar a casa de manera segura.</p>
+<p>6. Evite endeudarse para celebrar<br />
+Financiar conciertos, comidas y fiestas con tarjetas de crédito a varias cuotas significa seguir pagando durante meses por experiencias que duran unas pocas horas.</p>
+<p>Si utiliza una tarjeta de crédito, procure hacerlo dentro de su presupuesto y pagar el saldo completo oportunamente para evitar intereses.</p>
+<h3>7. No se deje llevar por la presión social</h3>
+<p>Uno de los principales enemigos del presupuesto durante las festividades es la necesidad de seguir el ritmo de gasto de otras personas.</p>
+<p>No todos tienen los mismos ingresos ni las mismas responsabilidades económicas.</p>
+<p>Aprender a rechazar un plan que supera sus posibilidades también es una forma de cuidar sus finanzas.</p>
+<h3>8. Compre las entradas por canales autorizados</h3>
+<p>Además de exponerse a posibles estafas, adquirir entradas a través de revendedores puede significar pagar valores considerablemente superiores a los oficiales.</p>
+<p>Verifique la autenticidad de las plataformas de venta y desconfíe de las ofertas sospechosamente económicas.</p>
+<h3>9. Revise diariamente cuánto ha gastado</h3>
+<p>Los pequeños gastos acumulados pueden terminar representando una suma considerable.</p>
+<p>Una bebida, un refrigerio, un desplazamiento adicional o una compra impulsiva pueden desequilibrar el presupuesto.</p>
+<p>Revise diariamente sus movimientos bancarios y ajuste los planes siguientes si ha superado el monto previsto.</p>
+<h3>10. Recuerde que después de la Feria llega enero</h3>
+<p>El inicio del año trae consigo obligaciones como matrículas escolares, arriendos, servicios públicos, créditos, impuestos y gastos familiares.</p>
+<p>Separar anticipadamente el dinero destinado a estas responsabilidades evitará que unos días de celebración se conviertan en varias semanas de dificultades económicas.</p>
+<p>La mejor manera de disfrutar la Feria de Cali es hacerlo con tranquilidad, sin que cada salida represente una preocupación financiera.</p>
+<p>La fiesta termina en diciembre, pero las consecuencias de gastar por encima de las posibilidades pueden acompañar a los hogares durante buena parte del año siguiente.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/">Feria de Cali: diez recomendaciones para disfrutar la fiesta sin gastar de más</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/empresario/presupuesto-para-la-feria-de-cali-2026-finanzas-personales-enero/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Fortalecen estrategias para prevenir el reclutamiento de niños y adolescentes en Cali</title>
+		<link>https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/</link>
+					<comments>https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 02:09:06 +0000</pubDate>
+				<category><![CDATA[Cali]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447698</guid>
+
+					<description><![CDATA[<p>Más de 12.000 personas participaron entre 2024 y 2026 en las actividades de la estrategia ‘Mambrú no va a la guerra’, una de las iniciativas de la Alcaldía de Cali para prevenir el reclutamiento, uso y utilización de niños y adolescentes por parte de grupos armados y estructuras delincuenciales. Los resultados fueron presentados durante la...</p>
+<p>The post <a href="https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/">Fortalecen estrategias para prevenir el reclutamiento de niños y adolescentes en Cali</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Más de 12.000 personas participaron entre 2024 y 2026 en las actividades de la estrategia ‘Mambrú no va a la guerra’, una de las iniciativas de la Alcaldía de Cali para prevenir el reclutamiento, uso y utilización de niños y adolescentes por parte de grupos armados y estructuras delincuenciales</strong>.</p>
+<p>Los resultados fueron presentados durante la cuarta sesión del Consejo Municipal de Política Social (Compos), liderada por el alcalde Alejandro Eder y coordinada por la Secretaría de Bienestar Social.</p>
+<p>El encuentro contó con la participación de representantes de los Consejos Consultivos de Niños, Niñas y Adolescentes, quienes conocieron las acciones institucionales y expusieron sus inquietudes sobre los riesgos que enfrentan en sus comunidades.</p>
+<p><strong>La secretaria de Bienestar Social, Nigeria Rentería Lozano, destacó</strong> la importancia de incorporar las perspectivas de esta población en la formulación de políticas públicas.</p>
+<p>“<em>Esa mirada nos ayuda a orientar acciones y políticas públicas que respondan a sus realidades</em>”,<strong> señaló la funcionaria</strong>.</p>
+<h2>Prevención del reclutamiento en instituciones educativas</h2>
+<p>La estrategia ‘Mambrú no va a la guerra’, liderada por la Subsecretaría de Atención Integral a Víctimas, llegó a 12.008 personas entre 2024 y 2026.</p>
+<p>Durante este último año desarrolló actividades en 16 instituciones educativas de Cali, donde sensibilizó a 4.680 estudiantes.</p>
+<p>Mediante actividades pedagógicas, deportivas y comunitarias, la iniciativa busca prevenir el reclutamiento forzado y promover la construcción de proyectos de vida alejados de la violencia.</p>
+<p>El programa también contempla la socialización de las rutas de atención y los servicios institucionales disponibles para la protección de esta población.</p>
+<p>Por otra parte, el programa Familia y Niñez desarrolló la campaña ‘Siempre de la Mano’, cuyos talleres de sensibilización sobre autoprotección, identificación de riesgos y fortalecimiento de entornos seguros llegaron a más de 370 personas.</p>
+<h3>Prevención de la trata de personas y otras vulneraciones</h3>
+<p>La Secretaría de Paz y Cultura Ciudadana reportó la formación de 942 jóvenes y adolescentes en prevención de vulneraciones a los derechos humanos, entre ellas el reclutamiento, la trata de personas y la desaparición.</p>
+<p>A estas actividades se suman las jornadas de sensibilización de la campaña ‘Si sabes contar, no cuentes conmigo’ y los ejercicios pedagógicos realizados en diferentes territorios de Cali.</p>
+<p>Durante la sesión también se revisó el funcionamiento de la Ruta de Prevención en Protección y del Equipo de Acción Inmediata (EAI), instancia encargada de articular la respuesta institucional cuando se identifican amenazas concretas contra niños y adolescentes.</p>
+<h4>Niños y adolescentes plantean sus preocupaciones</h4>
+<p>Los representantes de los Consejos Consultivos también expusieron otras problemáticas que afectan a esta población, entre ellas la salud mental.</p>
+<p><strong>Jeffrey Carvajal, integrante de estos consejos, señaló</strong> la necesidad de prestar mayor atención al bienestar emocional de los niños y adolescentes.</p>
+<p>“<em>La salud mental, por ejemplo, es un tema al que debemos prestarle mucha atención, porque cualquier señal de riesgo debe ser escuchada</em>”, <strong>manifestó</strong>.</p>
+<p>Por su parte, Harold Santiago Gómez, representante del Consejo Consultivo de Niños, Niñas y Adolescentes de Pance, destacó la posibilidad de conocer los avances institucionales y participar en las discusiones sobre las necesidades de sus comunidades.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/">Fortalecen estrategias para prevenir el reclutamiento de niños y adolescentes en Cali</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/cali/fortalecen-estrategias-para-prevenir-el-reclutamiento-de-ninos-y-adolescentes-en-cali/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>El Jaragual, un viaje por la memoria, las voces y el legado de la salsa</title>
+		<link>https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/</link>
+					<comments>https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 01:27:03 +0000</pubDate>
+				<category><![CDATA[Tendencias]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447695</guid>
+
+					<description><![CDATA[<p>Todo está listo para una nueva edición de El Jaragual, el escenario íntimo y temático del Encuentro de Melómanos y Coleccionistas 2026. Del 26 al 30 de diciembre, amantes de la música, investigadores, escritores, periodistas, músicos, productores y comunicadores se reunirán en una programación que incluye charlas musicalizadas, lanzamientos de libros y conversatorios. Serán cinco...</p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/">El Jaragual, un viaje por la memoria, las voces y el legado de la salsa</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Todo está listo para una nueva edición de El Jaragual, el escenario íntimo y temático del Encuentro de Melómanos y Coleccionistas 2026.</p>
+<p>Del 26 al 30 de diciembre, amantes de la música, investigadores, escritores, periodistas, músicos, productores y comunicadores se reunirán en una programación que incluye charlas musicalizadas, lanzamientos de libros y conversatorios.</p>
+<p>Serán cinco días para recorrer distintas épocas y expresiones de nuestra cultura musical, acercarse a sus protagonistas y descubrir las historias que siguen alimentando la memoria salsera de Cali y el mundo.</p>
+<h2>Una historia que comenzó en 2013</h2>
+<p>El nombre El Jaragual proviene de una palabra puertorriqueña que designa un espacio rural o campesino, una parcela o granja donde el jíbaro boricua cultiva la tierra, cría sus animales y levanta su familia.</p>
+<p>La expresión también fue recreada en la canción popular de Felipe Rosario Goyco, «<strong><em>Don Felo</em></strong>», e inmortalizada por el sonero mayor Ismael Rivera.</p>
+<p>El espacio académico nació en 2023 dentro de la Institución Universitaria Escuela Nacional del Deporte, como evolución de las charlas musicalizadas y los conversatorios que desde 2013 hacían parte de la programación del Encuentro de Melómanos y Coleccionistas.</p>
+<p>Aquellas conversaciones con escritores, músicos y otros protagonistas de la cultura salsera se realizaban durante una hora en el mismo espacio del Encuentro.</p>
+<p>El interés del público por conocer más sobre la música y sus historias impulsó la creación de un escenario propio, cubierto e íntimo, donde fuera posible escuchar y conversar con mayor tranquilidad, más allá de la rumba y la audición musical.</p>
+<p>María Claudia Giraldo, presentadora de El Jaragual, recuerda cómo se fue gestando esta iniciativa y la acogida que ha tenido desde su primera edición.</p>
+<p>«<strong><em>E</em><em>l mismo público empezó a pedir que ampliáramos ese espacio. También necesitábamos un lugar donde pudiéramos escuchar y conversar de una manera más íntima. Así nació El Jaragual y se convirtió rápidamente en un encuentro muy querido. La gente asiste todos los días porque quiere saber más de música, de los escritores, de las producciones que se están haciendo, de los libros que salen, de los coleccionistas, los invitados y los músicos. Quienes quieren profundizar en la música encuentran aquí ese lugar</em></strong>».</p>
+<p><strong>Para Paola Gómez, coordinadora de El Jaragual, esta edición también representa una oportunidad para reconocer el camino recorrido y a quienes han hecho posible la historia del Encuentro</strong>.</p>
+<p>«<em>Quienes amamos esta ciudad y su relación entrañable con la música reconocemos en Gary Domínguez, director del Encuentro de Melómanos, el empeño por mantener viva esta cultura, así como el de tantas y tantos que han aportado desde distintas orillas. Esta edición del evento será un viaje por la melomanía, el guaguancó, las letras de Tite Curet Alonso, Andrés Caicedo, las mujeres melómanas, entre tantos personajes, libros y tesoros musicales que nos recuerdan cuánto hemos construido alrededor de la salsa</em>», <strong>expresa</strong>.</p>
+<p>Gerardo Quintero, director del noticiero 90 Minutos y miembro del comité de Melómanos y Coleccionistas, destaca los temas que harán parte de esta edición y extiende la invitación a los asistentes.</p>
+<p>«<em>Este año tendremos conversaciones alrededor de la musicalidad caleña, nuevos libros, lanzamientos y también sobre lo que viene para la salsa de Cali. Los invito a participar y acompañarnos del 26 al 30 de diciembre, todas las tardes, en la Escuela Nacional del Deporte, justo detrás del escenario mayor del Encuentro</em>».</p>
+<h3>Cinco días para encontrarnos con nuestra cultura musical</h3>
+<p><strong>Sábado 26 de diciembre | SON 35: celebración del Encuentro</strong></p>
+<p>3:00 p. m. Bienvenida institucional y apertura del evento.</p>
+<p>3:10 p. m. El origen y crecimiento del Encuentro de Melómanos. Invitados: Luz Adriana Latorre y Luis Guillermo Restrepo. Modera: Paola Gómez.</p>
+<p>4:00 p. m. Periodismo caleño y melomanía. Invitados: Fabio Larrahondo y Ossiel Villada. Modera: Nhora Alejandra Tovar.</p>
+<p>5:00 p. m. Guaguancó: versos y vida. Invitado: Junior Pantoja. Modera: Laura Sotelo.<br />
+Domingo 27 de diciembre | Cien años de Tite Curet Alonso</p>
+<p>3:00 p. m. El Tite que yo conocí. Invitados: Gary Domínguez y Medardo Arias. Modera: María Claudia Giraldo.</p>
+<p>4:00 p. m. Tite Curet y Brasil: letras comunes, canciones exitosas. Invitado: Elliam García. Modera: Wilmer Zambrano.</p>
+<p>5:00 p. m. Tite, el poeta de la salsa, la conciencia y la verdad. Invitado: Wilson Eberto Mina. Modera: Libardo Córdoba.</p>
+<h3>Lunes 28 de diciembre</h3>
+<p>3:00 p. m. Homenaje a la salsa en Cali: Recordando la obra de Andrés Caicedo ¡Que viva la música!. Invitada: Ángela Rosa Giraldo. Modera: Luis Carlos Bermeo.</p>
+<p>4:00 p. m. La Palabra de Univalle: homenaje a Umberto Valverde. Música, Literatura y Periodismo. Invitado: Darío Henao. Modera: Gustavo Bueno.</p>
+<p>5:00 p. m. Con alma y nombre de mujer: Melómanas ellas en su salsa, memorias de un recorrido musical.</p>
+<p><strong>Invitada:</strong> Francy Elena Molina. Modera: Nancy Faride Arias.</p>
+<h2>Martes 29 de diciembre</h2>
+<p>3:00 p. m. Vieja Guardia: La vieja guardia, una salsa bien bailada. Invitado: Alfredo Caicedo. Modera: Alberto Narváez Rebellón.</p>
+<p>4:00 p. m. Homenaje a Edgar Hernán Arce. Invitado: Edgar Hernán Arce. Modera: Mario Lozada.</p>
+<p>5:00 p. m. La primera revista de salsa en Colombia y los libros de Rafa Quintero. Invitado: Rafael Quintero. Modera: Jhonatan Zambrano.</p>
+<h3>Miércoles 30 de diciembre</h3>
+<p>3:00 p. m. Salsa del barrio: Las letras salseras de la San Buenaventura. Invitados: Jaime Villafañe y Harold Viafara. Modera: Kike Escobar.</p>
+<p>4:00 p. m. Antología de la literatura salsera en Cali. Invitado: Pablo Emilio del Valle. Modera: Orlando Montenegro.</p>
+<p>5:00 p. m. De Lavoe, Ecuajey y otros tesoros de la crónica salsera. Conversan: Alejandro Aguirre y Gerardo Quintero. Modera: Paola Gómez.</p>
+<p>La Carpa Académica El Jaragual cuenta con la producción de Jorge Marmolejo, la presentación estará a cargo de Nhora Alejandra Tovar el 26 de diciembre y de María Claudia Giraldo del 27 al 30 de diciembre.</p>
+<p>Los dj David Sánchez y Einar Criollo comparten el equipo. La invitación está abierta a todas las personas que quieran acercarse a la salsa desde sus historias, sus protagonistas y sus múltiples expresiones.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/">El Jaragual, un viaje por la memoria, las voces y el legado de la salsa</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/secciones/tendencias/el-jaragual-en-cali-2026-programacion-melomanos-feria-de-cali/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Polémica por promoción de licores de otros departamento en buses del MIO</title>
+		<link>https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/</link>
+					<comments>https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 01:20:25 +0000</pubDate>
+				<category><![CDATA[Cali]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447692</guid>
+
+					<description><![CDATA[<p>La publicidad del Aguardiente Antioqueño y Aguardiente Amarillo en los buses del MIO generó una controversia entre concejales de Cali, quienes cuestionaron el respaldo de la Administración Distrital a la Industria de Licores del Valle durante la temporada decembrina. A la discusión se sumó la gobernadora Dilian Francisca Toro, quien solicitó a los alcaldes del...</p>
+<p>The post <a href="https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/">Polémica por promoción de licores de otros departamento en buses del MIO</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>La publicidad del Aguardiente Antioqueño y Aguardiente Amarillo en los buses del MIO generó una controversia entre concejales de Cali, quienes cuestionaron el respaldo de la Administración Distrital a la Industria de Licores del Valle durante la temporada decembrina.</p>
+<p>A la discusión se sumó la gobernadora Dilian Francisca Toro, quien solicitó a los alcaldes del departamento promover los productos de la empresa vallecaucana durante sus ferias y festividades.</p>
+<p><strong>El debate surgió durante la plenaria del Concejo de Cali del 22 de diciembre, cuando los cabildantes Sergio Mauricio Zamora Betancur, Alexandra Hernández Cedeño y María del Carmen Londoño Sanna manifestaron su preocupación por la presencia de marcas de otros departamentos en diferentes espacios de la ciudad, especialmente en vísperas de la Feria de Cali</strong>.</p>
+<p>Zamora Betancur anunció que solicitó formalmente al presidente de Metrocali información detallada sobre los contratos que permiten la publicidad de estos aguardientes en los vehículos del sistema de transporte masivo, con el propósito de exigir su suspensión.</p>
+<p>Además, cuestionó la responsabilidad del alcalde como integrante de la junta directiva de la entidad.</p>
+<p>“<em>No es en contra del aguardiente Antioqueño o del Amarillo, es en contra de nuestros gobernantes</em>”, <strong>manifestó el concejal, quien también señaló la instalación de carpas de otras marcas en sectores como el Parque de las Piedras, junto al CAM, y el barrio Obrero</strong>.</p>
+<p><strong>Por su parte, Alexandra Hernández Cedeño pidió</strong> seguir el ejemplo de otras regiones que promueven su producción local e invitó a los organizadores de eventos privados a priorizar la oferta de la empresa departamental.</p>
+<p>Los concejales también relacionaron la importancia de estas rentas con las necesidades de recuperación del territorio tras el terremoto del 10 de agosto.</p>
+<h3>Gobernadora se pronunció</h3>
+<p><strong>Frente a la controversia, la gobernadora del Valle del Cauca, Dilian Francisca Toro, manifestó a través de su cuenta de X que la defensa de la Industria de Licores del Valle debe involucrar tanto a la ciudadanía como a las administraciones municipales</strong>.</p>
+<p>“<em>Cali, como capital del departamento, no puede ni debe ser la excepción. Aquí cabemos todos, todas las marcas y todos los productos de Colombia, pero también tenemos que tener claro algo: el dueño de casa es el aguardiente Blanco del Valle</em>”,<strong> expresó la mandataria</strong>.</p>
+<p>Toro recordó que en 2024 lideró la defensa del monopolio rentístico de los departamentos sobre los licores, durante una discusión ante la Corte Constitucional.</p>
+<p>En ese momento, según indicó, advirtió sobre las posibles repercusiones para las finanzas territoriales y las industrias departamentales.</p>
+<p>La gobernadora sostuvo que el respaldo a la licorera no responde únicamente a un interés comercial, sino también a la generación de recursos para la salud y la educación, así como a la conservación de las tradiciones y la identidad vallecaucana.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/">Polémica por promoción de licores de otros departamento en buses del MIO</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/cali/publicidad-del-aguardiente-antioqueno-en-el-mio-concejo-cali-2026/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Reinstalan escultura de Celia Cruz en Cali y se reabre el debate por su parecido con la cantante</title>
+		<link>https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/</link>
+					<comments>https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 01:09:02 +0000</pubDate>
+				<category><![CDATA[Cali]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447689</guid>
+
+					<description><![CDATA[<p>La escultura de Celia Cruz regresó al barrio Obrero de Cali después de someterse a varios ajustes en sus rasgos faciales. Su reinstalación abrió nuevamente el debate sobre el parecido de la obra con la cantante cubana y si las modificaciones lograron mejorar su apariencia. El pasado 29 de octubre, la Alcaldía de Cali anunció...</p>
+<p>The post <a href="https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/">Reinstalan escultura de Celia Cruz en Cali y se reabre el debate por su parecido con la cantante</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>La escultura de Celia Cruz regresó al barrio Obrero de Cali después de someterse a varios ajustes en sus rasgos faciales.</p>
+<p>Su reinstalación abrió nuevamente el debate sobre el parecido de la obra con la cantante cubana y si las modificaciones lograron mejorar su apariencia.</p>
+<p>El pasado 29 de octubre, la Alcaldía de Cali anunció el retiro temporal de la figura tras la polémica que generó su presentación el 24 de octubre.</p>
+<p>En ese momento, ciudadanos cuestionaron la similitud de las esculturas con los artistas homenajeados, situación que llevó a su autora, Rosana Lombana, a realizar modificaciones en la representación de la artista.</p>
+<p>La escultura de Celia Cruz forma parte del proyecto integral de transformación urbana y cultural del barrio Obrero, que comprende 13 figuras de referentes musicales de la salsa, más de 3.000 metros cuadrados de murales y cerca de 2.000 metros cuadrados de fachadas intervenidas.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/">Reinstalan escultura de Celia Cruz en Cali y se reabre el debate por su parecido con la cantante</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/cali/escultura-de-celia-cruz-en-cali-barrio-obrero-ajustes-2026/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Nuevo Salsódromo, Día de la Solidaridad y regreso del Festival de Orquestas: así será la Feria del canto a la vida</title>
+		<link>https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/</link>
+					<comments>https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/#respond</comments>
+		
+		<dc:creator><![CDATA[Arturo Ceballos]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 00:52:02 +0000</pubDate>
+				<category><![CDATA[Cali]]></category>
+		<guid isPermaLink="false">https://occidente.co/?p=447686</guid>
+
+					<description><![CDATA[<p>Cali llega a su Feria 69 con el sentimiento de una ciudad que se levanta. Bajo el concepto ‘Un canto a la vida’, la edición de este año es un homenaje a lo que somos como caleños, a la música como forma de encontrarnos y de contar quiénes somos. Ese canto a la vida se...</p>
+<p>The post <a href="https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/">Nuevo Salsódromo, Día de la Solidaridad y regreso del Festival de Orquestas: así será la Feria del canto a la vida</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Cali llega a su Feria 69 con el sentimiento de una ciudad que se levanta.</p>
+<p>Bajo el concepto ‘Un canto a la vida’, la edición de este año es un homenaje a lo que somos como caleños, a la música como forma de encontrarnos y de contar quiénes somos.</p>
+<p>Ese canto a la vida se vive en toda Cali del 25 al 30 de diciembre, más de 54 eventos gratuitos llegarán a las 22 comunas y los 15 corregimientos, en una Feria descentralizada que saca la fiesta de los escenarios de siempre y la lleva a las calles, a los barrios y a la gente.</p>
+<p>Las novedades de esta edición responden a esa apuesta.</p>
+<p><strong>Así lo explicó Felipe Salcedo Vacca, gerente de Corfecali:</strong> “<em>vamos a tener una feria descentralizada que llega a las 22 comunas y a los 15 corregimientos. Importante que nos acompañen en estos eventos novedosos</em>”.</p>
+<h2>Salsódromo con nuevo formato</h2>
+<p>El 25 de diciembre la Feria abrirá en dos momentos. De 2:00 p. m. a 6:00 p. m., el desfile gratuito recorrerá 800 metros de la calle 5, entre las carreras 24 y 36, con 61 escuelas nuevas y más de 2.500 artistas, y capacidad para 14.400 espectadores de pie.</p>
+<p>De 7:00 p. m. a 10:00 p. m., el estadio Pascual Guerrero recibirá un espectáculo con las escuelas de baile y artistas musicales, con capacidad de aforo de 30.000 personas y boletería entre $35.000 y $150.000, más el costo del servicio.</p>
+<h3>Día de la Solidaridad</h3>
+<p>Será un día para encontrarse, reafirmar la identidad y el sentido de pertenencia, y también para darle vitrina y mercado a los emprendedores locales.</p>
+<p>El 26 de diciembre, de 10:00 a. m. a 10:00 p. m., el Monumento a la Solidaridad acogerá una jornada gratuita. Se estima la asistencia de 1.500 personas fluctuantes.</p>
+<h4>Aguelulos en el barrio Obrero</h4>
+<p><strong>Antes de los grandes escenarios, la fiesta caleña se armaba en la esquina:</strong> un equipo de sonido, una nevera con hielo, los vecinos con sus sillas en el andén y la música haciendo de pregonero.</p>
+<p>Eso eran los aguelulos de antes, y eso volverá a ser el Obrero durante dos días, el barrio donde se presentó esta Feria.</p>
+<p>Quien llegue encontrará baile, charla larga y abuelos enseñándoles a los nietos cómo se goza de verdad.</p>
+<h4>Carnaval de Cali Viejo</h4>
+<p>El 28 de diciembre, de 2:00 p. m. a 6:00 p. m., 2.300 artistas y 40 comparsas locales recorrerán un kilómetro de la calle 25, entre la Autopista Suroriental y la carrera 10, bajo el concepto “<em>Cali, ciudad eterna donde la naturaleza escribe, la cultura recuerda y la gente continúa la historia</em>”. <strong>La entrada es gratuita</strong>.</p>
+<h3>Regresa el Festival de Orquestas</h3>
+<p>El 29 y 30 de diciembre, desde las 6:00 p. m., la calle 25 volverá a sonar con orquestas emergentes y consolidadas, escogidas entre 542 postulaciones.</p>
+<p>La entrada es gratuita y se esperan 30.000 personas fluctuantes.</p>
+<p>La programación se complementa con el Festival de Melómanos y Coleccionistas, del 26 al 30 de diciembre en las Canchas Panamericanas, la programación de Borondos y otras sorpresas.</p>
+<hr />
+<p><a href="https://whatsapp.com/channel/0029Va5yD0m6buMAUPRRLJ1O" target="_blank" rel="dofollow noopener"><img decoding="async" class="img-fluid aligncenter size-full wp-image-144260" src="https://occidente.co/wp-content/uploads/2024/01/Banner-Canal-WhatsApp-1024x390.jpg" alt="Banner Canal WhatsApp" width="750" /></a></p>
+<p>The post <a href="https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/">Nuevo Salsódromo, Día de la Solidaridad y regreso del Festival de Orquestas: así será la Feria del canto a la vida</a> appeared first on <a href="https://occidente.co">Diario Occidente</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://occidente.co/cali/feria-de-cali-2026-54-eventos-salsodromo-calle-5-corfecali/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
