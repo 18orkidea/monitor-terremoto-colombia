@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29",
- "fecha": "2026-12-29",
+ "generado": "2026-12-30",
+ "fecha": "2026-12-30",
  "evento": {
   "codigo": "EMSR916",
   "usgs_id": "us6000tjl2",
@@ -63,8 +63,8 @@
    ],
    "cruce": {
     "estado": "no_comparable",
-    "n_prensa": 2622,
-    "n_oficial": 129,
+    "n_prensa": 2624,
+    "n_oficial": 130,
     "n_ciudadano": 502,
     "etiqueta": "No comparable 1:1"
    },
@@ -149,8 +149,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2681,
-    "n_oficial": 129,
+    "n_prensa": 2687,
+    "n_oficial": 130,
     "n_ciudadano": 1,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -227,12 +227,12 @@
    },
    "prensa_ejemplos": [
     {
-     "titular": "Veteran volunteer digs for survivors after Colombia quake By Nelson Bocanegra PEREIRA, Colombia, Aug 13 (Reuters) - With his lean, sinewy frame, and standing just over 5 feet (1.6 meters) tall, Julio ",
-     "medio": "kelo",
+     "titular": "Veteran volunteer digs for survivors after Colombia quake",
+     "medio": "whbl",
      "fecha": "2026-08-13T20:56:00",
-     "url": "https://kelo.com/2026/08/13/veteran-volunteer-digs-for-survivors-after-colombia-quake/",
-     "medio_canonico": "kelo",
-     "medio_dominio": "kelo.com"
+     "url": "https://whbl.com/2026/08/13/veteran-volunteer-digs-for-survivors-after-colombia-quake/",
+     "medio_canonico": "whbl",
+     "medio_dominio": "whbl.com"
     },
     {
      "titular": "Hopes fade in Colombia as window to find quake survivors shuts",
@@ -253,8 +253,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 1352,
-    "n_oficial": 126,
+    "n_prensa": 1355,
+    "n_oficial": 127,
     "n_ciudadano": 417,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -339,8 +339,8 @@
    ],
    "cruce": {
     "estado": "coincide",
-    "n_prensa": 2681,
-    "n_oficial": 129,
+    "n_prensa": 2687,
+    "n_oficial": 130,
     "n_ciudadano": 3,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -428,7 +428,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 242,
-    "n_oficial": 129,
+    "n_oficial": 130,
     "n_ciudadano": 51,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -513,7 +513,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 163,
-    "n_oficial": 129,
+    "n_oficial": 130,
     "n_ciudadano": 0,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -613,7 +613,7 @@
    "cruce": {
     "estado": "coincide",
     "n_prensa": 484,
-    "n_oficial": 128,
+    "n_oficial": 129,
     "n_ciudadano": 5,
     "etiqueta": "Coincide cualitativamente"
    },
@@ -643,7 +643,7 @@
    "gdelt": 1.8642,
    "fuentes": 409,
    "chatmap": 45,
-   "feeds": 1422
+   "feeds": 1428
   },
   {
    "fecha": "2026-08-11",
@@ -651,7 +651,7 @@
    "gdelt": 2.6773,
    "fuentes": 467,
    "chatmap": 93,
-   "feeds": 1085
+   "feeds": 1088
   },
   {
    "fecha": "2026-08-12",
@@ -659,7 +659,7 @@
    "gdelt": 1.5606,
    "fuentes": 344,
    "chatmap": 84,
-   "feeds": 757
+   "feeds": 759
   },
   {
    "fecha": "2026-08-13",
@@ -667,7 +667,7 @@
    "gdelt": 1.08,
    "fuentes": 200,
    "chatmap": 123,
-   "feeds": 740
+   "feeds": 741
   },
   {
    "fecha": "2026-08-14",
@@ -691,7 +691,7 @@
    "gdelt": 0.7414,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 374
+   "feeds": 375
   },
   {
    "fecha": "2026-08-17",
@@ -771,7 +771,7 @@
    "gdelt": 0.198,
    "fuentes": null,
    "chatmap": 21,
-   "feeds": 330
+   "feeds": 331
   },
   {
    "fecha": "2026-08-27",
@@ -779,7 +779,7 @@
    "gdelt": 0.2597,
    "fuentes": null,
    "chatmap": 18,
-   "feeds": 333
+   "feeds": 334
   },
   {
    "fecha": "2026-08-28",
@@ -795,7 +795,7 @@
    "gdelt": 0.1865,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 198
+   "feeds": 199
   },
   {
    "fecha": "2026-08-30",
@@ -995,7 +995,7 @@
    "gdelt": 0.0587,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 184
+   "feeds": 185
   },
   {
    "fecha": "2026-09-24",
@@ -1003,7 +1003,7 @@
    "gdelt": 0.0994,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 177
+   "feeds": 178
   },
   {
    "fecha": "2026-09-25",
@@ -1075,7 +1075,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 48
+   "feeds": 49
   },
   {
    "fecha": "2026-10-04",
@@ -1099,7 +1099,7 @@
    "gdelt": 0.0758,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 105
+   "feeds": 106
   },
   {
    "fecha": "2026-10-07",
@@ -1107,7 +1107,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 92
+   "feeds": 93
   },
   {
    "fecha": "2026-10-08",
@@ -1227,7 +1227,7 @@
    "gdelt": 0.0485,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 59
+   "feeds": 60
   },
   {
    "fecha": "2026-10-23",
@@ -1315,7 +1315,7 @@
    "gdelt": null,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 28
+   "feeds": 29
   },
   {
    "fecha": "2026-11-03",
@@ -1323,7 +1323,7 @@
    "gdelt": 0.0882,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 389
+   "feeds": 390
   },
   {
    "fecha": "2026-11-04",
@@ -1371,7 +1371,7 @@
    "gdelt": 0.0448,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 98
+   "feeds": 99
   },
   {
    "fecha": "2026-11-10",
@@ -1587,7 +1587,7 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 33
+   "feeds": 35
   },
   {
    "fecha": "2026-12-07",
@@ -1611,7 +1611,7 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 53
+   "feeds": 54
   },
   {
    "fecha": "2026-12-10",
@@ -1659,7 +1659,7 @@
    "gdelt": 0.0,
    "fuentes": null,
    "chatmap": 1,
-   "feeds": 52
+   "feeds": 53
   },
   {
    "fecha": "2026-12-16",
@@ -1667,7 +1667,7 @@
    "gdelt": 0.0334,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 45
+   "feeds": 46
   },
   {
    "fecha": "2026-12-17",
@@ -1715,7 +1715,7 @@
    "gdelt": 0.0485,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 48
+   "feeds": 49
   },
   {
    "fecha": "2026-12-23",
@@ -1747,7 +1747,7 @@
    "gdelt": 0.0451,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 49
+   "feeds": 51
   },
   {
    "fecha": "2026-12-27",
@@ -1755,23 +1755,31 @@
    "gdelt": 0.0324,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 54
+   "feeds": 55
   },
   {
    "fecha": "2026-12-28",
    "emm": null,
-   "gdelt": 0.0199,
+   "gdelt": 0.0202,
    "fuentes": null,
    "chatmap": 0,
-   "feeds": 46
+   "feeds": 48
   },
   {
    "fecha": "2026-12-29",
    "emm": null,
-   "gdelt": null,
+   "gdelt": 0.0303,
+   "fuentes": null,
+   "chatmap": 0,
+   "feeds": 52
+  },
+  {
+   "fecha": "2026-12-30",
+   "emm": null,
+   "gdelt": 0.0466,
    "fuentes": null,
    "chatmap": null,
-   "feeds": 40
+   "feeds": 27
   }
  ],
  "entregas": [
@@ -8072,7 +8080,7 @@
    }
   },
   "criterio": "Cada edificio se cuenta una vez. Dos puntos de servicios distintos a menos de 20 m son el mismo edificio; dos puntos del mismo servicio, nunca. No se suman las cifras de dos satélites sobre el mismo municipio ni se elige la mayor.",
-  "generado": "2026-12-29"
+  "generado": "2026-12-30"
  },
  "citizen": {
   "chatmap_total": 1056,
